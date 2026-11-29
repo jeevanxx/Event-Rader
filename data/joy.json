@@ -1,7 +1,14 @@
 {
-  "updated": "28 Nov 2026",
+  "updated": "29 Nov 2026",
   "source": "https://joyuniversity.edu.in/Latest-Events",
   "items": [
+    {
+      "title": "Joya Cantora ’26",
+      "date": "2026-11-27",
+      "kind": "campus",
+      "url": "https://joyuniversity.edu.in/Event-Listing/449",
+      "tech": false
+    },
     {
       "title": "JU Talentia 2026",
       "date": "2026-11-21",
