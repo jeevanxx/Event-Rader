@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "sources": {
     "Unstop": {
       "ok": true,
-      "found": 244
+      "found": 265
     },
     "Devfolio": {
       "ok": true,
-      "found": 23
+      "found": 25
     },
     "Hack2Skill": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "Eventopia": {
       "ok": true,
-      "found": 20
+      "found": 21
     },
     "Knowafest": {
       "ok": true,
-      "found": 11
+      "found": 14
     },
     "India Hackathons": {
       "ok": true,
@@ -31,10 +31,10 @@
     },
     "Joy University": {
       "ok": true,
-      "found": 432
+      "found": 436
     }
   },
-  "added": 11,
-  "refreshed": 122,
-  "removed": 13
+  "added": 19,
+  "refreshed": 121,
+  "removed": 3
 }
