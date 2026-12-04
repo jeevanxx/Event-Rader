@@ -3,7 +3,7 @@
   "sources": {
     "Unstop": {
       "ok": true,
-      "found": 262
+      "found": 259
     },
     "Devfolio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "Hack2Skill": {
       "ok": true,
-      "found": 5
+      "found": 6
     },
     "Luma": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "Knowafest": {
       "ok": true,
-      "found": 12
+      "found": 13
     },
     "India Hackathons": {
       "ok": true,
@@ -34,7 +34,7 @@
       "found": 436
     }
   },
-  "added": 8,
-  "refreshed": 131,
-  "removed": 3
+  "added": 2,
+  "refreshed": 137,
+  "removed": 0
 }

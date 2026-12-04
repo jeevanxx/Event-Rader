@@ -1,6 +1,6 @@
 {
   "lastRun": "4 Dec 2026",
-  "added": 8,
+  "added": 2,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -2810,7 +2810,7 @@
       "address": "Kolkata, West Bengal",
       "organizer": "Department of Information Technology, Jadavpur University",
       "cost": "Free",
-      "team": "2–4",
+      "team": "1–4",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
       "prizes": "₹6,000 in cash prizes (total listed)",
       "summary": "Run NovaCredit, a new digital lender, and decide who gets which of four credit cards to earn the most profit. The catch: the safest customers aren't the most profitable, and good data isn't free.",
@@ -4788,7 +4788,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "1 Dec 2026",
+      "verifiedAt": "4 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -6674,7 +6674,7 @@
       "title": "Unscripted '26",
       "kind": "hackathon",
       "end": "2026-12-15",
-      "deadline": "2026-12-15",
+      "deadline": "2026-12-13",
       "city": "Chennai",
       "region": "tamilnadu",
       "mode": "In person",
@@ -6986,7 +6986,7 @@
       "city": "Gurugram",
       "region": "india",
       "mode": "In person",
-      "address": "Ambience Island, Gurugram, India",
+      "address": "Sector 29, Gurugram, India",
       "organizer": "BrowserStack",
       "cost": "Free",
       "url": "https://luma.com/browse-dqqo",
@@ -7975,7 +7975,7 @@
     },
     {
       "id": "auto-unstop-1837268",
-      "title": "Garage: The 24-Hour Buildathon",
+      "title": "GARAGE: The 24-Hour Buildathon",
       "kind": "hackathon",
       "end": "2027-01-04",
       "deadline": "2026-12-26",
@@ -8080,6 +8080,63 @@
       ],
       "fit": 45,
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "4 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-04"
+    },
+    {
+      "id": "auto-unstop-1841214",
+      "title": "Gemini AI Hackathon 2026",
+      "kind": "hackathon",
+      "end": "2027-01-31",
+      "deadline": "2026-12-10",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Anna University (AU), Chennai",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "prizes": "₹16,000 in cash prizes (total listed)",
+      "summary": "Gemini AI Hackathon 2026 is an online coding challenge organized by Anna University (AU), Chennai. It offers teams a shared opportunity to participate in a hackathon focused on coding. Bring your team together and put your coding skills into action in an online challenge.",
+      "url": "https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-university-au-chennai-1841214",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-university-au-chennai-1841214"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "4 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-04"
+    },
+    {
+      "id": "auto-knowafest-kairos-2027-2027-01-22",
+      "title": "KAIROS 2027",
+      "kind": "competition",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "city": "Chennai",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "Sathyabama Indoor Auditorium, Sathyabama Institute of Science and Technology, Jeppiaar Nagar, Rajiv Gandhi Salai (OMR), Chennai – 600119, Tamil Nadu, India.",
+      "address": "Chennai, Tamil Nadu",
+      "organizer": "Sathyabama Institute of Science and Technology",
+      "summary": "KAIROS 2027 – A National 48-Hour HackathonKAIROS 2027 is a national-level 48-hour hackathon organized by the AWS Student Builder Group at Sathyabama Institute of Science and Technology, Chennai.The event brings together innovators, developers, and technology enthusiasts to collaborate, transform…",
+      "url": "https://www.knowafest.com/event/kairos-2027",
+      "sources": [
+        {
+          "title": "Knowafest",
+          "url": "https://www.knowafest.com/event/kairos-2027"
+        }
+      ],
+      "fit": 49,
+      "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "4 Dec 2026",
       "isNew": true,
