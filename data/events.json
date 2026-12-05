@@ -1,6 +1,6 @@
 {
-  "lastRun": "4 Dec 2026",
-  "added": 2,
+  "lastRun": "5 Dec 2026",
+  "added": 7,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -309,42 +309,6 @@
       "verifiedAt": "7 Nov 2026",
       "fit": 66,
       "fitReason": "Now confirmed free, with registration open, and it has an 'Anybody Can Build' track for beginners. Coimbatore is a long trip, though, and the venue isn't confirmed yet.",
-      "isNew": false,
-      "added": "2026-11-01"
-    },
-    {
-      "id": "crimeathon-simats-2026",
-      "title": "Crimeathon 2026",
-      "kind": "hackathon",
-      "start": "2026-11-19",
-      "end": "2026-11-20",
-      "deadline": "2026-11-15",
-      "city": "Chennai",
-      "region": "tamilnadu",
-      "mode": "In person",
-      "venue": "SIMATS Engineering (Saveetha Institute of Medical and Technical Sciences)",
-      "address": "Saveetha Nagar, Thandalam, Chennai 602105",
-      "organizer": "SIMATS Engineering",
-      "cost": "400 (listed as paid; currency not shown)",
-      "eligibility": "Not stated",
-      "perks": "Certificates for all participants; prizes not specified",
-      "theme": "Crime and investigation: cybersecurity challenges and digital forensics",
-      "summary": "Cybersecurity and forensics hackathon at SIMATS, Chennai.",
-      "warning": "Two listings (Knowafest, Eventopia) now both give 19–20 Nov with registration until 15 Nov, but both still carry an older '23–24 October' line in the description, and the venue is named as both SIMATS Engineering and Saveetha Engineering College. Confirm on crimeathon.in before paying.",
-      "url": "https://crimeathon.in/",
-      "sources": [
-        {
-          "title": "Knowafest listing",
-          "url": "https://www.knowafest.com/event/crimeathon-2026"
-        },
-        {
-          "title": "Eventopia listing",
-          "url": "https://eventopia.in/event/crimeathon-2026-10-23-d2d"
-        }
-      ],
-      "verifiedAt": "3 Nov 2026",
-      "fit": 40,
-      "fitReason": "Paid, far away, on a topic outside your web and AI focus, and the dates are unclear.",
       "isNew": false,
       "added": "2026-11-01"
     },
@@ -662,7 +626,7 @@
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
       "summary": "Reverse CodingX – Shaastra 2027. Ever wondered if you could work backwards from an output to uncover the logic behind it? Reverse CodingX is back with a fresh set of brain-teasing challenges that put your logical thinking and problem-solving skills to the test.",
@@ -818,7 +782,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
       "summary": "HackHere proudly presents THE SUMMIT EXPEDITION , a 24-hour national-level hackathon set against the breathtaking landscapes of Ooty, Tamil Nadu .",
@@ -880,7 +844,7 @@
       "fit": 58,
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
       "summary": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with their stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants."
@@ -910,7 +874,7 @@
       "fit": 50,
       "fitReason": "Auto-scored: in your state or next door, paid, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
       "summary": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants."
@@ -940,7 +904,7 @@
       "fit": 50,
       "fitReason": "Auto-scored: in your state or next door, paid, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
       "summary": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants."
@@ -1002,7 +966,7 @@
       "fit": 38,
       "fitReason": "Auto-scored: needs a Bengaluru trip, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
       "summary": "Code Battle is a thrilling competitive coding event where logic, speed, and strategy take center stage. Participants face thought-provoking challenges designed to test their skills under pressure, with unexpected twists that keep the competition fierce and unpredictable."
@@ -1087,7 +1051,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-05"
     },
@@ -1115,33 +1079,6 @@
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "1 Dec 2026",
-      "isNew": false,
-      "added": "2026-11-05"
-    },
-    {
-      "id": "auto-eventopia-ignite-2026-2026-10-15",
-      "title": "IGNITE 2026",
-      "kind": "competition",
-      "start": "2026-10-15",
-      "end": "2026-11-20",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "venue": "VIJAYA VITTALA INSTITUTE OF TECHNOLOGY",
-      "address": "VIJAYA VITTALA INSTITUTE OF TECHNOLOGY, Bengaluru, Karnataka",
-      "cost": "₹149",
-      "summary": "We organize student-focused innovation challenges, hackathons, technical events, and industry-oriented product prototyping programs for engineering students.",
-      "url": "https://eventopia.in/event/ignite-2026-2026-10-16-ilv",
-      "sources": [
-        {
-          "title": "Eventopia",
-          "url": "https://eventopia.in/event/ignite-2026-2026-10-16-ilv"
-        }
-      ],
-      "fit": 38,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, paid. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "20 Nov 2026",
       "isNew": false,
       "added": "2026-11-05"
     },
@@ -1282,7 +1219,7 @@
       "fit": 58,
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-06"
     },
@@ -1312,7 +1249,7 @@
       "fit": 53,
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-06"
     },
@@ -1342,7 +1279,7 @@
       "fit": 50,
       "fitReason": "Auto-scored: in your state or next door, paid, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-06"
     },
@@ -1372,7 +1309,7 @@
       "fit": 61,
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-06"
     },
@@ -1456,38 +1393,7 @@
       "fit": 58,
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": false,
-      "added": "2026-11-06"
-    },
-    {
-      "id": "auto-unstop-1782447",
-      "title": "BioFusion: Nature's Design Code",
-      "kind": "competition",
-      "end": "2027-01-03",
-      "deadline": "2026-12-04",
-      "city": "Chennai",
-      "region": "tamilnadu",
-      "mode": "In person",
-      "venue": "IIT Madras",
-      "address": "Chennai, Tamil Nadu",
-      "organizer": "Indian Institute of Technology (IIT), Madras",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "All",
-      "prizes": "₹35,000 in cash prizes (total listed)",
-      "summary": "The BioFusion: Nature's Design Code is an interdisciplinary biomimicry innovation competition that encourages participants to explore how nature's strategies can inspire innovative solutions to real-world engineering challenges.",
-      "url": "https://unstop.com/competitions/biofusion-natures-design-code-iit-madras-1782447",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/competitions/biofusion-natures-design-code-iit-madras-1782447"
-        }
-      ],
-      "fit": 49,
-      "fitReason": "Auto-scored: in your state or next door, free, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-06"
     },
@@ -1518,7 +1424,7 @@
       "fit": 57,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-06"
     },
@@ -1579,7 +1485,7 @@
       "fit": 41,
       "fitReason": "Auto-scored: needs a Bengaluru trip, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-08"
     },
@@ -2147,7 +2053,7 @@
       "fit": 62,
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-16"
     },
@@ -2178,7 +2084,7 @@
       "fit": 38,
       "fitReason": "Auto-scored: needs a Bengaluru trip, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-16"
     },
@@ -2463,7 +2369,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "2 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-19"
     },
@@ -2492,7 +2398,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "1 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-19"
     },
@@ -2550,7 +2456,7 @@
       "fit": 33,
       "fitReason": "Auto-scored: needs a Bengaluru trip, paid, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-20"
     },
@@ -2613,7 +2519,7 @@
       "fit": 61,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-21"
     },
@@ -2642,7 +2548,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -2705,37 +2611,6 @@
       "added": "2026-11-22"
     },
     {
-      "id": "auto-unstop-1821984",
-      "title": "PromptWars x Quad Patna",
-      "kind": "hackathon",
-      "end": "2026-12-04",
-      "deadline": "2026-12-04",
-      "city": "Patna",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Gigaspace, Road No. 19, Rajeev Nagar, Patna, Bihar 800024",
-      "address": "Patna, Bihar",
-      "organizer": "Quad AI School of Technology & Management",
-      "cost": "Free",
-      "team": "1",
-      "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹20,000 in cash prizes (total listed)",
-      "summary": "A one-day AI vibe coding hackathon by Hack2Skill and Google for Developers, hosted by Quad AI in Patna. Build a working AI solution, solo. Theme: AgriTech Bihar: Empowering Farmers Through Technology.",
-      "url": "https://unstop.com/hackathons/promptwars-x-quad-patna-quad-ai-school-of-technology-management-1821984",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/promptwars-x-quad-patna-quad-ai-school-of-technology-management-1821984"
-        }
-      ],
-      "fit": 43,
-      "fitReason": "Auto-scored: a long trip to Patna, free, matches your AI/web/startup interests, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": false,
-      "added": "2026-11-22"
-    },
-    {
       "id": "auto-unstop-1822588",
       "title": "Mogoj Dholai (CP contest)",
       "kind": "hackathon",
@@ -2761,7 +2636,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Kolkata, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22",
       "prizes": "₹6,000 in cash prizes (total listed)"
@@ -2792,7 +2667,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Kolkata, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22",
       "prizes": "₹6,000 in cash prizes (total listed)"
@@ -2824,7 +2699,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Kolkata, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -2913,7 +2788,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Bidar, free, matches your AI/web/startup interests, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -2944,7 +2819,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Kolkata, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -2974,7 +2849,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Kanpur, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22",
       "prizes": "₹4,15,000 in cash prizes (total listed)"
@@ -3006,7 +2881,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Bhubaneswar, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3037,7 +2912,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3068,7 +2943,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Gorakhpur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3099,7 +2974,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Gurgaon, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3130,7 +3005,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Pune, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3161,7 +3036,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Pune, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3191,7 +3066,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3222,7 +3097,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Mumbai, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3253,7 +3128,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Delhi, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3284,7 +3159,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Delhi, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3314,7 +3189,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Gorakhpur, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3344,7 +3219,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Kalyanpur, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3374,7 +3249,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Kalyanpur, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3404,7 +3279,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Kalyanpur, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3434,7 +3309,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Delhi, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3465,7 +3340,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Thane, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3496,7 +3371,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Delhi, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3527,7 +3402,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to South Goa, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3586,37 +3461,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Gorakhpur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": false,
-      "added": "2026-11-22"
-    },
-    {
-      "id": "auto-unstop-1789437",
-      "title": "Ignite Summit 2027: India's Next Startups, Live on Stage",
-      "kind": "conference",
-      "end": "2027-01-09",
-      "deadline": "2026-12-07",
-      "city": "Panvel",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Anjuman-I-Islam's Kalsekar Technical Campus (AIKTC), Plot No. 2 & 3, Sector 16, Khandagaon, New Panvel, Navi Mumbai, Maharashtra 410206",
-      "address": "Panvel, Maharashtra",
-      "organizer": "Anjuman-I-Islam's Kalsekar Technical Campus (AIKTC), Navi Mumbai",
-      "cost": "Free",
-      "team": "1–5",
-      "eligibility": "All",
-      "summary": "Early-stage founders from across India compete in an online round, and the top teams pitch live to an investor panel at the offline grand finale on 7, 8 and 9 January 2027. Healthcare & HealthTech (finale day: 7 January 2027).",
-      "url": "https://unstop.com/competitions/ignite-summit-2027-indias-next-startups-live-on-stage-anjuman-i-islams-kalsekar-technical-campus-aiktc-navi-1789437",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/competitions/ignite-summit-2027-indias-next-startups-live-on-stage-anjuman-i-islams-kalsekar-technical-campus-aiktc-navi-1789437"
-        }
-      ],
-      "fit": 48,
-      "fitReason": "Auto-scored: a long trip to Panvel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3646,7 +3491,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Gorakhpur, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3768,7 +3613,7 @@
       "fit": 52,
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3796,7 +3641,7 @@
       "fit": 52,
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3820,7 +3665,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3844,7 +3689,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4113,7 +3958,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4139,7 +3984,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4193,7 +4038,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4299,7 +4144,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4326,7 +4171,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Rai Durg, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4353,7 +4198,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4380,7 +4225,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4434,7 +4279,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Mumbai, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4461,7 +4306,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4488,7 +4333,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4569,7 +4414,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Pune, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4679,7 +4524,7 @@
       "fit": 52,
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4788,7 +4633,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -4899,7 +4744,7 @@
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-23"
     },
@@ -4930,7 +4775,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Delhi, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-23"
     },
@@ -5121,7 +4966,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-24"
     },
@@ -5152,7 +4997,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Nagpur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-24"
     },
@@ -5182,35 +5027,7 @@
       "fit": 50,
       "fitReason": "Auto-scored: in your state or next door, paid, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": false,
-      "added": "2026-11-24"
-    },
-    {
-      "id": "auto-devfolio-udaya-2-o",
-      "title": "UDAYA 2.O",
-      "kind": "hackathon",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "deadline": "2026-12-02",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "venue": "Dayananda Sagar College of Engineering, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka, India",
-      "address": "Bengaluru, Karnataka",
-      "team": "1–4",
-      "summary": "\" Where Ideas Awaken \"",
-      "url": "https://udaya-2-o.devfolio.co/",
-      "sources": [
-        {
-          "title": "Devfolio",
-          "url": "https://udaya-2-o.devfolio.co/"
-        }
-      ],
-      "fit": 37,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "2 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-24"
     },
@@ -5263,7 +5080,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-24"
     },
@@ -5404,7 +5221,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-25"
     },
@@ -5435,7 +5252,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-25"
     },
@@ -5464,7 +5281,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-25"
     },
@@ -5493,7 +5310,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-25"
     },
@@ -5573,7 +5390,7 @@
       "fit": 57,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-25"
     },
@@ -5737,7 +5554,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-26",
       "prizes": "₹30,000 in cash prizes (total listed)"
@@ -5768,40 +5585,9 @@
       "fit": 68,
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-26"
-    },
-    {
-      "id": "auto-unstop-1825326",
-      "title": "Pitch Perfect 4.0 – Startup Pitching Competition",
-      "kind": "competition",
-      "end": "2026-12-24",
-      "deadline": "2026-12-07",
-      "city": "Bhopal",
-      "region": "india",
-      "mode": "In person",
-      "venue": "LNCT Group of Colleges, Bhopal, Madhya Pradesh",
-      "address": "Bhopal, Madhya Pradesh",
-      "organizer": "LNCT Group of Colleges, Bhopal, Madhya Pradesh",
-      "cost": "Free",
-      "team": "1–5",
-      "eligibility": "All",
-      "summary": "E-Cell LNCTE presents Pitch Perfect 4.0 , a startup pitching competition designed to bring together aspiring entrepreneurs, innovators, and problem-solvers to transform their ideas into impactful ventures.",
-      "url": "https://unstop.com/competitions/pitch-perfect-40-startup-pitching-competition-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1825326",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/competitions/pitch-perfect-40-startup-pitching-competition-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1825326"
-        }
-      ],
-      "fit": 48,
-      "fitReason": "Auto-scored: a long trip to Bhopal, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": false,
-      "added": "2026-11-27",
-      "prizes": "₹30,000 in cash prizes (total listed)"
     },
     {
       "id": "auto-luma-evt-EBVkkdIlxeHsvxg",
@@ -5880,7 +5666,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-27"
     },
@@ -5907,7 +5693,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-27"
     },
@@ -5935,7 +5721,7 @@
       "fit": 57,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-27"
     },
@@ -5965,7 +5751,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-28"
     },
@@ -6025,7 +5811,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Delhi, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-28"
     },
@@ -6139,7 +5925,7 @@
       "fit": 53,
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-28"
     },
@@ -6168,7 +5954,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-29"
     },
@@ -6198,7 +5984,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Bhopal, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-29",
       "prizes": "₹37,000 in cash prizes (total listed)"
@@ -6229,7 +6015,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Vrindavan, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-29"
     },
@@ -6607,7 +6393,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-30"
     },
@@ -6636,7 +6422,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-30"
     },
@@ -6665,7 +6451,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-30"
     },
@@ -6695,7 +6481,7 @@
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-30"
     },
@@ -6753,38 +6539,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": false,
-      "added": "2026-11-30"
-    },
-    {
-      "id": "auto-unstop-1769339",
-      "title": "AI & Analytics: From Prediction to Decision",
-      "kind": "competition",
-      "end": "2026-12-12",
-      "deadline": "2026-12-04",
-      "city": "Gurgaon",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Masters' Union, Gurugram",
-      "address": "Gurgaon, Haryana",
-      "organizer": "Masters' Union School of Business",
-      "cost": "Free",
-      "team": "2–5",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹40,000 in cash prizes (total listed)",
-      "summary": "24th November 2026: Registrations close 24 November 2026, 11:00 PM IST. 25th November 2026: Round 1 (Online Quiz): 25 November 2026, 6:00 PM to 12:00 AM IST. 26th November 2026: Round 2 (Case Round) opens 26 November 2026, 2:00 PM IST.",
-      "url": "https://unstop.com/competitions/ai-analytics-from-prediction-to-decision-caseunion-40-masters-union-school-of-business-1769339",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/competitions/ai-analytics-from-prediction-to-decision-caseunion-40-masters-union-school-of-business-1769339"
-        }
-      ],
-      "fit": 48,
-      "fitReason": "Auto-scored: a long trip to Gurgaon, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "1 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-30"
     },
@@ -6865,7 +6620,7 @@
       "fit": 58,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-30"
     },
@@ -6892,7 +6647,7 @@
       "fit": 58,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-30"
     },
@@ -6973,7 +6728,7 @@
       "fit": 58,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-30"
     },
@@ -6999,7 +6754,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Gurugram, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": false,
       "added": "2026-11-30"
     },
@@ -7029,8 +6784,8 @@
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7059,8 +6814,8 @@
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7087,7 +6842,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "2 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7114,7 +6869,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7141,7 +6896,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7167,8 +6922,8 @@
       "fit": 58,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7193,8 +6948,8 @@
       "fit": 57,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7221,7 +6976,7 @@
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7247,8 +7002,8 @@
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7274,8 +7029,8 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Noida, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7303,7 +7058,7 @@
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "1 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-01"
     },
     {
@@ -7332,7 +7087,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7363,7 +7118,7 @@
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7392,7 +7147,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7421,7 +7176,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7451,7 +7206,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7478,10 +7233,10 @@
           "url": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898"
         }
       ],
-      "fit": 48,
-      "fitReason": "Auto-scored: a long trip to Pune, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "fit": 43,
+      "fitReason": "Auto-scored: a long trip to Pune, free, matches your AI/web/startup interests, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7511,7 +7266,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: a long trip to Jaipur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7540,7 +7295,7 @@
       "fit": 62,
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7569,7 +7324,7 @@
       "fit": 62,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7598,37 +7353,7 @@
       "fit": 62,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-02"
-    },
-    {
-      "id": "auto-unstop-1840331",
-      "title": "Full Stack Python with AI: Skills, Tools & Roadmap to Become a Full Stack Developer",
-      "kind": "workshop",
-      "end": "2026-12-07",
-      "deadline": "2026-12-07",
-      "city": "Hyderabad",
-      "region": "india",
-      "mode": "In person",
-      "venue": "3rd Floor, Nilgiri Block, ADITYA ENCLAVE, 302, Ameerpet, Hyderabad, Telangana 500038",
-      "address": "Hyderabad, Telangana",
-      "organizer": "RaiseTech",
-      "cost": "Free",
-      "team": "1",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
-      "summary": "Want to become a full stack developer, but not sure what to learn first? Join this free live webinar by Quality Thought on 7 December, 1:00 – 2:00 PM, led by an industry expert.",
-      "url": "https://unstop.com/workshops-webinars/full-stack-python-with-ai-skills-tools-roadmap-to-become-a-full-stack-developer-raisetech-1840331",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/workshops-webinars/full-stack-python-with-ai-skills-tools-roadmap-to-become-a-full-stack-developer-raisetech-1840331"
-        }
-      ],
-      "fit": 48,
-      "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7657,7 +7382,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7713,7 +7438,7 @@
       "fit": 58,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7740,7 +7465,7 @@
       "fit": 56,
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7768,7 +7493,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7796,7 +7521,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7823,7 +7548,7 @@
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-02"
     },
@@ -7868,7 +7593,7 @@
       "cost": "Free",
       "team": "1",
       "eligibility": "All",
-      "summary": "Operation Blackout: Doomsday Protocol CTF is a month-long online Capture the Flag competition conducted from 2 December 2026 to 2 January 2027, open to students, professionals, beginners, and cybersecurity enthusiasts.",
+      "summary": "Event Name: Operation Blackout: Doomsday Protocol CTF. Duration: 2 December 2026 – 2 January 2027. Once you register in Unstop, Use the below link to access platform:.",
       "url": "https://unstop.com/hackathons/operation-blackout-doomsday-protocol-ctf-operation-blackout-doomsday-protocol-ctf-exoquest-1841367",
       "sources": [
         {
@@ -7877,9 +7602,9 @@
         }
       ],
       "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
+      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-04"
     },
@@ -7910,7 +7635,7 @@
       "fit": 56,
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-04"
     },
@@ -7940,7 +7665,7 @@
       "fit": 48,
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-04"
     },
@@ -7967,9 +7692,9 @@
         }
       ],
       "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-04"
     },
@@ -7999,7 +7724,7 @@
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-04"
     },
@@ -8053,7 +7778,7 @@
       "fit": 58,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-04"
     },
@@ -8081,7 +7806,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-04"
     },
@@ -8111,7 +7836,7 @@
       "fit": 65,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-04"
     },
@@ -8138,12 +7863,212 @@
       "fit": 49,
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "4 Dec 2026",
+      "verifiedAt": "5 Dec 2026",
       "isNew": true,
       "added": "2026-12-04"
+    },
+    {
+      "id": "auto-unstop-1834123",
+      "title": "ROBOTICS",
+      "kind": "workshop",
+      "end": "2027-01-06",
+      "deadline": "2027-01-05",
+      "city": "Chennai",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "IIT MADRAS",
+      "address": "Chennai, Tamil Nadu",
+      "organizer": "Indian Institute of Technology (IIT), Madras",
+      "cost": "Paid (amount on the listing)",
+      "team": "1",
+      "eligibility": "All",
+      "summary": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants.",
+      "url": "https://unstop.com/workshops-webinars/robotics-iit-madras-1834123",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/robotics-iit-madras-1834123"
+        }
+      ],
+      "fit": 50,
+      "fitReason": "Auto-scored: in your state or next door, paid, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "auto-unstop-1794326",
+      "title": "IIT Bombay E-Summit’26 Workshop: Fundable - What Separates a Great Technology from a Great Startup | Social Alpha × E-Cell IIT Bombay",
+      "kind": "workshop",
+      "end": "2026-12-09",
+      "deadline": "2026-12-09",
+      "city": "Powai",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Bombay",
+      "address": "Powai, Maharashtra",
+      "organizer": "Indian Institute of Technology (IIT), Bombay",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "summary": "Time: 7:00 PM – 9:00 PM (2 hours). Social Alpha supports mission-driven entrepreneurs creating deep-tech solutions for social impact. Free Gold Pass to E-Summit'26 with every workshop you register for.",
+      "url": "https://unstop.com/workshops-webinars/e-summit26-workshop-fundable-what-separates-a-great-technology-from-a-great-startup-social-alpha-e-ce-1794326",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/e-summit26-workshop-fundable-what-separates-a-great-technology-from-a-great-startup-social-alpha-e-ce-1794326"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Powai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "auto-unstop-1794318",
+      "title": "IIT Bombay E-Summit’26 Workshop: Generative AI Unleashed | Google Cloud × E-Cell IIT Bombay",
+      "kind": "workshop",
+      "end": "2026-12-09",
+      "deadline": "2026-12-09",
+      "city": "Powai",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Bombay",
+      "address": "Powai, Maharashtra",
+      "organizer": "Indian Institute of Technology (IIT), Bombay",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "All",
+      "summary": "Generative AI is changing how people study, work and build. In this 2-hour session, an expert from Google Cloud explains how these tools actually work, how to get dependable results from them, and how to use them in your studies, job or startup from day one.",
+      "url": "https://unstop.com/workshops-webinars/generative-ai-unleashed-workshop-iit-bombay-1794318",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/generative-ai-unleashed-workshop-iit-bombay-1794318"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Powai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "auto-unstop-1842558",
+      "title": "National-Level Startup Pitching & Investment Competition",
+      "kind": "competition",
+      "end": "2026-12-08",
+      "deadline": "2026-12-08",
+      "city": "Jaipur",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Malaviya National Institute of Technology (MNIT) Jaipur",
+      "address": "Jaipur, Rajasthan",
+      "organizer": "Malaviya National Institute of Technology (MNIT), Jaipur",
+      "cost": "Free",
+      "team": "1–6",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "summary": "National-Level Startup Pitching & Investment Competition. An opportunity to move your startup forward. Organised by Entrepreneurship Cell, MNIT Jaipur as part of E-Summit '27, Founders'10 is a national-level platform for revenue-generating, investment-ready startups to pitch to…",
+      "url": "https://unstop.com/competitions/national-level-startup-pitching-investment-competition-esummit27-malaviya-national-institute-of-technology--1842558",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/competitions/national-level-startup-pitching-investment-competition-esummit27-malaviya-national-institute-of-technology--1842558"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Jaipur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "auto-luma-evt-oqnAxUC2ZVxtwlu",
+      "title": "SALT #3 - Theory-focused ML paper reading group",
+      "kind": "meetup",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "KHB Games Village, Bengaluru, India",
+      "organizer": "Team SAFL",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/95zsjtqa",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/95zsjtqa"
+        }
+      ],
+      "fit": 50,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "auto-luma-evt-nxCeGY75ydn3xOT",
+      "title": "AI Projection Mapping Jam",
+      "kind": "meetup",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "Sector 6, Bengaluru, India",
+      "organizer": "Preetha Laxmanwar",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/wqbcix7k",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/wqbcix7k"
+        }
+      ],
+      "fit": 58,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "auto-luma-evt-q7KNPysgHLiDiv2",
+      "title": "Bengaluru Startup Meetup",
+      "kind": "meetup",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "7th Block, Bengaluru, India",
+      "organizer": "eChai Ventures",
+      "cost": "Free",
+      "url": "https://luma.com/n675lgbi",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/n675lgbi"
+        }
+      ],
+      "fit": 58,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "5 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-05"
     }
   ],
-  "lastAutoRun": "4 Dec 2026",
+  "lastAutoRun": "5 Dec 2026",
   "removed": [
     "auto-unstop-1799780",
     "auto-unstop-1799782",
