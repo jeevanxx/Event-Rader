@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sources": {
     "Unstop": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Luma": {
       "ok": true,
-      "found": 53
+      "found": 43
     },
     "Eventopia": {
       "ok": true,
@@ -34,7 +34,7 @@
       "found": 436
     }
   },
-  "added": 7,
-  "refreshed": 129,
-  "removed": 6
+  "added": 19,
+  "refreshed": 102,
+  "removed": 12
 }
