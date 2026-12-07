@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-12-07",
   "sections": {
     "A": {
       "checked": true,
@@ -35,8 +35,8 @@
     "G": {
       "checked": true,
       "partial": true,
-      "found": 0
+      "found": 2
     }
   },
-  "notes": "Reviewed three hackathons the expanded automatic check found on Devfolio: MakerSpark (Trivandrum), Hack With GDG S4 (KSR College, postponed) and HACK.2027 (SIMATS Chennai). News reports say Shaastra 2027 at IIT Madras starts 2 Jan; its many workshops on Unstop stay unreviewed (usually paid). Kanyakumari and Trivandrum workshop searches found only past or school-level events. The overnight GitHub check for 23 Nov hadn't run yet."
+  "notes": "My daily check didn't run from 24 Nov to 6 Dec (the scheduler fired 13 days late); the free GitHub check ran every day. Today: reviewed BeachHack Season 8, AURELION 2.0 and GARAGE; added HackIndia Overdrive and AFTERHOURS.exe from Internshala. India Hackathons (indiahackathons.com) isn't responding: 0 events on the last run and no reply to a direct request."
 }

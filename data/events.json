@@ -1,6 +1,6 @@
 {
   "lastRun": "7 Dec 2026",
-  "added": 13,
+  "added": 2,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -5004,33 +5004,38 @@
     },
     {
       "id": "auto-unstop-1828391",
-      "title": "Aurelion 2.0 International AI Innovation Camp and Hackathon",
+      "title": "AURELION 2.0: International AI Innovation Camp & Hackathon (Karunya)",
       "kind": "hackathon",
       "end": "2027-02-13",
       "deadline": "2027-02-13",
       "city": "Coimbatore",
       "region": "tamilnadu",
       "mode": "In person",
-      "venue": "KARUNYA INSTITUTE OF TECHNOLOGY AND SCIENCE",
-      "address": "Coimbatore, Tamil Nadu",
-      "organizer": "Karunya University",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Undergraduate",
-      "summary": "AURELION 2.0 – International AI Innovation Camp & Hackathon. AURELION 2.0 – International AI Innovation Camp & Hackathon is organized as part of the 40th Anniversary Celebrations of Karunya Institute of Technology and Sciences , in association with the IEEE Computer Society and…",
+      "venue": "Karunya Institute of Technology and Sciences",
+      "address": "Karunya Nagar, Coimbatore, Tamil Nadu",
+      "organizer": "Karunya Institute of Technology and Sciences (40th anniversary), with IEEE Computer Society and ACM Student Chapter",
+      "cost": "₹650 per participant",
+      "team": "1 to 4 (each member registers individually)",
+      "eligibility": "Undergraduate engineering students",
+      "summary": "Three-day AI camp and hackathon at Karunya, Coimbatore, 11–13 Feb 2027. Register through the QR code on the Unstop listing; every teammate must register separately.",
       "url": "https://unstop.com/workshops-webinars/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-university-1828391",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "AURELION 2.0 on Unstop",
           "url": "https://unstop.com/workshops-webinars/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-university-1828391"
         }
       ],
-      "fit": 68,
-      "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
+      "fit": 52,
+      "fitReason": "A good AI theme and a big prize pool in Tamil Nadu, but there's a ₹650 per person fee and Coimbatore is about 8 hours away.",
+      "auto": false,
       "verifiedAt": "7 Dec 2026",
       "isNew": false,
-      "added": "2026-11-26"
+      "added": "2026-11-26",
+      "start": "2027-02-11",
+      "prizes": "₹1,50,000 prize pool",
+      "perks": "Event T-shirt, expert mentoring",
+      "theme": "AI, ML, generative AI, robotics and IoT, aligned to the UN Sustainable Development Goals",
+      "warning": "Unstop's registration close (13 Feb, the last event day) looks like a placeholder. Register early."
     },
     {
       "id": "auto-luma-evt-EBVkkdIlxeHsvxg",
@@ -6329,34 +6334,40 @@
     },
     {
       "id": "auto-unstop-1759192",
-      "title": "BeachHack Season 8",
+      "title": "BeachHack Season 8: 36-hour beach hackathon",
       "kind": "hackathon",
       "end": "2027-02-07",
       "deadline": "2026-12-25",
-      "city": "Thrissur",
+      "city": "Chavakkad, Thrissur",
       "region": "kerala",
       "mode": "In person",
-      "venue": "Nidhi Cottage Homestay, Blangad, Chavakkad, Kerala, India",
-      "address": "Thrissur, Kerala",
-      "organizer": "Christ College of Engineering, Irinjalakuda",
-      "cost": "Free",
-      "team": "4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹9,00,000 in cash prizes (total listed)",
-      "summary": "India's only beachside hackathon. Most hackathons put you in a classroom with a projector and a vending machine. We put you on a beach in Kerala with the sea thirty steps away, for thirty-six continuous hours, with a deadline and a mentor who has actually shipped things.",
+      "venue": "Nidhi Cottage Homestay, Blangad beach",
+      "address": "Nidhi Cottage Homestay, Blangad, Chavakkad, Kerala",
+      "organizer": "CODe club, Christ College of Engineering, Irinjalakuda",
+      "cost": "Free (food and stay included)",
+      "team": "Exactly 4",
+      "eligibility": "Students from any college in India (BeachHack Open track); selection is by idea and abstract screening, roughly 1 in 10 get in",
+      "prizes": "₹1,00,000 for the Open track, plus ₹7.5 lakh in sponsor credits; one month of n8n's $50 plan for everyone",
+      "summary": "Apply on Unstop with an idea and abstract by 25 Dec. Results come out 6 Jan, teams confirm 7–12 Jan, then 36 hours of building on a Kerala beach on 5–7 Feb 2027. Problem statements are given at the event.",
       "url": "https://unstop.com/hackathons/beachhack-season-8-christ-college-of-engineering-irinjalakuda-1759192",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "BeachHack on Unstop",
           "url": "https://unstop.com/hackathons/beachhack-season-8-christ-college-of-engineering-irinjalakuda-1759192"
+        },
+        {
+          "title": "BeachHack website",
+          "url": "https://www.beachhack.in"
         }
       ],
-      "fit": 60,
-      "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
+      "fit": 72,
+      "fitReason": "Free with food and stay, a well-run 8th edition, an Agents track that suits you, and it's in Kerala. It's selective (about 10% get in) and needs a team of exactly 4, so start forming one.",
+      "auto": false,
       "verifiedAt": "7 Dec 2026",
       "isNew": false,
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "start": "2027-02-05",
+      "theme": "Six tracks: Agents in Production, The Toolchain, The Trust Layer, The Rails (UPI/ONDC/Bhashini), The Edge, Earth Systems"
     },
     {
       "id": "auto-unstop-1839918",
@@ -6907,33 +6918,35 @@
     },
     {
       "id": "auto-unstop-1837268",
-      "title": "GARAGE: The 24-Hour Startup Buildathon",
-      "kind": "hackathon",
+      "title": "GARAGE: 24-hour startup buildathon (Kaivalya 2027, IIM Kozhikode Kochi)",
+      "kind": "competition",
       "end": "2027-02-14",
       "deadline": "2026-12-26",
-      "city": "Cochin",
+      "city": "Kochi",
       "region": "kerala",
-      "mode": "In person",
+      "mode": "Online quiz first, later rounds hybrid",
       "venue": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
       "address": "Cochin, Kerala",
-      "organizer": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
+      "organizer": "Founders' Club, IIM Kozhikode Kochi Campus (Kaivalya 2027 BMS fest)",
       "cost": "Free",
-      "team": "3–4",
-      "eligibility": "All",
-      "summary": "Organised by the Founders' Club of IIM Kozhikode, Kochi Campus , as part of Kaivalya 2027 , the BMS Flagship Fest, Garage is an innovation challenge that puts your entrepreneurial thinking, business understanding and decision-making skills to the test.",
+      "team": "3 to 4 (roles: CEO, CTO, CFO, optional COO)",
+      "eligibility": "Students at any recognised college in India; no technical background needed",
+      "summary": "Round 1 is a 15-minute online entrepreneurship quiz (25 MCQs). Later rounds build up to a 24-hour startup buildathon. Register on Unstop by 26 Dec.",
       "url": "https://unstop.com/competitions/garage-indian-institute-of-management-iim-kozhikode-kochi-campus-1837268",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "GARAGE on Unstop",
           "url": "https://unstop.com/competitions/garage-indian-institute-of-management-iim-kozhikode-kochi-campus-1837268"
         }
       ],
-      "fit": 68,
-      "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
+      "fit": 45,
+      "fitReason": "IIM brand and a free online first round, useful if you're interested in startups. But it tests business thinking, not building, and needs a team of 3+.",
+      "auto": false,
       "verifiedAt": "7 Dec 2026",
       "isNew": true,
-      "added": "2026-12-04"
+      "added": "2026-12-04",
+      "theme": "Entrepreneurship and business decision-making",
+      "warning": "This is a business and entrepreneurship challenge, not a coding hackathon. Final-round dates and prizes aren't listed."
     },
     {
       "id": "auto-luma-evt-zMVcJRqpkYDLwqG",
@@ -8110,6 +8123,69 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "7 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "hackindia-chennai-overdrive-2027",
+      "title": "HackIndia Chennai Overdrive 2027",
+      "kind": "hackathon",
+      "start": "2027-02-11",
+      "end": "2027-02-12",
+      "deadline": "2027-02-10",
+      "city": "Tamil Nadu (Muthayammal Engineering College)",
+      "region": "tamilnadu",
+      "mode": "In person (shortlisted teams only)",
+      "venue": "Muthayammal Engineering College",
+      "organizer": "HackIndia",
+      "cost": "Free",
+      "team": "2 to 4 (each member registers on the HackIndia platform)",
+      "eligibility": "Engineering students, developers and designers; teams are shortlisted before the in-person event",
+      "prizes": "Not listed (the page only mentions recognition and rewards)",
+      "theme": "AI, AI agents, blockchain/Web3, deep tech, IoT, open innovation",
+      "summary": "24-hour in-person hackathon, 11 Feb 9 AM to 12 Feb 9 AM, 2027, with mentoring and a final pitch. Register by 10 Feb, 9 AM.",
+      "warning": "Despite the name, the venue is Muthayammal Engineering College, not Chennai city. Check the location on the HackIndia page.",
+      "url": "https://internshala.com/competitions/?p=13848",
+      "sources": [
+        {
+          "title": "Internshala listing",
+          "url": "https://internshala.com/competitions/?p=13848"
+        }
+      ],
+      "verifiedAt": "7 Dec 2026",
+      "fit": 48,
+      "fitReason": "Free with an AI agents track, in Tamil Nadu, but there are no listed prizes, you need a team of 2+, and it's a long trip.",
+      "isNew": true,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "afterhours-exe-2027-cbit",
+      "title": "AFTERHOURS.exe 2027: 24-hour hackathon (CBIT Hyderabad)",
+      "kind": "hackathon",
+      "start": "2027-01-22",
+      "end": "2027-01-23",
+      "deadline": "2027-01-05",
+      "city": "Hyderabad",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Chaitanya Bharathi Institute of Technology (CBIT)",
+      "address": "Gandipet, Hyderabad, Telangana",
+      "organizer": "HackIndia Originals, with CBIT as event partner",
+      "cost": "Free",
+      "team": "2 to 4",
+      "eligibility": "Students, developers, designers and tech enthusiasts",
+      "prizes": "40,000 Sharp Tokens (a platform token, not cash)",
+      "summary": "24-hour offline hackathon, 22 Jan 9 AM to 23 Jan 12 PM, 2027. Register by 5 Jan.",
+      "url": "https://internshala.com/competitions/?p=13888",
+      "sources": [
+        {
+          "title": "Internshala listing",
+          "url": "https://internshala.com/competitions/?p=13888"
+        }
+      ],
+      "verifiedAt": "7 Dec 2026",
+      "fit": 30,
+      "fitReason": "Free, but Hyderabad is far and the prize is platform tokens, not cash.",
       "isNew": true,
       "added": "2026-12-07"
     }
