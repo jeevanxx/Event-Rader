@@ -1,5 +1,5 @@
 // Event Radar service worker: offline shell, fresh event data, push notifications.
-const VERSION = "v4";
+const VERSION = "v5";
 const SHELL = `radar-shell-${VERSION}`;
 const DATA = "radar-data";
 const SHELL_FILES = [
@@ -62,6 +62,8 @@ self.addEventListener("push", (e) => {
   let data = {};
   try { data = e.data ? e.data.json() : {}; } catch (_) { data = { body: e.data ? e.data.text() : "" }; }
   const title = data.title || "Event Radar";
+  // A good-fit new event gets Register / Skip buttons. Register only opens the app to ask first.
+  const reg = data.register && data.register.id ? data.register : null;
   e.waitUntil(
     self.registration.showNotification(title, {
       body: data.body || "Your events were updated.",
@@ -69,14 +71,18 @@ self.addEventListener("push", (e) => {
       badge: "icons/badge-96.png",
       tag: data.tag || "radar-update",
       renotify: true,
-      data: { url: data.url || "./" }
+      actions: reg ? [{ action: "register", title: "Register…" }, { action: "skip", title: "Skip" }] : [],
+      data: { url: data.url || "./", registerId: reg ? reg.id : null }
     })
   );
 });
 
 self.addEventListener("notificationclick", (e) => {
   e.notification.close();
-  const target = new URL(e.notification.data && e.notification.data.url ? e.notification.data.url : "./", self.registration.scope).href;
+  const d = e.notification.data || {};
+  let url = d.url || "./";
+  if (d.registerId && (e.action === "register" || e.action === "skip")) url = `./#${e.action === "register" ? "ask" : "skip"}-${encodeURIComponent(d.registerId)}`;
+  const target = new URL(url, self.registration.scope).href;
   e.waitUntil(
     self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
       for (const c of list) {

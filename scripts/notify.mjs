@@ -61,9 +61,16 @@ if (added.length || changes.length) {
 if (!lines.length && top) lines.push(`Top pick: ${top.title} · ${fmt(top.start)} · fit ${top.fit}`);
 if (!lines.length) lines.push("Nothing new yet. The daily check runs again tomorrow.");
 
+// Best new good-fit event that's still open: the alert gets Register / Skip buttons for it.
+// The Register button only opens the app, which asks before doing anything.
+const ASK_MIN_FIT = 60;
+const askFor = added.find((e) => typeof e.fit === "number" && e.fit >= ASK_MIN_FIT && e.url && !(e.deadline && dayDiff(e.deadline) < 0));
+if (askFor) lines.push(`Register for ${askFor.title}? Tap Register… to decide.`);
+
 const body = lines.join("\n");
 const target = added[0] || (closing[0]) || null;
 const payload = { title, body, url: target ? `${APP_URL}#ev-${target.id}` : APP_URL, tag: "radar-daily" };
+if (askFor) payload.register = { id: askFor.id, title: askFor.title };
 console.log(JSON.stringify(payload, null, 2));
 
 if (process.env.DRY_RUN) process.exit(0);

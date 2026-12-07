@@ -20,6 +20,7 @@
   <div class="in">
     <div class="brand"><img src="icons/icon-192.png" alt=""><span>Event Radar</span></div>
     <button class="barbtn" id="installBtn" hidden>Install app</button>
+    <button class="barbtn" id="profileBtn">My details</button>
     <button class="barbtn solid" id="notifyBtn" hidden>Turn on alerts</button>
   </div>
 </div>
@@ -39,6 +40,12 @@
   <section class="notice" id="pushPanel" hidden>
     <p id="pushText"></p>
     <div class="row" id="pushActions"></div>
+  </section>
+
+  <section class="ask" id="ask" hidden aria-labelledby="askTitle">
+    <h2 id="askTitle">Register for these?</h2>
+    <p class="hint">Good-fit events that are still open. Nothing is registered unless you tap <b>Yes</b>: that opens the registration page, copies your details so you can paste them into the form, and moves the event to Registered.</p>
+    <ul id="askList"></ul>
   </section>
 
   <section class="picks" id="picks" hidden>
@@ -92,6 +99,35 @@
     <div class="empty"><strong>Loading events…</strong>New finds from the daily check show up here.</div>
   </div>
 </div>
+<dialog class="sheet" id="profileDlg" aria-labelledby="profileTitle">
+  <form method="dialog" id="profileForm">
+    <h2 id="profileTitle">My registration details</h2>
+    <p class="hint">Saved only on this device. When you say yes to an event, these are copied so you can paste them into its form.</p>
+    <label>Full name<input name="name" autocomplete="name"></label>
+    <label>Email<input name="email" type="email" autocomplete="email"></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+    <label>College<input name="college" autocomplete="organization"></label>
+    <label>Course and year<input name="course" placeholder="e.g. B.Tech CSE, 2nd year"></label>
+    <label>City<input name="city" autocomplete="address-level2"></label>
+    <label>Ask me about events with fit score of at least<input name="minFit" type="number" min="0" max="100" step="1"></label>
+    <label class="check"><input name="askOn" type="checkbox"> Ask me to register for good-fit events</label>
+    <div class="row">
+      <button class="btn" value="save">Save</button>
+      <button class="btn ghost" value="cancel" formnovalidate>Cancel</button>
+    </div>
+  </form>
+</dialog>
+<dialog class="sheet" id="confirmDlg" aria-labelledby="confirmTitle">
+  <form method="dialog">
+    <h2 id="confirmTitle">Register for this event?</h2>
+    <p id="confirmText"></p>
+    <div class="row">
+      <button class="btn" value="yes">Yes, register</button>
+      <button class="btn ghost" value="later">Not now</button>
+      <button class="btn ghost" value="no">No, skip it</button>
+    </div>
+  </form>
+</dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="app.js"></script>
 </body>

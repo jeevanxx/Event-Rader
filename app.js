@@ -22,6 +22,11 @@
   let statuses = store.get("radar-status", {});
   let { view = "upcoming", region = "all", layout = "list" } = store.get("radar-filters", {});
   const saveFilters = () => store.set("radar-filters", { view, region, layout });
+  // Registration helper: details to paste into forms, and which good-fit events to ask about.
+  let profile = store.get("radar-profile", {});
+  let askCfg = { minFit: 60, askOn: true, ...store.get("radar-ask-cfg", {}) };
+  let asked = store.get("radar-asked", {}); // id -> date the user said "Not now"
+  let pendingRegister = null; // event waiting for details to be filled in first
   let calMonth = null; // Date for the 1st of the shown month
   let calDay = null;   // "YYYY-MM-DD" selected in the calendar
   let events = [];
@@ -197,12 +202,80 @@
     $("picks").hidden = !top.length;
     $("pickList").innerHTML = top.map((e) => `<li><b>${esc(e.title)}</b> · ${e.start ? fmt(e.start) : e.end ? "ends " + fmt(e.end) : "date TBA"} · ${esc(e.city || "")}<span class="why">${esc(e.fitReason || "")}</span></li>`).join("");
   }
+  // ---- Ask before registering ----------------------------------------------
+  const PROFILE_FIELDS = [["name", "Name"], ["email", "Email"], ["phone", "Phone"], ["college", "College"], ["course", "Course and year"], ["city", "City"]];
+  const profileText = () => PROFILE_FIELDS.filter(([k]) => (profile[k] || "").trim()).map(([k, label]) => `${label}: ${profile[k].trim()}`).join("\n");
+  const isOpen = (e) => !isPast(e) && !(e.deadline && days(e.deadline) < 0);
+  function askCandidates() {
+    if (!askCfg.askOn) return [];
+    const dl = (e) => { const n = e.deadline ? days(e.deadline) : null; return n === null ? 1e6 : n; };
+    return events
+      .filter((e) => isOpen(e) && statusOf(e) === "new" && !asked[e.id] && typeof e.fit === "number" && e.fit >= askCfg.minFit && safeUrl(e.url))
+      .sort((a, b) => dl(a) - dl(b) || b.fit - a.fit)
+      .slice(0, 5);
+  }
+  function renderAsk() {
+    const list = askCandidates();
+    $("ask").hidden = !list.length;
+    $("askList").innerHTML = list.map((e) => `<li>
+      <button class="asktitle" data-jump="${esc(e.id)}"><b>${esc(e.title)}</b><small>${e.start ? fmt(e.start) : e.end ? "ends " + fmt(e.end) : "date TBA"} · ${esc(e.city || REGION[e.region] || "")} · fit ${e.fit}${e.cost ? ` · ${esc(e.cost)}` : ""}</small></button>
+      ${deadlineChip(e)}
+      <div class="row">
+        <button class="btn" data-ask="yes" data-id="${esc(e.id)}">Yes, register</button>
+        <button class="btn ghost" data-ask="later" data-id="${esc(e.id)}">Not now</button>
+        <button class="btn ghost" data-ask="no" data-id="${esc(e.id)}">No, skip</button>
+      </div>
+    </li>`).join("");
+  }
+  function setStatus(id, st) { statuses[id] = st; store.set("radar-status", statuses); render(); }
+  // Only ever runs from a tap on "Yes": opens the event's own page and copies the saved details.
+  function registerFor(e) {
+    const url = safeUrl(e.url); if (!url) { toast("This event has no registration link yet."); return; }
+    const text = profileText();
+    if (!text) { pendingRegister = e.id; openProfile(); toast("Add your details once, then I'll open the registration page."); return; }
+    const copied = navigator.clipboard ? navigator.clipboard.writeText(text).then(() => true, () => false) : Promise.resolve(false);
+    window.open(url, "_blank", "noopener");
+    setStatus(e.id, "registered");
+    copied.then((ok) => toast(ok
+      ? "Details copied. Paste them into the form to finish. Marked Registered; tap Registered on the card to undo."
+      : "Opened the registration page. Marked Registered; tap Registered on the card to undo."));
+  }
+  function answer(e, choice) {
+    if (choice === "yes") registerFor(e);
+    else if (choice === "no") { setStatus(e.id, "skipped"); toast(`Skipped ${e.title}`); }
+    else { asked[e.id] = iso(today()); store.set("radar-asked", asked); render(); }
+  }
+  let confirmId = null;
+  function confirmRegister(e) {
+    if (!isOpen(e)) { toast(`Registration for ${e.title} has closed.`); return; }
+    confirmId = e.id;
+    $("confirmText").innerHTML = `<b>${esc(e.title)}</b><br>${e.start ? fmt(e.start) : "Date TBA"} · ${esc(e.city || REGION[e.region] || "")}${e.cost ? ` · ${esc(e.cost)}` : ""}${e.deadline ? `<br>Register by ${fmt(e.deadline)}` : ""}`;
+    $("confirmDlg").showModal();
+  }
+  function openProfile() {
+    const f = $("profileForm");
+    PROFILE_FIELDS.forEach(([k]) => { f.elements[k].value = profile[k] || ""; });
+    f.elements.minFit.value = askCfg.minFit;
+    f.elements.askOn.checked = !!askCfg.askOn;
+    $("profileDlg").showModal();
+  }
+  // Links from notification buttons: #ask-<id> asks first, #skip-<id> skips.
+  function handleHash() {
+    const m = location.hash.match(/^#(ask|skip)-(.+)$/); if (!m) return;
+    history.replaceState(null, "", location.pathname + location.search);
+    const e = events.find((x) => x.id === decodeURIComponent(m[2])); if (!e) return;
+    if (m[1] === "skip") { setStatus(e.id, "skipped"); toast(`Skipped ${e.title}`); }
+    else if (statusOf(e) === "registered") toast(`${e.title} is already in Registered.`);
+    else confirmRegister(e);
+  }
+
   const sortKey = (e) => { const d = parse(e.start); return d ? d.getTime() : 8.64e15; };
 
   function render() {
     document.querySelectorAll("#views .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
     document.querySelectorAll("#regions .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.region === region));
     renderPicks();
+    renderAsk();
     document.querySelectorAll("#layouts button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.layout === layout));
     const inRegion = events.filter((e) => region === "all" || (region === "joy" ? e.joy : e.region === region));
     $("cal").hidden = layout !== "cal"; $("list").hidden = layout === "cal"; $("views").hidden = layout === "cal";
@@ -236,6 +309,16 @@
       const el = document.getElementById("ev-" + e.id); if (el) { el.scrollIntoView({ block: "start", behavior: "smooth" }); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1600); }
       return;
     }
+    const q = ev.target.closest("[data-ask]");
+    if (q) { const e = events.find((x) => x.id === q.dataset.id); if (e) answer(e, q.dataset.ask); return; }
+    const cb = ev.target.closest("#confirmDlg button");
+    if (cb) {
+      ev.preventDefault(); $("confirmDlg").close();
+      const e = events.find((x) => x.id === confirmId); confirmId = null;
+      if (e) answer(e, cb.value);
+      return;
+    }
+    if (ev.target.closest("#profileBtn")) { openProfile(); return; }
     const a = ev.target.closest("[data-set]");
     if (a) {
       const id = a.dataset.id, next = statuses[id] === a.dataset.set ? "new" : a.dataset.set;
@@ -275,6 +358,7 @@
       if (line) $("scout").textContent = line;
       $("status").textContent = navigator.onLine ? "" : "You're offline. Showing the last saved list.";
       render();
+      handleHash();
     } catch (err) {
       $("list").innerHTML = '<div class="empty"><strong>Couldn\'t load events.</strong>Check your connection and pull to refresh.</div>';
     }
@@ -391,11 +475,27 @@
     }
   });
 
+  $("profileDlg").addEventListener("cancel", () => { pendingRegister = null; });
+  $("profileForm").addEventListener("submit", (ev) => {
+    const save = ev.submitter && ev.submitter.value === "save";
+    const id = pendingRegister; pendingRegister = null;
+    if (!save) return;
+    const f = ev.target;
+    profile = {}; PROFILE_FIELDS.forEach(([k]) => { const v = f.elements[k].value.trim(); if (v) profile[k] = v; });
+    const n = Number(f.elements.minFit.value);
+    askCfg = { minFit: Number.isFinite(n) ? Math.min(100, Math.max(0, Math.round(n))) : 60, askOn: f.elements.askOn.checked };
+    store.set("radar-profile", profile); store.set("radar-ask-cfg", askCfg);
+    render();
+    const e = id && events.find((x) => x.id === id);
+    if (e && profileText()) registerFor(e); else toast("Details saved on this device");
+  });
+
   // ---- Boot ---------------------------------------------------------------
   render();
   load();
   loadJoy();
   window.addEventListener("online", load);
+  window.addEventListener("hashchange", () => { if (events.length) handleHash(); });
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(); });
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").then(refreshPushUi).catch(() => {});

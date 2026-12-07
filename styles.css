@@ -150,3 +150,21 @@ li.deadline .agrow small{color:var(--hot)}
 a.act{text-decoration:none;display:inline-block}
 @media (min-width:640px){.day{min-height:84px}.labs{display:flex;flex-direction:column;gap:2px;width:100%}.dots{display:none}}
 @media (max-width:380px){.day{min-height:48px;padding:3px}.dot{width:6px;height:6px}}
+
+/* Ask before registering */
+.ask{background:var(--accent-soft);border:1px solid var(--accent);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.ask h2{font-family:var(--f-display);font-size:20px;margin:0}
+.ask .hint{margin:0;font-size:13px;color:var(--muted)}
+.ask ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ask li{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.asktitle{font:inherit;color:inherit;background:none;border:none;padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column}
+.asktitle b{font-family:var(--f-display)}
+.asktitle small{color:var(--muted)}
+dialog.sheet{border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);padding:18px;width:min(420px,calc(100vw - 32px))}
+dialog.sheet::backdrop{background:rgba(0,0,0,.45)}
+dialog.sheet h2{font-family:var(--f-display);font-size:20px;margin:0 0 6px}
+dialog.sheet form{display:flex;flex-direction:column;gap:10px}
+dialog.sheet .hint{margin:0;font-size:13px;color:var(--muted)}
+dialog.sheet label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700}
+dialog.sheet label.check{flex-direction:row;align-items:center;gap:8px;font-weight:400}
+dialog.sheet input:not([type=checkbox]){font:inherit;font-weight:400;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
