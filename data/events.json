@@ -1,6 +1,6 @@
 {
-  "lastRun": "7 Dec 2026",
-  "added": 2,
+  "lastRun": "8 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -577,30 +577,33 @@
       "title": "AI BuildFest 2026",
       "kind": "hackathon",
       "end": "2026-12-12",
-      "deadline": "2026-12-08",
+      "deadline": "2026-11-25",
       "city": "Online",
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Frontend Arena",
+      "organizer": "Frontend Arena, with Adaption",
       "cost": "Free",
-      "team": "2–4",
+      "team": "2 to 4",
       "eligibility": "All",
       "prizes": "₹28,500 in cash prizes (total listed)",
       "url": "https://unstop.com/hackathons/ai-buildfest-2026-frontend-arena-1774417",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "AI BuildFest on Unstop",
           "url": "https://unstop.com/hackathons/ai-buildfest-2026-frontend-arena-1774417"
         }
       ],
-      "fit": 73,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "8 Nov 2026",
+      "fit": 30,
+      "fitReason": "A good AI theme, but registration has already closed.",
+      "auto": false,
+      "verifiedAt": "8 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
-      "summary": "Organized by Frontend Arena | In collaboration with Adaption. Event Dates: December 10–12, 2026. AI BuildFest 2026 is a 48-hour online hackathon focused on building AI-powered solutions for real-world challenges."
+      "summary": "48-hour online AI hackathon on 10–12 Dec 2026. Teams prepare a dataset, train a model on Adaption and build a working app.",
+      "start": "2026-12-10",
+      "theme": "Own Your AI: train your own model on Adaption's platform and build an app on it",
+      "warning": "Registration closed on 25 Nov according to Unstop's event data, even though the listing still appears. Only join if you've already registered."
     },
     {
       "id": "auto-unstop-1768100",
@@ -956,7 +959,7 @@
     },
     {
       "id": "auto-unstop-1777639",
-      "title": "Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em",
+      "title": "Rack It Up 2026: 48-hour online build-and-deploy hackathon",
       "kind": "hackathon",
       "end": "2026-12-15",
       "deadline": "2026-12-09",
@@ -964,24 +967,25 @@
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Karma Enterprises",
+      "organizer": "Rack'Em (cloud hosting venture of Karma Enterprises, a student-founded company from Bengaluru)",
       "cost": "Free",
-      "team": "1–4",
+      "team": "1 to 4",
       "eligibility": "All",
-      "summary": "Rack It Up 2026 is a free, online 48-hour hackathon by Rack'Em , the cloud hosting venture of Karma Enterprises , a student-founded company from Bengaluru. Most hackathons end with slides and a demo video.",
+      "summary": "Free 48-hour online hackathon. The project must be deployed and live on the internet by the end. Register on Unstop by 9 Dec, 1:30 PM.",
       "url": "https://unstop.com/hackathons/rack-it-up-2026-48-hour-online-hackathon-by-rackem-karma-enterprises-1777639",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Rack It Up on Unstop",
           "url": "https://unstop.com/hackathons/rack-it-up-2026-48-hour-online-hackathon-by-rackem-karma-enterprises-1777639"
         }
       ],
-      "fit": 73,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "8 Nov 2026",
+      "fit": 58,
+      "fitReason": "Free, online and solo-friendly, and shipping a live project is great portfolio practice. The cash prizes are small or unlisted, and registration closes tomorrow.",
+      "auto": false,
+      "verifiedAt": "8 Dec 2026",
       "isNew": false,
-      "added": "2026-11-06"
+      "added": "2026-11-06",
+      "prizes": "Winner and runner-up prizes (amounts not listed); ₹3,000 for the best OxCode build; $1,250 in Adaption credits for every participant"
     },
     {
       "id": "auto-unstop-1764975",
@@ -6823,7 +6827,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "7 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-04"
     },
     {
@@ -6854,7 +6858,7 @@
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "7 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-04"
     },
     {
@@ -6884,7 +6888,7 @@
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "7 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-04"
     },
     {
@@ -6913,7 +6917,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "6 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-04"
     },
     {
@@ -6943,7 +6947,7 @@
       "fitReason": "IIM brand and a free online first round, useful if you're interested in startups. But it tests business thinking, not building, and needs a team of 3+.",
       "auto": false,
       "verifiedAt": "7 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-04",
       "theme": "Entrepreneurship and business decision-making",
       "warning": "This is a business and entrepreneurship challenge, not a coding hackathon. Final-round dates and prizes aren't listed."
@@ -6972,7 +6976,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "4 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-04"
     },
     {
@@ -6999,7 +7003,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "5 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-04"
     },
     {
@@ -7027,37 +7031,7 @@
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "5 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-04"
-    },
-    {
-      "id": "auto-unstop-1841214",
-      "title": "Gemini AI Hackathon 2026",
-      "kind": "hackathon",
-      "end": "2027-01-31",
-      "deadline": "2026-12-10",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "Anna University (AU), Chennai",
-      "cost": "Free",
-      "team": "1",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹16,000 in cash prizes (total listed)",
-      "summary": "Gemini AI Hackathon 2026 is an online coding challenge organized by Anna University (AU), Chennai. It offers teams a shared opportunity to participate in a hackathon focused on coding. Bring your team together and put your coding skills into action in an online challenge.",
-      "url": "https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-university-au-chennai-1841214",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-university-au-chennai-1841214"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "7 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-04"
     },
     {
@@ -7084,7 +7058,7 @@
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "7 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-04"
     },
     {
@@ -8194,6 +8168,7 @@
   "removed": [
     "auto-unstop-1799780",
     "auto-unstop-1799782",
-    "auto-unstop-1805783"
+    "auto-unstop-1805783",
+    "auto-unstop-1841214"
   ]
 }
