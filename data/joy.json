@@ -1,7 +1,21 @@
 {
-  "updated": "7 Dec 2026",
+  "updated": "8 Dec 2026",
   "source": "https://joyuniversity.edu.in/Latest-Events",
   "items": [
+    {
+      "title": "TCS Online HackQuest 2026",
+      "date": "2026-12-05",
+      "kind": "hackathon",
+      "url": "https://joyuniversity.edu.in/Event-Listing/454",
+      "tech": true
+    },
+    {
+      "title": "Joy Champions Trophy – School Level Tournament 2026",
+      "date": "2026-12-04",
+      "kind": "campus",
+      "url": "https://joyuniversity.edu.in/Event-Listing/455",
+      "tech": false
+    },
     {
       "title": "Visited Half Scale, Chennai",
       "date": "2026-11-30",
