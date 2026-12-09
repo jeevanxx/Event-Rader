@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "sections": {
     "A": {
       "checked": true,
       "partial": true,
-      "found": 0,
-      "updated": 2,
-      "removed": 1
+      "found": 0
     },
     "B": {
       "checked": true,
       "partial": true,
-      "found": 0
+      "found": 0,
+      "reviewed": 1,
+      "removed": 1
     },
     "C": {
       "checked": true,
@@ -36,8 +36,8 @@
     "G": {
       "checked": true,
       "partial": true,
-      "found": 0
+      "found": 2
     }
   },
-  "notes": "Re-checked events closing soon. AI BuildFest registration actually closed on 25 Nov (the listing was stale). The Gemini AI Hackathon (Anna University) closed on 7 Dec and is blank on Unstop, so I removed it. Reviewed Rack It Up. Searches in Kerala, Tamil Nadu and GDG DevFest found nothing new. The overnight GitHub check for 8 Dec hadn't run yet."
+  "notes": "Reviewed Ingenium (Pragyan '27, NIT Trichy). Removed CODEX Buildathon: it claims to be by Xerox, offers only certificates, and has a year-long deadline, so it looks unreliable. Found RCAI 2027 (NIT Calicut) and CONVERGE 2027 (IIT Tirupati) through Internshala searches. Skipped Techspectations 2027 (Kochi): it's a business conference and nothing says students can attend."
 }

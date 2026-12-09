@@ -1,6 +1,6 @@
 {
-  "lastRun": "8 Dec 2026",
-  "added": 15,
+  "lastRun": "9 Dec 2026",
+  "added": 2,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -6969,7 +6969,7 @@
       "fitReason": "Auto-scored: in your state or next door, paid, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "8 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-05"
     },
     {
@@ -6999,7 +6999,7 @@
       "fitReason": "Auto-scored: a long trip to Jaipur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "5 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-05"
     },
     {
@@ -7026,7 +7026,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "5 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-05"
     },
     {
@@ -7053,7 +7053,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "5 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-05"
     },
     {
@@ -7079,7 +7079,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "5 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-05"
     },
     {
@@ -8226,63 +8226,35 @@
     },
     {
       "id": "auto-unstop-1847928",
-      "title": "Ingenium PRAGYAN'27 - Hardware Hackathon",
+      "title": "Ingenium (Pragyan '27, NIT Trichy): national hardware hackathon",
       "kind": "hackathon",
-      "end": "2027-02-21",
+      "end": "2027-02-20",
       "deadline": "2026-12-31",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "National Institute of Technology (NIT), Tiruchirappalli",
-      "cost": "Free",
-      "team": "2–5",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹1,50,000 in cash prizes (total listed)",
-      "summary": "Ingenium, one of the flagship events of Pragyan, NIT Trichy, is a national-level hardware hackathon designed to bring the brightest engineering minds together to develop impactful, real-world hardware solutions.",
+      "city": "Tiruchirappalli",
+      "region": "tamilnadu",
+      "mode": "Two online rounds, then an in-person final at NIT Trichy",
+      "venue": "National Institute of Technology, Tiruchirappalli (final round)",
+      "organizer": "Pragyan '27, the techno-managerial fest of NIT Tiruchirappalli",
+      "cost": "Free (no fee listed)",
+      "team": "2 to 5; inter-college teams allowed",
+      "eligibility": "Anyone except NIT Trichy students",
+      "prizes": "₹30,000 winner, ₹20,000 first runner-up (per Unstop)",
+      "summary": "Round 1: abstract as a PPT (register on Unstop by 31 Dec). Round 2: online judging of a prototype that's at least 50% working. Final: in person at NIT Trichy during Pragyan on 20 Feb 2027.",
       "url": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Ingenium on Unstop",
           "url": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "8 Dec 2026",
+      "fit": 52,
+      "fitReason": "A big-name fest in Tamil Nadu with real industry problems and free online first rounds. But it's hardware-only (you need a working prototype), which is less your area than AI software, and you need a team of 2+.",
+      "auto": false,
+      "verifiedAt": "9 Dec 2026",
       "isNew": true,
-      "added": "2026-12-08"
-    },
-    {
-      "id": "auto-unstop-1839978",
-      "title": "CODEX Buildathon 2026",
-      "kind": "hackathon",
-      "end": "2027-12-01",
-      "deadline": "2027-12-01",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "XEROX",
-      "cost": "Free",
-      "team": "1–5",
-      "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, School Students, Fresher, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹5,000 in cash prizes (total listed)",
-      "summary": "CODEX Buildathon 2026 is an international online innovation and technology challenge designed to bring together creative minds, aspiring developers, students, designers, entrepreneurs and technology enthusiasts from around the world.",
-      "url": "https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "8 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "theme": "Hardware problem statements from Constelli Signals (defence) and VyomIC (space tech), plus industrial automation",
+      "perks": "Certificate of participation for all teams"
     },
     {
       "id": "auto-unstop-1847505",
@@ -8484,6 +8456,71 @@
       "verifiedAt": "8 Dec 2026",
       "isNew": true,
       "added": "2026-12-08"
+    },
+    {
+      "id": "rcai-2027-ai-hackathon-nitc",
+      "title": "RCAI 2027: 24-hour AI hackathon (NIT Calicut)",
+      "kind": "hackathon",
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "deadline": "2026-12-10",
+      "city": "Kozhikode",
+      "region": "kerala",
+      "mode": "In person (shortlisted teams)",
+      "venue": "National Institute of Technology Calicut",
+      "address": "NIT Calicut, Kozhikode, Kerala",
+      "organizer": "Centre of Excellence in Industrial Research (COEIR) and Centre of Excellence in AI (CoE-AI), NIT Calicut, part of the Research Colloquium on AI",
+      "cost": "Free to submit an idea; shortlisted external teams pay ₹3,000 per team",
+      "team": "3 to 4 students, plus an optional advisor",
+      "eligibility": "Engineering students in India, aged 18+; teams must disclose any existing code, data or models",
+      "prizes": "₹75,000 / ₹50,000 / ₹25,000, plus ₹25,000 Popular Choice",
+      "theme": "Practical, responsible, deployable AI for real problems (e.g. India's energy challenges, privacy-aware enterprise AI)",
+      "summary": "Submit your idea by 10 Dec (11:59 PM). Shortlist and feedback on 17 Dec, final registration by 25 Dec. The 24-hour hackathon is 7–8 Jan 2027, with demos and finals on 9–10 Jan at NIT Calicut.",
+      "warning": "The listing's header says free registration and prizes of ₹75,000 / ₹1.75 lakh, but the body lists a ₹3,000 fee for shortlisted external teams.",
+      "url": "https://internshala.com/competitions/rcai-2027-ai-hackathon/",
+      "sources": [
+        {
+          "title": "Internshala listing",
+          "url": "https://internshala.com/competitions/rcai-2027-ai-hackathon/"
+        }
+      ],
+      "verifiedAt": "9 Dec 2026",
+      "fit": 64,
+      "fitReason": "A serious AI hackathon at an NIT in Kerala, with good prizes and a free idea round. But the idea is due tomorrow (10 Dec), you need a team of 3–4, and shortlisted teams pay ₹3,000.",
+      "isNew": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "converge-2027-iit-tirupati",
+      "title": "CONVERGE 2027: national AI hackathon (IIT Tirupati)",
+      "kind": "hackathon",
+      "start": "2027-01-29",
+      "end": "2027-01-30",
+      "deadline": "2027-01-20",
+      "city": "Tirupati",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Tirupati",
+      "address": "IIT Tirupati, Tirupati, Andhra Pradesh",
+      "organizer": "EvalentX, with E-Cell, IIT Tirupati",
+      "cost": "₹1,000 per participant",
+      "team": "Not stated on the listing",
+      "eligibility": "College and university students across India",
+      "prizes": "₹2,50,000 pool, plus internship chances and certificates",
+      "theme": "AI, generative and agentic AI, intelligent automation, robotics, open innovation",
+      "summary": "Offline hackathon, 29 Jan 9 AM to 30 Jan 6 PM, 2027. Register by 20 Jan; accommodation registration opens 10 Jan.",
+      "url": "https://internshala.com/competitions/converge-2027-national-level-hackathon/",
+      "sources": [
+        {
+          "title": "Internshala listing",
+          "url": "https://internshala.com/competitions/converge-2027-national-level-hackathon/"
+        }
+      ],
+      "verifiedAt": "9 Dec 2026",
+      "fit": 38,
+      "fitReason": "A strong AI theme and IIT venue with a big prize pool, but ₹1,000 per person and Tirupati is a long trip.",
+      "isNew": true,
+      "added": "2026-12-09"
     }
   ],
   "lastAutoRun": "8 Dec 2026",
@@ -8491,6 +8528,7 @@
     "auto-unstop-1799780",
     "auto-unstop-1799782",
     "auto-unstop-1805783",
+    "auto-unstop-1839978",
     "auto-unstop-1841214"
   ]
 }
