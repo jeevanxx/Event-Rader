@@ -1,7 +1,14 @@
 {
-  "updated": "8 Dec 2026",
+  "updated": "9 Dec 2026",
   "source": "https://joyuniversity.edu.in/Latest-Events",
   "items": [
+    {
+      "title": "Bar Council of India (BCI) Mock Inspection",
+      "date": "2026-12-09",
+      "kind": "campus",
+      "url": "https://joyuniversity.edu.in/Event-Listing/456",
+      "tech": false
+    },
     {
       "title": "TCS Online HackQuest 2026",
       "date": "2026-12-05",
@@ -231,13 +238,6 @@
       "date": "2026-10-26",
       "kind": "campus",
       "url": "https://joyuniversity.edu.in/Event-Listing/421",
-      "tech": false
-    },
-    {
-      "title": "Nursing Inspection - TNNMC",
-      "date": "2026-10-24",
-      "kind": "campus",
-      "url": "https://joyuniversity.edu.in/Event-Listing/418",
       "tech": false
     },
     {

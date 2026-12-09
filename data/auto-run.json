@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "sources": {
     "Unstop": {
       "ok": true,
-      "found": 273
+      "found": 283
     },
     "Devfolio": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Luma": {
       "ok": true,
-      "found": 47
+      "found": 49
     },
     "Eventopia": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "Knowafest": {
       "ok": true,
-      "found": 11
+      "found": 10
     },
     "India Hackathons": {
       "ok": true,
@@ -31,10 +31,10 @@
     },
     "Joy University": {
       "ok": true,
-      "found": 438
+      "found": 439
     }
   },
-  "added": 15,
-  "refreshed": 108,
-  "removed": 2
+  "added": 13,
+  "refreshed": 109,
+  "removed": 5
 }
