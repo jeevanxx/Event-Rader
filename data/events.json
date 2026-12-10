@@ -1,6 +1,6 @@
 {
   "lastRun": "10 Dec 2026",
-  "added": 8,
+  "added": 4,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -6103,7 +6103,7 @@
       "fit": 43,
       "fitReason": "Auto-scored: a long trip to Jaipur, free, matches your AI/web/startup interests, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "9 Dec 2026",
+      "verifiedAt": "10 Dec 2026",
       "isNew": false,
       "added": "2026-12-02"
     },
@@ -8200,37 +8200,6 @@
       "added": "2026-12-09"
     },
     {
-      "id": "auto-unstop-1850696",
-      "title": "HackCrypt 2.0: Beyond the Red Line",
-      "kind": "hackathon",
-      "end": "2026-12-22",
-      "deadline": "2026-12-22",
-      "city": "Mumbai",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Thakur ramnarayan college of arts and commerce ",
-      "address": "Mumbai, Maharashtra",
-      "organizer": "Thakur Ramnarayan College of Arts and Commerce",
-      "cost": "Free",
-      "team": "2–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹1,00,000 in cash prizes (total listed)",
-      "summary": "30-Hour National & International Level College Hackathon hosted at Thakur Ramnarayan College of Arts and Commerce (TRCAC), Dahisar (East), Mumbai, Maharashtra, India. Organized by DevClub TRCAC, the official student-driven development community under the Department of B.Sc.",
-      "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696"
-        }
-      ],
-      "fit": 43,
-      "fitReason": "Auto-scored: a long trip to Mumbai, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "10 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-09"
-    },
-    {
       "id": "auto-unstop-1844747",
       "title": "Comminent presents Hacker Town",
       "kind": "hackathon",
@@ -8519,7 +8488,8 @@
       "auto": true,
       "verifiedAt": "10 Dec 2026",
       "isNew": true,
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "prizes": "₹35,000 in cash prizes (total listed)"
     },
     {
       "id": "auto-unstop-1852427",
@@ -8683,6 +8653,123 @@
       ],
       "fit": 49,
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "10 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-10"
+    },
+    {
+      "id": "auto-unstop-1853268",
+      "title": "AARAMBH -The HR Hackathon",
+      "kind": "hackathon",
+      "end": "2027-01-31",
+      "deadline": "2027-01-31",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Mishuk Labs",
+      "cost": "Free",
+      "team": "1–4",
+      "eligibility": "All",
+      "summary": "Bring It to Life | The Vibe Coding HR Hackathon. AARAMBH 2027 is a virtual innovation competition that brings together HR students and working professionals to solve real-world HR challenges using AI, vibe coding and workflow automation.",
+      "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "10 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-10"
+    },
+    {
+      "id": "auto-unstop-1852166",
+      "title": "MLCodefest Hackathon",
+      "kind": "hackathon",
+      "end": "2027-02-26",
+      "deadline": "2027-01-31",
+      "city": "Jodhpur",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Jodhpur",
+      "address": "Jodhpur, Rajasthan",
+      "organizer": "Indian Institute of Technology (IIT), Jodhpur",
+      "cost": "Free",
+      "team": "1–6",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "summary": "All that you need to know about MLCodefest. What comes to mind when you hear \"Artificial Intelligence\" and \"Machine Learning\"? A future where technology learns, evolves, and transforms the world? Welcome to ML Codefest — a thrilling ML hackathon where innovation meets…",
+      "url": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Jodhpur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "10 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-10"
+    },
+    {
+      "id": "auto-unstop-1853448",
+      "title": "Playwright with AI Agents, TypeScript / JavaScript & MCP Server",
+      "kind": "workshop",
+      "end": "2026-12-14",
+      "deadline": "2026-12-14",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Quality Thought Info Systems",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Experienced Professionals",
+      "summary": "Are you interested in learning the future of Software Testing and Automation with Artificial Intelligence? Do you want to explore how AI Agents, Playwright, TypeScript, JavaScript and MCP Servers are changing modern software testing?",
+      "url": "https://unstop.com/workshops-webinars/playwright-with-ai-agents-typescript-javascript-mcp-server-quality-thought-info-systems-1853448",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/playwright-with-ai-agents-typescript-javascript-mcp-server-quality-thought-info-systems-1853448"
+        }
+      ],
+      "fit": 45,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "10 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-10"
+    },
+    {
+      "id": "auto-unstop-1845749",
+      "title": "Behind Every Great Website: Exploring the World of Backend & Web Development",
+      "kind": "workshop",
+      "end": "2026-12-30",
+      "deadline": "2026-12-30",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "TechBairn Research",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "All",
+      "summary": "Time: As per the event schedule. A website may look simple on the screen, but a lot happens behind the scenes to make it work. From processing user requests to managing databases and connecting different services, backend development plays a crucial role in creating reliable…",
+      "url": "https://unstop.com/workshops-webinars/behind-every-great-website-exploring-the-world-of-backend-web-development-techbairn-research-1845749",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/behind-every-great-website-exploring-the-world-of-backend-web-development-techbairn-research-1845749"
+        }
+      ],
+      "fit": 45,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
       "isNew": true,
