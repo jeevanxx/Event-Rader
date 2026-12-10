@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "sources": {
     "Unstop": {
       "ok": true,
@@ -15,15 +15,15 @@
     },
     "Luma": {
       "ok": true,
-      "found": 49
+      "found": 48
     },
     "Eventopia": {
       "ok": true,
-      "found": 20
+      "found": 19
     },
     "Knowafest": {
       "ok": true,
-      "found": 10
+      "found": 12
     },
     "India Hackathons": {
       "ok": true,
@@ -34,7 +34,7 @@
       "found": 439
     }
   },
-  "added": 13,
-  "refreshed": 109,
-  "removed": 5
+  "added": 8,
+  "refreshed": 115,
+  "removed": 7
 }
