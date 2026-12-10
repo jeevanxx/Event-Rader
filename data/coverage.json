@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "sections": {
     "A": {
       "checked": true,
@@ -21,7 +21,8 @@
     "D": {
       "checked": true,
       "partial": true,
-      "found": 0
+      "found": 0,
+      "notes": "StartupTN S2G Connect Kanniyakumari is a startup pilot call, not a hackathon"
     },
     "E": {
       "checked": true,
@@ -36,8 +37,8 @@
     "G": {
       "checked": true,
       "partial": true,
-      "found": 2
+      "found": 0
     }
   },
-  "notes": "Reviewed Ingenium (Pragyan '27, NIT Trichy). Removed CODEX Buildathon: it claims to be by Xerox, offers only certificates, and has a year-long deadline, so it looks unreliable. Found RCAI 2027 (NIT Calicut) and CONVERGE 2027 (IIT Tirupati) through Internshala searches. Skipped Techspectations 2027 (Kochi): it's a business conference and nothing says students can attend."
+  "notes": "Reviewed the Kanniyakumari Hackathon 2027 (District Administration + StartupTN) that the automatic check found on Eventopia. There's no official StartupTN or district page yet, only the listing and a brochure. Removed an internal 'Java training Re-Exam' listing and filtered out that kind of listing. Did no new wide-net searches today beyond StartupTN and Kanniyakumari."
 }
