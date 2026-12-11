@@ -1,6 +1,6 @@
 {
-  "lastRun": "10 Dec 2026",
-  "added": 4,
+  "lastRun": "11 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7256,7 +7256,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7285,7 +7285,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7315,7 +7315,7 @@
       "fitReason": "Auto-scored: a long trip to Delhi, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7345,7 +7345,7 @@
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7375,7 +7375,7 @@
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7405,7 +7405,7 @@
       "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7435,7 +7435,7 @@
       "fitReason": "Auto-scored: a long trip to Panvel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "7 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7462,7 +7462,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7488,7 +7488,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7515,7 +7515,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7542,7 +7542,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7569,7 +7569,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7596,7 +7596,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7628,7 +7628,7 @@
       "verifiedAt": "7 Dec 2026",
       "fit": 48,
       "fitReason": "Free with an AI agents track, in Tamil Nadu, but there are no listed prizes, you need a team of 2+, and it's a long trip.",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -7659,7 +7659,7 @@
       "verifiedAt": "7 Dec 2026",
       "fit": 30,
       "fitReason": "Free, but Hyderabad is far and the prize is platform tokens, not cash.",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-07"
     },
     {
@@ -8433,63 +8433,68 @@
     },
     {
       "id": "auto-unstop-1851398",
-      "title": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
+      "title": "Klymb AI Hackathon 2026: vibe coding or AI workflows (online)",
       "kind": "hackathon",
-      "end": "2026-12-18",
+      "end": "2026-12-20",
       "deadline": "2026-12-18",
       "city": "Online",
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "klymb AI",
+      "organizer": "Klymb AI, with Xpectrum AI",
       "cost": "Free",
-      "team": "1–3",
-      "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "Klymb AI Hackathon 2026 is a free, fully online 48-hour build for college students and working professionals. One hackathon, two ways to build. Way 1: Vibe Coding, Ship a Live Product:.",
+      "team": "1 to 3; inter-college allowed",
+      "eligibility": "College students of any year or branch, and working professionals",
+      "summary": "48-hour online build. Registration closes Fri 18 Dec, 6 PM. Kickoff is at 8 PM that night, with 3 problem statements per track. Submit by Sun 20 Dec, 8 PM: public GitHub repo, live URL and AI-usage log.",
       "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Klymb AI Hackathon on Unstop",
           "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "10 Dec 2026",
+      "fit": 68,
+      "fitReason": "Free, online, solo allowed, and it rewards exactly what you've been learning: vibe coding and shipping with AI tools. It also gives you a public repo for your portfolio. Prize details are vague, and it overlaps a weekend.",
+      "auto": false,
+      "verifiedAt": "11 Dec 2026",
       "isNew": true,
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "start": "2026-12-18",
+      "prizes": "Prizes worth up to ₹1,00,000; $20 Xpectrum credit for the first 1,000 participants",
+      "theme": "Track 1: vibe coding, shipping a live product with any AI tools (Claude, Cursor, Lovable, etc.). Track 2: AI workflows on Xpectrum's canvas"
     },
     {
       "id": "auto-unstop-1852523",
       "title": "CODEATHON '27 – Innovate. Build. Transform.",
       "kind": "hackathon",
-      "end": "2027-01-04",
+      "end": "2027-01-28",
       "deadline": "2027-01-03",
       "city": "Coimbatore",
       "region": "tamilnadu",
-      "mode": "In person",
+      "mode": "Online idea round, then an 8-hour offline final",
       "venue": "Sri Eshwar College of Engineering",
-      "address": "Coimbatore, Tamil Nadu",
-      "organizer": "Sri Eshwar College of Engineering (SECE)",
-      "cost": "Free",
-      "team": "4–6",
-      "eligibility": "Engineering Students, Undergraduate",
-      "summary": "Organized by: Department of Computer and Communication Engineering (CCE), Sri Eshwar College of Engineering, Coimbatore. CODEATHON '27 is an inter-college hackathon designed to bring together innovative thinkers, developers, designers, and problem-solvers to transform real-world…",
+      "address": "Sri Eshwar College of Engineering, Coimbatore",
+      "organizer": "Department of Computer and Communication Engineering, Sri Eshwar College of Engineering (part of THIRAN '27)",
+      "cost": "Free (no fee listed)",
+      "team": "4 to 6; cross-college teams need organiser approval",
+      "eligibility": "Engineering students from any recognised college",
+      "summary": "Register on Unstop by 3 Jan. Round 1: online project proposal, 2–6 Jan 2027. Shortlisted teams build for 8 hours on campus on 28 Jan 2027.",
       "url": "https://unstop.com/hackathons/codeathon-27-innovate-build-transform-sri-eshwar-college-of-engineering-sece-1852523",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "CODEATHON '27 on Unstop",
           "url": "https://unstop.com/hackathons/codeathon-27-innovate-build-transform-sri-eshwar-college-of-engineering-sece-1852523"
         }
       ],
-      "fit": 60,
-      "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "10 Dec 2026",
+      "fit": 50,
+      "fitReason": "Free, with an AI track and a free online first round. But it needs a team of at least 4, the final is only 8 hours long, and Coimbatore is about 8 hours away.",
+      "auto": false,
+      "verifiedAt": "11 Dec 2026",
       "isNew": true,
       "added": "2026-12-10",
-      "prizes": "₹35,000 in cash prizes (total listed)"
+      "prizes": "₹20,000 / ₹10,000 / ₹5,000, plus special mentions per domain",
+      "start": "2027-01-28",
+      "theme": "AI and automation, blockchain/cybersecurity/fintech, smart and sustainable tech"
     },
     {
       "id": "auto-unstop-1852427",
@@ -8632,62 +8637,6 @@
       "added": "2026-12-10"
     },
     {
-      "id": "auto-knowafest-winter-internship-2026-2027-kpriet-2026-12-14",
-      "title": "WINTER INTERNSHIP 2026–2027 | KPRIET",
-      "kind": "competition",
-      "start": "2026-12-14",
-      "end": "2026-12-19",
-      "city": "Coimbatore",
-      "region": "tamilnadu",
-      "mode": "In person",
-      "venue": "Digital Systems and Networks Lab & Centre for Smart Antenna Systems and Measurements Lab, KPRIET",
-      "address": "Coimbatore, Tamil Nadu",
-      "organizer": "KPR Institute of Engineering and Technology",
-      "summary": "Ready to explore the exciting world of Antenna Design, Simulation, Fabrication and Testing?The Centre for Smart Antenna Systems and Measurements (SASM), Department of Electronics and Communication Engineering, KPR Institute of Engineering and Technology, is pleased to announce its Winter Internship…",
-      "url": "https://www.knowafest.com/event/winter-internship-2026-2027-kpriet",
-      "sources": [
-        {
-          "title": "Knowafest",
-          "url": "https://www.knowafest.com/event/winter-internship-2026-2027-kpriet"
-        }
-      ],
-      "fit": 49,
-      "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "10 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-10"
-    },
-    {
-      "id": "auto-unstop-1853268",
-      "title": "AARAMBH -The HR Hackathon",
-      "kind": "hackathon",
-      "end": "2027-01-31",
-      "deadline": "2027-01-31",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "Mishuk Labs",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "All",
-      "summary": "Bring It to Life | The Vibe Coding HR Hackathon. AARAMBH 2027 is a virtual innovation competition that brings together HR students and working professionals to solve real-world HR challenges using AI, vibe coding and workflow automation.",
-      "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "10 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-10"
-    },
-    {
       "id": "auto-unstop-1852166",
       "title": "MLCodefest Hackathon",
       "kind": "hackathon",
@@ -8778,11 +8727,13 @@
   ],
   "lastAutoRun": "10 Dec 2026",
   "removed": [
+    "auto-knowafest-winter-internship-2026-2027-kpriet-2026-12-14",
     "auto-unstop-1799780",
     "auto-unstop-1799782",
     "auto-unstop-1805783",
     "auto-unstop-1839978",
     "auto-unstop-1841214",
-    "auto-unstop-1849795"
+    "auto-unstop-1849795",
+    "auto-unstop-1853268"
   ]
 }
