@@ -15,7 +15,7 @@
     },
     "Luma": {
       "ok": true,
-      "found": 49
+      "found": 51
     },
     "Eventopia": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "Knowafest": {
       "ok": true,
-      "found": 10
+      "found": 11
     },
     "India Hackathons": {
       "ok": true,
@@ -34,7 +34,7 @@
       "found": 439
     }
   },
-  "added": 8,
-  "refreshed": 112,
-  "removed": 8
+  "added": 5,
+  "refreshed": 117,
+  "removed": 0
 }
