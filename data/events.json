@@ -6213,7 +6213,8 @@
       "auto": true,
       "verifiedAt": "11 Dec 2026",
       "isNew": false,
-      "added": "2026-12-04"
+      "added": "2026-12-04",
+      "warning": "Internshala lists it as 5–6 Feb 2027 at KPR Institute, Coimbatore, with a ₹599 per person fee and a 20 Jan deadline; Unstop shows 27 Jan."
     },
     {
       "id": "auto-unstop-1814983",
@@ -8654,6 +8655,38 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "microhack-27-srm-easwari",
+      "title": "MICROHACK'27: 36-hour embedded and edge AI hackathon (SRM Easwari)",
+      "kind": "hackathon",
+      "start": "2027-02-25",
+      "end": "2027-02-27",
+      "deadline": "2027-01-23",
+      "city": "Chennai",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "Geetham Auditorium, SRM Easwari Engineering College",
+      "address": "SRM Easwari Engineering College, Ramapuram, Chennai",
+      "organizer": "Microchip Centre for Edge and Embedded Intelligence, SRM Easwari Engineering College",
+      "cost": "Free",
+      "team": "2 to 4",
+      "eligibility": "College and university students across India",
+      "prizes": "Microchip development kits and other prizes (no cash amounts listed)",
+      "theme": "Embedded systems and edge AI: Industry 5.0/smart manufacturing, automotive embedded systems, medical imaging and smart healthcare",
+      "summary": "36-hour national hackathon starting 25 Feb 2027 (winners announced 27 Feb). Register by 23 Jan 2027.",
+      "url": "https://internshala.com/competitions/microhack-27-national-hackathon/",
+      "sources": [
+        {
+          "title": "Internshala listing",
+          "url": "https://internshala.com/competitions/microhack-27-national-hackathon/"
+        }
+      ],
+      "verifiedAt": "11 Dec 2026",
+      "fit": 46,
+      "fitReason": "Free, in Chennai, backed by Microchip, with edge AI topics. But it's embedded/hardware-heavy and there's no cash prize.",
       "isNew": true,
       "added": "2026-12-11"
     }

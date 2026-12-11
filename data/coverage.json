@@ -36,8 +36,8 @@
     "G": {
       "checked": true,
       "partial": true,
-      "found": 0
+      "found": 1
     }
   },
-  "notes": "Reviewed Klymb AI Hackathon (online) and CODEATHON '27 (SECE Coimbatore) from the automatic check. Removed a winter internship listing (KPRIET) and an HR hackathon (Mishuk Labs), and now filter internships and HR hackathons out of the automatic check. Did no new wide searches today."
+  "notes": "Reviewed Klymb AI Hackathon (online) and CODEATHON '27 (SECE Coimbatore) from the automatic check. Removed a winter internship listing (KPRIET) and an HR hackathon (Mishuk Labs), and now filter internships and HR hackathons out of the automatic check. One wide search added MICROHACK'27 (SRM Easwari) and turned up a different deadline for HackNexus'27."
 }
