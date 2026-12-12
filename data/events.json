@@ -1,6 +1,6 @@
 {
-  "lastRun": "11 Dec 2026",
-  "added": 5,
+  "lastRun": "12 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -5845,33 +5845,36 @@
     },
     {
       "id": "auto-unstop-1836876",
-      "title": "INR 10.5 Lakh Odisha Energy Innovation Hackathon 2027 | Govt of Odisha × PanIIT",
+      "title": "Odisha Energy Innovation Hackathon 2027 (Govt of Odisha × PanIIT)",
       "kind": "hackathon",
-      "end": "2026-12-22",
+      "end": "2027-01-06",
       "deadline": "2026-12-15",
       "city": "Online",
       "region": "online",
-      "mode": "Online",
+      "mode": "Online (awards in Bhubaneswar on 9 Jan)",
       "venue": "Online",
-      "organizer": "PanIIT Alumni India",
+      "organizer": "PanIIT Alumni India with the Energy Department, Government of Odisha (PanIIT Odisha Summit 2027)",
       "cost": "Free",
-      "team": "1–5",
-      "eligibility": "All",
-      "summary": "PanIIT Alumni India, in collaboration with the Energy Department, Government of Odisha, invites you to the Odisha Energy Innovation Challenge & Hackathon 2027, part of the PanIIT Odisha Summit 2027.",
+      "team": "1 to 5",
+      "eligibility": "Students, startups, companies, researchers and professionals",
+      "summary": "Stage 1: concept pitch by 15 Dec. Stage 2: build a working prototype, 16 Dec to 3 Jan. Finals: online demos on 4–5 Jan 2027, winners on 6 Jan.",
       "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Odisha Energy Hackathon on Unstop",
           "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "11 Dec 2026",
+      "fit": 62,
+      "fitReason": "Free, online and solo-friendly, with a government sponsor, big prizes and real AI/ML problems. But it's open to professionals and startups too, and the concept pitch is due 15 Dec.",
+      "auto": false,
+      "verifiedAt": "12 Dec 2026",
       "isNew": false,
       "added": "2026-12-02",
-      "prizes": "₹1,75,000 in cash prizes (total listed)"
+      "prizes": "₹1,00,000 / ₹50,000 / ₹25,000 per Unstop (the title says a ₹10.5 lakh total pool)",
+      "start": "2026-12-16",
+      "theme": "AI/ML for Odisha's power sector: demand forecasting, smart meter analytics, power theft detection, transformer maintenance, rooftop solar, consumer grievances",
+      "warning": "You'll be competing with startups and professionals, not just students."
     },
     {
       "id": "auto-unstop-1839499",
@@ -7456,7 +7459,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7487,7 +7490,7 @@
       "fitReason": "Auto-scored: a long trip to Patna, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7516,7 +7519,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "8 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7547,7 +7550,7 @@
       "fitReason": "Auto-scored: a long trip to Mohali, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7576,7 +7579,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7606,7 +7609,7 @@
       "fitReason": "A big-name fest in Tamil Nadu with real industry problems and free online first rounds. But it's hardware-only (you need a working prototype), which is less your area than AI software, and you need a team of 2+.",
       "auto": false,
       "verifiedAt": "9 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08",
       "theme": "Hardware problem statements from Constelli Signals (defence) and VyomIC (space tech), plus industrial automation",
       "perks": "Certificate of participation for all teams"
@@ -7637,7 +7640,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7666,7 +7669,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7697,7 +7700,7 @@
       "fitReason": "Auto-scored: a long trip to Karjat, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7728,7 +7731,7 @@
       "fitReason": "Auto-scored: a long trip to Bhopal, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7755,7 +7758,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7782,7 +7785,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -7809,7 +7812,7 @@
       "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-08"
     },
     {
@@ -8493,7 +8496,7 @@
     },
     {
       "id": "auto-unstop-1854634",
-      "title": "DevSprint 2027 - National Online Hackathon",
+      "title": "DevSprint 2027: national online hackathon (IBM User Group Jalandhar)",
       "kind": "hackathon",
       "end": "2026-12-26",
       "deadline": "2026-12-24",
@@ -8501,24 +8504,26 @@
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "IBM User Group Jalandhar",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "summary": "IBM buildathon 2027 is a national-level online hackathon organised by ibm user group jalandhar, bringing together student developers, innovators, and technology enthusiasts from across india to build practical solutions to real-world problems.",
+      "organizer": "IBM User Group Jalandhar (a community user group)",
+      "cost": "Free (no fee listed)",
+      "team": "1 to 4; inter-college allowed",
+      "eligibility": "UG and PG students from recognised Indian institutions",
+      "summary": "National online hackathon; register on Unstop by 24 Dec. The event ends 26 Dec.",
       "url": "https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-user-group-jalandhar-1854634",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "DevSprint 2027 on Unstop",
           "url": "https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-user-group-jalandhar-1854634"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "11 Dec 2026",
+      "fit": 52,
+      "fitReason": "Online, free and solo-friendly, with an AI track. But it's run by a community user group, not IBM itself, and no prize amounts are listed.",
+      "auto": false,
+      "verifiedAt": "12 Dec 2026",
       "isNew": true,
-      "added": "2026-12-11"
+      "added": "2026-12-11",
+      "prizes": "Winner and two runner-up places (amounts not listed)",
+      "theme": "AI and generative AI, cloud and DevOps, cybersecurity, open innovation"
     },
     {
       "id": "auto-unstop-1854919",
@@ -8691,35 +8696,6 @@
       "added": "2026-12-11"
     },
     {
-      "id": "auto-unstop-1852528",
-      "title": "Digital Safety Hackathon 2026 (Sample Listing)",
-      "kind": "hackathon",
-      "end": "2026-12-24",
-      "deadline": "2026-12-23",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "Birla Institute of Technology & Science, Pilani Campus",
-      "cost": "Free",
-      "team": "2–4",
-      "eligibility": "Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "summary": "Participants will work on real problems in child digital safety, including online abuse reporting, cyber awareness for children and caregivers, and safer platform design. Round 1: MCQ quiz (30 minutes, 20 to 30 questions, no negative marking).",
-      "url": "https://unstop.com/hackathons/digital-safety-hackathon-2026-sample-listing-bits-1852528",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/digital-safety-hackathon-2026-sample-listing-bits-1852528"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "11 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-11"
-    },
-    {
       "id": "auto-unstop-1823424",
       "title": "Hack Sangram",
       "kind": "hackathon",
@@ -8846,6 +8822,7 @@
     "auto-unstop-1839978",
     "auto-unstop-1841214",
     "auto-unstop-1849795",
+    "auto-unstop-1852528",
     "auto-unstop-1853268"
   ]
 }
