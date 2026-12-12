@@ -3,11 +3,11 @@
   "sources": {
     "Unstop": {
       "ok": true,
-      "found": 273
+      "found": 279
     },
     "Devfolio": {
       "ok": true,
-      "found": 24
+      "found": 25
     },
     "Hack2Skill": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Luma": {
       "ok": true,
-      "found": 56
+      "found": 43
     },
     "Eventopia": {
       "ok": true,
@@ -34,7 +34,7 @@
       "found": 439
     }
   },
-  "added": 15,
-  "refreshed": 104,
-  "removed": 9
+  "added": 9,
+  "refreshed": 106,
+  "removed": 0
 }

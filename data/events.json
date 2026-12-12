@@ -1,6 +1,6 @@
 {
   "lastRun": "12 Dec 2026",
-  "added": 15,
+  "added": 9,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -471,7 +471,7 @@
       "fit": 52,
       "fitReason": "Auto-scored: in your state or next door, free, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "11 Dec 2026",
+      "verifiedAt": "12 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
       "summary": "Reverse CodingX – Shaastra 2027. Ever wondered if you could work backwards from an output to uncover the logic behind it? Reverse CodingX is back with a fresh set of brain-teasing challenges that put your logical thinking and problem-solving skills to the test.",
@@ -7748,35 +7748,6 @@
       "added": "2026-12-09"
     },
     {
-      "id": "auto-unstop-1847570",
-      "title": "Don't Just Build Websites, Build Systems: Your Journey into Web & Backend Development",
-      "kind": "workshop",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "TechBairn Research",
-      "cost": "Free",
-      "team": "1",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Arts, Commerce, Sciences & Others",
-      "summary": "Time: As per the event schedule. Creating a successful web application requires more than designing attractive pages. It involves building systems that process information, manage data, communicate with servers, and deliver smooth experiences to users.",
-      "url": "https://unstop.com/workshops-webinars/dont-just-build-websites-build-systems-your-journey-into-web-backend-development-techbairn-research-1847570",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/workshops-webinars/dont-just-build-websites-build-systems-your-journey-into-web-backend-development-techbairn-research-1847570"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "12 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-09"
-    },
-    {
       "id": "auto-luma-evt-VQKNZ2XHEkbbY6y",
       "title": "Deep-Tech Fridays by Java Capital",
       "kind": "meetup",
@@ -8068,7 +8039,7 @@
       "fit": 61,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "11 Dec 2026",
+      "verifiedAt": "12 Dec 2026",
       "isNew": true,
       "added": "2026-12-10"
     },
@@ -8508,7 +8479,7 @@
       "id": "auto-unstop-1856112",
       "title": "EBHIGNA 2K27 Bug2Gold",
       "kind": "hackathon",
-      "end": "2026-12-25",
+      "end": "2027-01-08",
       "deadline": "2026-12-25",
       "city": "Online",
       "region": "online",
@@ -8535,7 +8506,7 @@
     },
     {
       "id": "auto-unstop-1847407",
-      "title": "Sherlock'D : A Detective-Themed Capture the Flag Challenge",
+      "title": "Sherlock'D : A Detective-Themed CTF Challenge",
       "kind": "hackathon",
       "end": "2027-01-30",
       "deadline": "2026-12-18",
@@ -8546,7 +8517,7 @@
       "organizer": "R.V. College of Engineering (RVCE), Bangalore",
       "cost": "Free",
       "team": "1–3",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "eligibility": "All",
       "summary": "A case has landed on our desk, and we need detectives. Google Developer Groups On Campus RVCE presents Sherlock'D, a mystery-themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed.",
       "url": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
       "sources": [
@@ -8882,6 +8853,256 @@
       ],
       "fit": 54,
       "fitReason": "Auto-scored: online, no travel. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "12 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "auto-unstop-1858368",
+      "title": "EnCode 2027: Code To Innovate",
+      "kind": "hackathon",
+      "end": "2027-01-23",
+      "deadline": "2026-12-31",
+      "city": "Guwahati",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Guwahati",
+      "address": "Guwahati, Assam",
+      "organizer": "Indian Institute of Technology (IIT), Guwahati",
+      "cost": "Free",
+      "team": "1–4",
+      "eligibility": "All",
+      "prizes": "₹1,00,000 in cash prizes (total listed)",
+      "summary": "Are you ready to turn your ideas into AI-powered solutions for real-world challenges? EnCode 2026 , the fifth edition of UDGAM's flagship AI Hackathon at IIT Guwahati, brings together aspiring developers, innovators, and problem-solvers to explore the possibilities of Artificial…",
+      "url": "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Guwahati, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "12 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "auto-unstop-1856637",
+      "title": "First Orbit — Build using Kepler",
+      "kind": "hackathon",
+      "end": "2026-12-29",
+      "deadline": "2026-12-29",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "AI Charge labs",
+      "cost": "Free",
+      "team": "1–4",
+      "eligibility": "All",
+      "prizes": "₹30,000 in cash prizes (total listed)",
+      "summary": "First Orbit — Build Using Kepler. First Orbit is a national online hackathon by AiChargeLabs, the team behind Kepler. Build any app with Kepler, bring your own AI model, share what you made, and compete for the prizes.",
+      "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "12 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "auto-unstop-1855776",
+      "title": "Is Vibe Coding Enough to Build AI Products?",
+      "kind": "workshop",
+      "end": "2026-12-19",
+      "deadline": "2026-12-19",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Manathanshala Pvt. Ltd.",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "All",
+      "summary": "Date: Saturday, 19 December 2026. Meeting link: Will be shared with registered participants before the session. AI tools can now generate code and build applications. But does that mean engineers no longer need Machine Learning, Deep Learning or software engineering fundamentals?",
+      "url": "https://unstop.com/workshops-webinars/is-vibe-coding-enough-to-build-ai-products-manathanshala-pvt-ltd-1855776",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/is-vibe-coding-enough-to-build-ai-products-manathanshala-pvt-ltd-1855776"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "12 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "auto-luma-evt-5t403ZsqH3W6KZ7",
+      "title": "Bengaluru Startup Meetup",
+      "kind": "meetup",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "7th Block, Bengaluru, India",
+      "organizer": "eChai Ventures",
+      "cost": "Free",
+      "url": "https://luma.com/cllc3mcn",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/cllc3mcn"
+        }
+      ],
+      "fit": 58,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "12 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "auto-luma-evt-o8goYyLmh7oV76U",
+      "title": "Did My Prompt Change Break the Agent? Build a Judge That Knows | Hack Hour by Bolna",
+      "kind": "hackathon",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "1st Sector, Bengaluru, India",
+      "organizer": "Vikram Bhandari",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/MBsummit-bolna",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/MBsummit-bolna"
+        }
+      ],
+      "fit": 61,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "12 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "auto-luma-evt-940gR5OIlYl5B78",
+      "title": "Review the Proof, Not the Diff: Trust the Code Your Agent Ships | Hack Hour by Quire",
+      "kind": "hackathon",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "1st Sector, Bengaluru, India",
+      "organizer": "Vikram Bhandari",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/MBsummit-quire",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/MBsummit-quire"
+        }
+      ],
+      "fit": 61,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "12 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "auto-luma-evt-L1NuvCMTxtANBrE",
+      "title": "Train Your Own Language Model on an 8 GB MacBook Air | Hack Hour by Ferrotensor",
+      "kind": "hackathon",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "1st Sector, Bengaluru, India",
+      "organizer": "Vikram Bhandari",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/MBsummit-ferrotensor",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/MBsummit-ferrotensor"
+        }
+      ],
+      "fit": 53,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "12 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "auto-luma-evt-YXl6iZL1Vq6pub5",
+      "title": "The AI Traffic Jam: Building Open Scale-Up and Scale-Out Networks",
+      "kind": "meetup",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "LRDE Layout, Bengaluru, India",
+      "organizer": "OJone",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/e3ljlwhb",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/e3ljlwhb"
+        }
+      ],
+      "fit": 58,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "12 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "auto-luma-evt-PoxAf4wk1RUB1ql",
+      "title": "Hands-On with MCP: Building AI Integrations Using Codex",
+      "kind": "workshop",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "city": "Ettimadai",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "address": "Amrita University, Ettimadai, India",
+      "organizer": "Vinayak S",
+      "cost": "Free",
+      "url": "https://luma.com/2661sblg",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/2661sblg"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
       "isNew": true,
