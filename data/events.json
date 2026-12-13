@@ -1,6 +1,6 @@
 {
-  "lastRun": "12 Dec 2026",
-  "added": 9,
+  "lastRun": "13 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7625,7 +7625,7 @@
       "verifiedAt": "9 Dec 2026",
       "fit": 64,
       "fitReason": "A serious AI hackathon at an NIT in Kerala, with good prizes and a free idea round. But the idea is due tomorrow (10 Dec), you need a team of 3–4, and shortlisted teams pay ₹3,000.",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09"
     },
     {
@@ -7657,7 +7657,7 @@
       "verifiedAt": "9 Dec 2026",
       "fit": 38,
       "fitReason": "A strong AI theme and IIT venue with a big prize pool, but ₹1,000 per person and Tirupati is a long trip.",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09"
     },
     {
@@ -7686,7 +7686,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09"
     },
     {
@@ -7715,7 +7715,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09"
     },
     {
@@ -7744,7 +7744,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09"
     },
     {
@@ -7771,7 +7771,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "11 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09"
     },
     {
@@ -7798,7 +7798,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09"
     },
     {
@@ -7825,7 +7825,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09"
     },
     {
@@ -7852,7 +7852,7 @@
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "9 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09"
     },
     {
@@ -7881,7 +7881,7 @@
       "fitReason": "Your own district, free, run by the District Collector's office with StartupTN, and the problems are real local public-service issues where you know the context. Only a presentation is needed to apply. No cash prize is listed, and the final date isn't announced yet.",
       "auto": false,
       "verifiedAt": "10 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-09",
       "deadline": "2027-01-11",
       "organizer": "District Administration of Kanniyakumari, with StartupTN",
@@ -9088,10 +9088,10 @@
       "kind": "workshop",
       "start": "2026-12-16",
       "end": "2026-12-16",
-      "city": "Ettimadai",
+      "city": "Ettimadai, Coimbatore",
       "region": "tamilnadu",
       "mode": "In person",
-      "address": "Amrita University, Ettimadai, India",
+      "address": "Amrita campus, Ettimadai, Coimbatore, Tamil Nadu",
       "organizer": "Vinayak S",
       "cost": "Free",
       "url": "https://luma.com/2661sblg",
@@ -9101,12 +9101,15 @@
           "url": "https://luma.com/2661sblg"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "12 Dec 2026",
+      "fit": 20,
+      "fitReason": "Relevant topic (MCP, AI coding agents), but it's sold out, on a campus about 8 hours away, and only 2 hours long.",
+      "auto": false,
+      "verifiedAt": "13 Dec 2026",
       "isNew": true,
-      "added": "2026-12-12"
+      "added": "2026-12-12",
+      "venue": "Anugraha Hall AB3, Amrita Vishwa Vidyapeetham",
+      "summary": "2-hour hands-on session on building AI integrations with MCP using Codex, 16 Dec, 4:30 to 6:30 PM.",
+      "warning": "SOLD OUT on Luma (as of 13 Dec). It's held on Amrita's campus and seems aimed at Amrita students."
     }
   ],
   "lastAutoRun": "12 Dec 2026",

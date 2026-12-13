@@ -408,7 +408,7 @@ for (const raw of found) {
   if (!byId.has(e.id) && existingAuto.some((x) => x.id !== e.id && sameEvent(x, e))) continue; // already listed from another site
   const orgKey = `${e.region === "online" ? "on" : e.region === "india" ? "far" : "off"}|${(e.organizer || "").toLowerCase()}`;
   perOrg[orgKey] = (perOrg[orgKey] || 0) + 1;
-  if (e.organizer && perOrg[orgKey] > (e.region === "online" ? 2 : e.region === "india" ? 3 : 12)) continue; // one organizer can't flood the list
+  if (e.organizer && perOrg[orgKey] > (e.region === "online" ? 2 : e.region === "india" ? 3 : 6)) continue; // one organizer can't flood the list
   keptThisRun.push(e);
   Object.assign(e, score(e), { auto: true, verifiedAt: NICE });
   const prev = byId.get(e.id);
