@@ -5778,7 +5778,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "10 Dec 2026",
+      "verifiedAt": "13 Dec 2026",
       "isNew": false,
       "added": "2026-12-06"
     },
@@ -6195,8 +6195,8 @@
       "id": "auto-unstop-1845342",
       "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
       "kind": "hackathon",
-      "end": "2027-01-06",
-      "deadline": "2026-12-31",
+      "end": "2027-01-10",
+      "deadline": "2027-01-03",
       "city": "Online",
       "region": "online",
       "mode": "Online",
@@ -8736,6 +8736,323 @@
       ],
       "fit": 60,
       "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-unstop-1856976",
+      "title": "HackNITR 8.0",
+      "kind": "hackathon",
+      "end": "2027-01-14",
+      "deadline": "2027-01-14",
+      "city": "Rourkela",
+      "region": "india",
+      "mode": "In person",
+      "venue": "NIT Rourkela",
+      "address": "Rourkela, Odisha",
+      "organizer": "National Institute of Technology (NIT), Rourkela",
+      "cost": "Free",
+      "team": "1–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "summary": "countless ideas turned into reality. and we're just getting started. Organised by opencode dsc, nit rourkela, hacknitr returns with its eighth edition, bringing together some of the brightest minds from across the country for one of india's most prestigious student-led…",
+      "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976"
+        }
+      ],
+      "fit": 43,
+      "fitReason": "Auto-scored: a long trip to Rourkela, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-unstop-1844967",
+      "title": "Hackwise: The Hackathon Event | IRIS'27",
+      "kind": "hackathon",
+      "end": "2027-01-24",
+      "deadline": "2026-12-19",
+      "city": "Indore",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Indian Institute of Management, Indore",
+      "address": "Indore, Madhya Pradesh",
+      "organizer": "Indian Institute of Management (IIM), Indore",
+      "cost": "Free",
+      "team": "2–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "prizes": "₹60,000 in cash prizes (total listed)",
+      "summary": "The IEEE Technology and Engineering Management Society (TEMS) Chapter at IIM Indore is proud to present its Hackathon as part of the annual fest IRIS at IIM Indore.",
+      "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967"
+        }
+      ],
+      "fit": 43,
+      "fitReason": "Auto-scored: a long trip to Indore, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-unstop-1850696",
+      "title": "HackCrypt 2.0: Beyond the Red Line",
+      "kind": "hackathon",
+      "end": "2026-12-22",
+      "deadline": "2026-12-22",
+      "city": "Mumbai",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Thakur ramnarayan college of arts and commerce ",
+      "address": "Mumbai, Maharashtra",
+      "organizer": "Thakur Ramnarayan College of Arts and Commerce",
+      "cost": "Free",
+      "team": "2–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "prizes": "₹1,00,000 in cash prizes (total listed)",
+      "summary": "30-Hour National & International Level College Hackathon hosted at Thakur Ramnarayan College of Arts and Commerce (TRCAC), Dahisar (East), Mumbai, Maharashtra, India. Organized by DevClub TRCAC, the official student-driven development community under the Department of B.Sc.",
+      "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696"
+        }
+      ],
+      "fit": 43,
+      "fitReason": "Auto-scored: a long trip to Mumbai, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-unstop-1850510",
+      "title": "Startup Baithak – Patna",
+      "kind": "workshop",
+      "end": "2026-12-26",
+      "deadline": "2026-12-25",
+      "city": "Patna",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Quad AI School of Technology & Business, Gigaspace, Rajeev Nagar, Patna, Bihar",
+      "address": "Patna, Bihar",
+      "organizer": "S2S",
+      "cost": "Free",
+      "team": "1–5",
+      "eligibility": "All",
+      "summary": "Startup Baithak-Patna is an offline founder meetup designed to bring together entrepreneurs, aspiring founders, startup enthusiasts, and innovators under one roof. The event will provide a space for meaningful conversations, networking, idea sharing, and startup pitching.",
+      "url": "https://unstop.com/workshops-webinars/startup-baithak-patna-s2s-1850510",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/startup-baithak-patna-s2s-1850510"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Patna, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-unstop-1844813",
+      "title": "Build Real Gen AI Systems: LLMs, RAG, Agents & MCP – Live Deep-Dive",
+      "kind": "workshop",
+      "end": "2026-12-21",
+      "deadline": "2026-12-21",
+      "city": "Hyderabad",
+      "region": "india",
+      "mode": "In person",
+      "venue": "3rd Floor, Nilgiri Block, ADITYA ENCLAVE, 302, Ameerpet, Hyderabad, Telangana 500038",
+      "address": "Hyderabad, Telangana",
+      "organizer": "RaiseTech",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Experienced Professionals, Fresher",
+      "summary": "This session is about building real Gen AI systems. Join this live technical webinar on 21 December, 7:30 – 9:00 AM , led by an industry expert with extensive hands-on experience . You'll get a deep look at how production Gen AI systems are designed, tested and deployed.",
+      "url": "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-raisetech-1844813",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/gen-ai-development-build-evaluate-deploy-real-ai-systems-technical-deep-dive-webinar-raisetech-1844813"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-unstop-1843907",
+      "title": "AI - Twin Beacons",
+      "kind": "competition",
+      "end": "2027-02-13",
+      "deadline": "2027-02-13",
+      "city": "Chennai",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "address": "Chennai, Tamil Nadu",
+      "organizer": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "cost": "Free",
+      "team": "2–3",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "prizes": "₹22,000 in cash prizes (total listed)",
+      "summary": "Twin Beacons invites teams to use AI to tell the same overlooked community challenge twice: first through an emotional video, \"The Heart,\" and then through a respectful humorous video, \"The Spark.\" Each 30–45-second video should communicate the challenge and point towards a…",
+      "url": "https://unstop.com/competitions/twin-beacons-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843907",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/competitions/twin-beacons-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843907"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-luma-evt-fEdSIIgQNy6fqWB",
+      "title": "ByteBound | AI & the Mystery Coding Challenge",
+      "kind": "meetup",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "University Campus, Bengaluru, India",
+      "organizer": "Ansh Raj",
+      "cost": "Free",
+      "url": "https://luma.com/gcawftnm",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/gcawftnm"
+        }
+      ],
+      "fit": 58,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-luma-evt-wEBHo4595kP49Wg",
+      "title": "AI Townhall : By Bharat1.ai",
+      "kind": "meetup",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "city": "Chikkakannalli",
+      "region": "india",
+      "mode": "In person",
+      "address": "Carmelaram, Chikkakannalli, India",
+      "organizer": "B1’s by Bharat1.ai",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/ze17fjez",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/ze17fjez"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Chikkakannalli, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-luma-evt-BIlQFXTg8dXEgvI",
+      "title": "[Bangalore] Enterprise AI Meetup (December Edition)",
+      "kind": "meetup",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "Bellandur, Bengaluru, India",
+      "organizer": "AICamp admin",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/kjj2efjt",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/kjj2efjt"
+        }
+      ],
+      "fit": 58,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-luma-evt-cJneiOuiBocLXZ9",
+      "title": "Beyond the Black Box: Observability in the Age of AI",
+      "kind": "meetup",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "Garden Layout, Bengaluru, India",
+      "organizer": "Pritesh",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/9yqqenri",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/9yqqenri"
+        }
+      ],
+      "fit": 58,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "13 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "auto-luma-evt-thHeR8KPDmCLlqd",
+      "title": "Logitech MX Roadshow 2: AI IDEs & Agentic Workflows | HYD Edition",
+      "kind": "meetup",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "city": "Hyderabad",
+      "region": "india",
+      "mode": "In person",
+      "address": "Kondapur, Hyderabad, India",
+      "organizer": "Hack Culture",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/5soecx2h",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/5soecx2h"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "13 Dec 2026",
       "isNew": true,

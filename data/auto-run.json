@@ -3,7 +3,7 @@
   "sources": {
     "Unstop": {
       "ok": true,
-      "found": 279
+      "found": 276
     },
     "Devfolio": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Luma": {
       "ok": true,
-      "found": 39
+      "found": 37
     },
     "Eventopia": {
       "ok": true,
@@ -35,6 +35,6 @@
     }
   },
   "added": 11,
-  "refreshed": 93,
-  "removed": 21
+  "refreshed": 99,
+  "removed": 0
 }
