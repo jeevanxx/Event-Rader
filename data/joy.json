@@ -3,6 +3,13 @@
   "source": "https://joyuniversity.edu.in/Latest-Events",
   "items": [
     {
+      "title": "Christmas Celebrations",
+      "date": "2026-12-12",
+      "kind": "campus",
+      "url": "https://joyuniversity.edu.in/Event-Listing/457",
+      "tech": false
+    },
+    {
       "title": "Bar Council of India (BCI) Mock Inspection",
       "date": "2026-12-09",
       "kind": "campus",

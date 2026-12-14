@@ -1,6 +1,6 @@
 {
   "lastRun": "14 Dec 2026",
-  "added": 3,
+  "added": 6,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -2395,7 +2395,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "1 Dec 2026",
+      "verifiedAt": "14 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -3087,7 +3087,7 @@
       "fit": 45,
       "fitReason": "Auto-scored: in your state or next door, paid. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
-      "verifiedAt": "11 Dec 2026",
+      "verifiedAt": "14 Dec 2026",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -6793,8 +6793,8 @@
       "id": "auto-unstop-1849222",
       "title": "AI Won't Replace You. But Someone Using AI Will",
       "kind": "workshop",
-      "end": "2026-12-15",
-      "deadline": "2026-12-15",
+      "end": "2026-12-22",
+      "deadline": "2026-12-22",
       "city": "Online",
       "region": "online",
       "mode": "Online",
@@ -6812,7 +6812,7 @@
         }
       ],
       "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "14 Dec 2026",
       "isNew": false,
@@ -8662,6 +8662,174 @@
       ],
       "fit": 58,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "14 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-14"
+    },
+    {
+      "id": "auto-unstop-1856117",
+      "title": "Free Live Webinar on Generative AI (Gen AI) | Quality Thought",
+      "kind": "workshop",
+      "end": "2026-12-20",
+      "deadline": "2026-12-20",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Quality Thought Info Systems",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Experienced Professionals, Fresher",
+      "summary": "Are you interested in learning Generative Artificial Intelligence (Gen AI) and discovering how AI is changing the future of technology? Join Quality Thought for an exclusive Free Live Online Webinar on Generative AI (Gen AI) Training on 21 December 2026 at 07:30 AM onwards.",
+      "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-generative-ai-gen-ai-quality-thought-quality-thought-info-systems-1856117",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-generative-ai-gen-ai-quality-thought-quality-thought-info-systems-1856117"
+        }
+      ],
+      "fit": 45,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "14 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-14"
+    },
+    {
+      "id": "auto-unstop-1847570",
+      "title": "Don't Just Build Websites, Build Systems: Your Journey into Web & Backend Development",
+      "kind": "workshop",
+      "end": "2026-12-31",
+      "deadline": "2026-12-31",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "TechBairn Research",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Arts, Commerce, Sciences & Others",
+      "summary": "Time: As per the event schedule. Creating a successful web application requires more than designing attractive pages. It involves building systems that process information, manage data, communicate with servers, and deliver smooth experiences to users.",
+      "url": "https://unstop.com/workshops-webinars/dont-just-build-websites-build-systems-your-journey-into-web-backend-development-techbairn-research-1847570",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/dont-just-build-websites-build-systems-your-journey-into-web-backend-development-techbairn-research-1847570"
+        }
+      ],
+      "fit": 45,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "14 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-14"
+    },
+    {
+      "id": "auto-unstop-1855499",
+      "title": "Akashvani.Ai",
+      "kind": "competition",
+      "end": "2026-12-18",
+      "deadline": "2026-12-17",
+      "city": "Gurgaon",
+      "region": "india",
+      "mode": "In person",
+      "venue": "CDS Tower, Masters' Union, DLF Cyber City, Gurugram, Haryana",
+      "address": "Gurgaon, Haryana",
+      "organizer": "Masters' Union School of Business",
+      "cost": "Free",
+      "team": "1–2",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+      "prizes": "₹7,000 in cash prizes (total listed)",
+      "summary": "Akashvani.ai is where you build yours. Voice is how people talk to businesses: support lines, bookings, order confirmations, admissions calls. Akashvani.ai is a hands-on voice AI workshop and hackathon by the AI & Analytics Wing, Masters' Union.",
+      "url": "https://unstop.com/competitions/akashvaniai-masters-union-school-of-business-1855499",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/competitions/akashvaniai-masters-union-school-of-business-1855499"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Gurgaon, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "14 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-14"
+    },
+    {
+      "id": "auto-luma-evt-DmHNoB257GXDAxE",
+      "title": "The Robotic Colloquium 2",
+      "kind": "meetup",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "address": "NGR Layout, Bengaluru, India",
+      "organizer": "Jyoti Prabha",
+      "cost": "Free",
+      "url": "https://luma.com/5yg8s6bx",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/5yg8s6bx"
+        }
+      ],
+      "fit": 50,
+      "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "14 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-14"
+    },
+    {
+      "id": "auto-luma-evt-iBbdvjd6RWOsU2a",
+      "title": "Enabling CompliantGrowth for Voice AI in India",
+      "kind": "meetup",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "city": "Mumbai",
+      "region": "india",
+      "mode": "In person",
+      "address": "Hanuman Nagar, Mumbai, India",
+      "organizer": "Ozonetel and Cloud Connect",
+      "cost": "Free",
+      "url": "https://luma.com/jdkyoh53",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/jdkyoh53"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "14 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-14"
+    },
+    {
+      "id": "auto-luma-evt-qIBNHoR7GBIGBVz",
+      "title": "AI Product Management Meetup",
+      "kind": "meetup",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "city": "Mumbai",
+      "region": "india",
+      "mode": "In person",
+      "address": "Navpada, Mumbai, India",
+      "organizer": "LoveKshitij Suryavanshi",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/7n9silcy",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/7n9silcy"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "14 Dec 2026",
       "isNew": true,
