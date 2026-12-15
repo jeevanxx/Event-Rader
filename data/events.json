@@ -1,6 +1,6 @@
 {
-  "lastRun": "14 Dec 2026",
-  "added": 6,
+  "lastRun": "15 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -4740,33 +4740,36 @@
     },
     {
       "id": "auto-unstop-1840412",
-      "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
+      "title": "OfEd Agent Engineering Hackathon 2027: build and measure AI agents",
       "kind": "hackathon",
-      "end": "2026-12-23",
-      "deadline": "2026-12-16",
+      "end": "2027-01-27",
+      "deadline": "2027-01-18",
       "city": "Online",
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Ofpeople Foundation",
+      "organizer": "OfEd, an initiative of OfPeople Foundation (non-profit)",
       "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹25,000 in cash prizes (total listed)",
-      "summary": "Anyone can demo an AI agent once. Engineers prove it works, with data and evals. This hackathon is about building an agent and measuring it. This is a free, fully online national hackathon by OfEd, an initiative of OfPeople Foundation, a non-profit.",
+      "team": "1 to 4; name one faculty mentor from your college",
+      "eligibility": "College students across India (UG, PG, freshers), any branch; no prior agent experience needed",
+      "prizes": "₹10,000 / ₹6,000 / ₹4,000, plus ₹2,500 for the best Tamil/Indic-language agent and ₹2,500 for the best social-impact agent",
+      "summary": "Round 1: submit a one-page approach and agent design by 18 Jan (YouTube kickoff on 11 Jan); about 100 teams are shortlisted. Round 2: a 48-hour online build, 22 Jan 6 PM to 24 Jan 6 PM, with a public GitHub repo, demo video and an eval set of 20+ tests showing baseline vs improved scores. Finale: top 10 demo online on 27 Jan.",
       "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "OfEd hackathon on Unstop",
           "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "13 Dec 2026",
+      "fit": 70,
+      "fitReason": "Free, online, solo-friendly and all about AI agents, with a prize for a Tamil-language agent and problems you know as a student. You need a faculty mentor's name, and the cash prizes are modest.",
+      "auto": false,
+      "verifiedAt": "15 Dec 2026",
       "isNew": false,
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "start": "2027-01-22",
+      "theme": "AI agents with evals: campus helpdesk, exam tutor (TNPSC/GATE), placement assistant, Tamil farmer advisory, grievance triage, or open track",
+      "bring": "Basic Python; free model tiers (Gemini, Groq, Hugging Face or local models) are fine"
     },
     {
       "id": "auto-unstop-1759192",
@@ -7224,7 +7227,7 @@
       "fitReason": "Auto-scored: a long trip to Jodhpur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "14 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11"
     },
     {
@@ -7255,7 +7258,7 @@
       "fitReason": "Auto-scored: a long trip to Karjat, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "14 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11"
     },
     {
@@ -7284,7 +7287,7 @@
       "fitReason": "Online, free and solo-friendly, with an AI track. But it's run by a community user group, not IBM itself, and no prize amounts are listed.",
       "auto": false,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11",
       "prizes": "Winner and two runner-up places (amounts not listed)",
       "theme": "AI and generative AI, cloud and DevOps, cybersecurity, open innovation"
@@ -7316,7 +7319,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "14 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11"
     },
     {
@@ -7343,7 +7346,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11"
     },
     {
@@ -7370,7 +7373,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11"
     },
     {
@@ -7397,7 +7400,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11"
     },
     {
@@ -7424,7 +7427,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11"
     },
     {
@@ -7456,7 +7459,7 @@
       "verifiedAt": "11 Dec 2026",
       "fit": 46,
       "fitReason": "Free, in Chennai, backed by Microchip, with edge AI topics. But it's embedded/hardware-heavy and there's no cash prize.",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11"
     },
     {
@@ -7483,7 +7486,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-11"
     },
     {
@@ -8584,37 +8587,6 @@
       "added": "2026-12-13"
     },
     {
-      "id": "auto-unstop-1851733",
-      "title": "cHRackdown - Challenge the Norm. Crack the Code",
-      "kind": "competition",
-      "end": "2027-02-12",
-      "deadline": "2027-01-20",
-      "city": "Bangalore",
-      "region": "bangalore",
-      "mode": "In person",
-      "venue": "Welingkar Institute of Management Development & Research, Bangalore - 102/103, Hosur Rd, next to BSNL Telephone Exchange, Electronic City Phase I, Konappana Agrahara, Bengaluru, Karnataka 560100.",
-      "address": "Bangalore, Karnataka",
-      "organizer": "Prin. L.N. Welingkar Institute of Management Development and Research, Bengaluru",
-      "cost": "Free",
-      "team": "2–3",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹75,000 in cash prizes (total listed)",
-      "summary": "cHRackdown is a three-round competition that puts participants at the heart of real-world workplace challenges, from testing HR expertise to navigating a future where humans and AI work side by side.",
-      "url": "https://unstop.com/competitions/crp-chrackdown-challenge-the-norm-crack-the-code-webiz-2027-prin-ln-welingkar-institute-of-management-developme-1851733",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/competitions/crp-chrackdown-challenge-the-norm-crack-the-code-webiz-2027-prin-ln-welingkar-institute-of-management-developme-1851733"
-        }
-      ],
-      "fit": 58,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "14 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-14"
-    },
-    {
       "id": "auto-luma-evt-LH2Iiaum0C7Ulfi",
       "title": "BrowserStack QA Meetup Bengaluru: Beyond Shift-Left - AI-Driven Quality and Security",
       "kind": "meetup",
@@ -8846,6 +8818,7 @@
     "auto-unstop-1839978",
     "auto-unstop-1841214",
     "auto-unstop-1849795",
+    "auto-unstop-1851733",
     "auto-unstop-1852528",
     "auto-unstop-1853268"
   ]

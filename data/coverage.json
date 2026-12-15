@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sections": {
     "A": {
       "checked": true,
@@ -39,5 +39,5 @@
       "found": 0
     }
   },
-  "notes": "Removed an Eventopia duplicate of HackZ'26 (already reviewed from Unstop). Reviewed AI - Twin Beacons (LIBA Chennai, an AI video contest). Now filtering out leader dinners, startup networking meetups, expos and 'baithak' listings from the automatic check. Light day: no new wide searches."
+  "notes": "Reviewed the OfEd Agent Engineering Hackathon (its idea round runs until 18 Jan, not 16 Dec as listed). Removed cHRackdown (an HR/management case contest). Light day: no new wide searches."
 }
