@@ -86,3 +86,6 @@ After the check, write `data/coverage.json`:
 }
 ```
 If a section could not be checked, set `checked: false` and say why in `notes`. Never claim a section was checked when it wasn't.
+
+## Daily message to Jeevan
+End the daily message with the best 1–3 open events he can register for and: "Reply 'register <name>' and I'll fill it in your Claude browser." He chose to be asked first, then have it registered. Registration happens in the built-in browser on his laptop: he signs in himself, Claude fills the form and shows it before submitting.

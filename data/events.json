@@ -1,6 +1,6 @@
 {
-  "lastRun": "15 Dec 2026",
-  "added": 9,
+  "lastRun": "16 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7342,7 +7342,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "15 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7371,7 +7371,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "15 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7400,7 +7400,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "15 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7429,7 +7429,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "15 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7456,7 +7456,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7483,7 +7483,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7509,7 +7509,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7536,7 +7536,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7563,7 +7563,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7590,7 +7590,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7616,7 +7616,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7643,7 +7643,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7670,7 +7670,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7696,7 +7696,7 @@
       "fitReason": "Auto-scored: online, no travel. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "14 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7727,7 +7727,7 @@
       "fitReason": "Auto-scored: a long trip to Guwahati, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "15 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7757,7 +7757,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "15 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7786,7 +7786,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "15 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7813,7 +7813,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7840,7 +7840,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7867,7 +7867,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "12 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7894,7 +7894,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "13 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12"
     },
     {
@@ -7920,7 +7920,7 @@
       "fitReason": "Relevant topic (MCP, AI coding agents), but it's sold out, on a campus about 8 hours away, and only 2 hours long.",
       "auto": false,
       "verifiedAt": "13 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-12",
       "venue": "Anugraha Hall AB3, Amrita Vishwa Vidyapeetham",
       "summary": "2-hour hands-on session on building AI integrations with MCP using Codex, 16 Dec, 4:30 to 6:30 PM.",
@@ -8667,33 +8667,42 @@
     },
     {
       "id": "auto-unstop-1864049",
-      "title": "HackNovax'27",
+      "title": "HackNovax'27: national 24-hour hackathon (SIMATS Chennai)",
       "kind": "hackathon",
-      "end": "2027-01-24",
+      "end": "2027-02-13",
       "deadline": "2027-01-24",
       "city": "Chennai",
       "region": "tamilnadu",
-      "mode": "In person",
-      "venue": "SIMATS Engineering, Saveetha University, Chennai",
-      "address": "Chennai, Tamil Nadu",
-      "organizer": "SAVEETHA SCHOOL OF ENGINEERING",
-      "cost": "Free",
-      "team": "1–3",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-      "summary": "(REGISTER THROUGH OFFICIAL WEBSITE ONLY). HACKNOVAX'27 is a National-Level 24-Hour Hackathon organised by the Department of Industrial Mathematics, SIMATS Engineering, Chennai, on 12–13 February 2027.",
-      "url": "https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049",
+      "mode": "Online proposal round, then a 24-hour offline final",
+      "venue": "SIMATS Engineering, Saveetha University",
+      "address": "Saveetha University, Thandalam, Chennai",
+      "organizer": "Department of Industrial Mathematics, SIMATS Engineering (Saveetha School of Engineering)",
+      "cost": "Not stated",
+      "team": "1 to 3; inter-college allowed",
+      "eligibility": "College students across India (engineering, science, computer applications and related)",
+      "summary": "Register on the official site (hacknovax27.tech/register) by 24 Jan. Submit a PPT proposal by 30 Jan; you can pick your own problem. Shortlist on 2–3 Feb, then a 24-hour final at SIMATS Chennai on 12–13 Feb 2027.",
+      "url": "https://hacknovax27.tech/register",
       "sources": [
         {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049"
+          "title": "HackNovax'27 on Unstop",
+          "url": "https://unstop.com/hackathons/hacknovax27-saveetha-school-of-engineering-1864049"
+        },
+        {
+          "title": "Official registration",
+          "url": "https://hacknovax27.tech/register"
         }
       ],
-      "fit": 68,
-      "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "15 Dec 2026",
+      "fit": 60,
+      "fitReason": "Agentic AI theme, solo or small teams allowed, a free-choice problem and a free online first round; you only travel to Chennai if shortlisted. Prize amounts aren't listed.",
+      "auto": false,
+      "verifiedAt": "16 Dec 2026",
       "isNew": true,
-      "added": "2026-12-15"
+      "added": "2026-12-15",
+      "start": "2027-02-12",
+      "prizes": "Cash prizes for the top 3 teams (amounts not listed)",
+      "theme": "Generative/agentic AI and automation, AI for sustainability, robotics/IoT, AI cybersecurity, Smart India societal problems, or open innovation",
+      "perks": "Meals, tea and snacks during the 24-hour final",
+      "bring": "Laptop and project accessories"
     },
     {
       "id": "auto-unstop-1864925",
