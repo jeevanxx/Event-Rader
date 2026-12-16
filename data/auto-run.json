@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sources": {
     "Unstop": {
       "ok": true,
-      "found": 301
+      "found": 319
     },
     "Devfolio": {
       "ok": true,
-      "found": 25
+      "found": 26
     },
     "Hack2Skill": {
       "ok": true,
-      "found": 6
+      "found": 4
     },
     "Luma": {
       "ok": true,
-      "found": 35
+      "found": 34
     },
     "Eventopia": {
       "ok": true,
-      "found": 14
+      "found": 12
     },
     "Knowafest": {
       "ok": true,
-      "found": 9
+      "found": 10
     },
     "India Hackathons": {
       "ok": true,
@@ -34,7 +34,7 @@
       "found": 440
     }
   },
-  "added": 9,
-  "refreshed": 99,
-  "removed": 5
+  "added": 10,
+  "refreshed": 96,
+  "removed": 7
 }
