@@ -1,6 +1,6 @@
 {
-  "lastRun": "16 Dec 2026",
-  "added": 10,
+  "lastRun": "17 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7756,7 +7756,7 @@
       "fitReason": "Auto-scored: a long trip to Bhimavaram, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -7787,7 +7787,7 @@
       "fitReason": "Auto-scored: a long trip to Mumbai, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -7814,7 +7814,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -7841,7 +7841,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -7868,7 +7868,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -7895,7 +7895,7 @@
       "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "13 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -7925,7 +7925,7 @@
       "fitReason": "Auto-scored: a long trip to Rourkela, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -7956,7 +7956,7 @@
       "fitReason": "Auto-scored: a long trip to Indore, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -7987,7 +7987,7 @@
       "fitReason": "Auto-scored: a long trip to Mumbai, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -8017,7 +8017,7 @@
       "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -8048,7 +8048,7 @@
       "fitReason": "Creative AI-video contest in Chennai with cash prizes, but it's storytelling, not coding or building, and it's a long trip for a one-day event.",
       "auto": false,
       "verifiedAt": "14 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13",
       "start": "2027-02-13",
       "theme": "AI video storytelling: tell one community problem twice, as an emotional video and as a humorous one"
@@ -8076,7 +8076,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -8103,7 +8103,7 @@
       "fitReason": "Auto-scored: a long trip to Chikkakannalli, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -8130,7 +8130,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -8157,7 +8157,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "16 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -8184,7 +8184,7 @@
       "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "13 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-13"
     },
     {
@@ -8716,34 +8716,37 @@
     },
     {
       "id": "auto-unstop-1866812",
-      "title": "CADDATHON",
+      "title": "CADDATHON: web, embedded and 3D design hackathon (CADD Centre Sriperumbudur)",
       "kind": "hackathon",
-      "end": "2027-01-03",
-      "deadline": "2027-01-03",
-      "city": "Chennai",
+      "end": "2027-01-08",
+      "deadline": "2027-01-04",
+      "city": "Sriperumbudur, Chennai",
       "region": "tamilnadu",
-      "mode": "In person",
-      "venue": "CADD Centre, Sriperumbudur, No 1, SRI SAI LAKSHMI NAGAR, Car St, near HDFC BANK, Sri Sai Laksmi Nagar, Nenmeli, Sriperumbudur, Tamil Nadu 602105",
+      "mode": "Online screening and build, then a 24-hour in-person finale",
+      "venue": "CADD Centre, near SBI Bank, Sriperumbudur",
       "address": "Chennai, Tamil Nadu",
-      "organizer": "Cadd Centre Sriperumbudur",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹2,40,000 in cash prizes (total listed)",
-      "summary": "An inter-college hackathon with three divisions: Web Development, Embedded Electronics and 3D Design and Development. Round 1 is an online screening round. The Grand Finale is a 24-hour in-person build at CADD Centre, near SBI Bank, Sriperumbudur, Chennai.",
+      "organizer": "CADD Centre Sriperumbudur (a training institute), with industry sponsors",
+      "cost": "Not stated",
+      "team": "1 to 4",
+      "eligibility": "Inter-college; students from any college",
+      "prizes": "₹50,000 / ₹20,000 / ₹10,000 per division (₹2.4 lakh total)",
+      "summary": "Register by 4 Jan 2027 (joining the WhatsApp group is required). Build phase 3–5 Jan, jury shortlists 6–8 Jan, then a 24-hour in-person finale at Sriperumbudur.",
       "url": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "CADDATHON on Unstop",
           "url": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812"
         }
       ],
-      "fit": 68,
-      "fitReason": "Auto-scored: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "16 Dec 2026",
+      "fit": 58,
+      "fitReason": "Big prizes (₹50k for first in Web Development), solo allowed, and a free online round first. But it's run by a training centre, the finale date is unclear, and it's near Chennai, a long trip.",
+      "auto": false,
+      "verifiedAt": "17 Dec 2026",
       "isNew": true,
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "start": "2027-01-03",
+      "theme": "Pick one division: Web Development, Embedded Electronics, or 3D Product Design",
+      "warning": "The organiser is a CAD training centre, not a college. The finale date isn't in the listing, and Unstop's registration close (3 Jan) differs from the description (4 Jan)."
     },
     {
       "id": "auto-unstop-1847570",
@@ -8884,30 +8887,36 @@
     {
       "id": "auto-knowafest-ai-agentathon-2027-2027-01-28",
       "title": "AI-Agentathon 2027",
-      "kind": "competition",
+      "kind": "hackathon",
       "start": "2027-01-28",
       "end": "2027-01-28",
       "city": "Coimbatore",
       "region": "tamilnadu",
       "mode": "In person",
-      "venue": "Sri Eshwar college of Engineering",
-      "address": "Coimbatore, Tamil Nadu",
-      "organizer": "Sri Eshwar College of Engineering",
-      "cost": "₹400",
-      "summary": "AI-AGENTATHON 2027 – Build Agents, Create Impact!Ready to go beyond traditional AI and build the next generation of intelligent systems? Step into the world of Agentic AI at AI-AGENTATHON 2027, an exciting AI Agent Hackathon happening as part of Thiran 2027 – Confluence of Talents, hosted by Sri…",
-      "url": "https://www.knowafest.com/event/ai-agentathon",
+      "venue": "Sri Eshwar College of Engineering",
+      "address": "Sri Eshwar College of Engineering, Coimbatore",
+      "organizer": "Sri Eshwar College of Engineering, part of Thiran 2027",
+      "cost": "₹400 one-day pass (lunch included)",
+      "summary": "One-day AI agent hackathon, 28 Jan 2027, 9:30 AM to 4:30 PM, at SECE Coimbatore. Register on the Thiran website.",
+      "url": "https://thiran.sece.ac.in/hackathons/ai-agentathon",
       "sources": [
         {
-          "title": "Knowafest",
+          "title": "Knowafest listing",
           "url": "https://www.knowafest.com/event/ai-agentathon"
+        },
+        {
+          "title": "Thiran 2027 page",
+          "url": "https://thiran.sece.ac.in/hackathons/ai-agentathon"
         }
       ],
-      "fit": 53,
-      "fitReason": "Auto-scored: in your state or next door, paid, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "16 Dec 2026",
+      "fit": 50,
+      "fitReason": "An agentic AI theme that fits you well, with cash prizes, but there's a ₹400 fee and an 8-hour trip to Coimbatore for a one-day event.",
+      "auto": false,
+      "verifiedAt": "17 Dec 2026",
       "isNew": true,
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "prizes": "₹20,000 / ₹10,000 / ₹5,000, plus 3 special awards (innovation, teamwork, startup pitch)",
+      "theme": "Build AI agents and multi-agent systems for real-world problems"
     }
   ],
   "lastAutoRun": "16 Dec 2026",

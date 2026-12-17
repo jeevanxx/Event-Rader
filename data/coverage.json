@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sections": {
     "A": {
       "checked": true,
@@ -10,7 +10,7 @@
       "checked": true,
       "partial": true,
       "found": 0,
-      "reviewed": 1
+      "reviewed": 2
     },
     "C": {
       "checked": true,
@@ -38,5 +38,5 @@
       "found": 0
     }
   },
-  "notes": "Reviewed HackNovax'27 (SIMATS Chennai) from the automatic check. Added the 'register' offer to the daily-message rules in the checklist. Light day: no new wide searches."
+  "notes": "Reviewed CADDATHON (Sriperumbudur) and AI-Agentathon 2027 (SECE Coimbatore) from the automatic check. Light day: no new wide searches."
 }
