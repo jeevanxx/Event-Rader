@@ -1,6 +1,6 @@
 {
   "lastRun": "19 Dec 2026",
-  "added": 6,
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -8234,31 +8234,34 @@
     {
       "id": "auto-unstop-1870094",
       "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
-      "kind": "hackathon",
+      "kind": "challenge",
       "end": "2027-01-04",
       "deadline": "2026-12-28",
       "city": "Online",
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "EkamApps",
-      "cost": "Free",
-      "team": "1",
+      "organizer": "Ekam Apps (AI product studio behind ComWise)",
+      "cost": "Free (no fee listed)",
+      "team": "Solo only",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Arts, Commerce, Sciences & Others",
-      "summary": "Build a chatbot that can be plugged into any business's database and answer customers correctly. The best builders get internship offers at Ekam Apps. Ekam Apps is an AI product studio in India.",
+      "summary": "Kickoff 25 Dec, 6 PM IST, with practice data (a furniture store) and ~30 example questions. Your bot exposes an API that takes a PostgreSQL connection string and is scored on hidden databases: +2 correct, +1 correct hand-off, −3 for any made-up fact. Register by 28 Dec, 6 PM; submissions close 4 Jan.",
       "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Ekam AI Build Sprint on Unstop",
           "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
+      "fit": 64,
+      "fitReason": "A real, hard AI engineering problem (LLM + SQL + guardrails) you can do solo from home, and the prize is an internship rather than cash. Good portfolio piece even if you don't win.",
+      "auto": false,
       "verifiedAt": "19 Dec 2026",
       "isNew": true,
-      "added": "2026-12-18"
+      "added": "2026-12-18",
+      "start": "2026-12-25",
+      "prizes": "Internship offers for the best builders (no cash prizes listed); top 20–25 get a 30-minute call with the team",
+      "theme": "Text-to-SQL support bot: answer customer questions from any unseen PostgreSQL database without making things up"
     },
     {
       "id": "auto-unstop-1870235",
