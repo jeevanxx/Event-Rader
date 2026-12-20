@@ -1,6 +1,6 @@
 {
   "lastRun": "20 Dec 2026",
-  "added": 10,
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -3930,32 +3930,6 @@
       "added": "2026-12-06"
     },
     {
-      "id": "auto-luma-evt-RHCi8YRgNKZ8MjZ",
-      "title": "eChai's Startup Open House in Bengaluru",
-      "kind": "meetup",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "7th Block, Bengaluru, India",
-      "organizer": "eChai Ventures",
-      "cost": "Free",
-      "url": "https://luma.com/bptsx8u2",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/bptsx8u2"
-        }
-      ],
-      "fit": 58,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "6 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-06"
-    },
-    {
       "id": "auto-luma-evt-KsMswqOTDSjKdML",
       "title": "Pause with Paws: An Experiential Workshop with Therapy Dogs | Workshop",
       "kind": "workshop",
@@ -7807,32 +7781,6 @@
       "added": "2026-12-19"
     },
     {
-      "id": "auto-luma-evt-pR5MhctYjZDlfwZ",
-      "title": "eChai's Startup Open House in Hyderabad",
-      "kind": "meetup",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "city": "Hyderabad",
-      "region": "india",
-      "mode": "In person",
-      "address": "Rajiv gandhi Nagar, Hyderabad, India",
-      "organizer": "eChai Ventures",
-      "cost": "Free",
-      "url": "https://luma.com/zd9v2tx1",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/zd9v2tx1"
-        }
-      ],
-      "fit": 48,
-      "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "20 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-19"
-    },
-    {
       "id": "auto-luma-evt-xRhXExSBbb8ji8p",
       "title": "AI Creators Lab (Lodha Woods)",
       "kind": "meetup",
@@ -7915,33 +7863,36 @@
     },
     {
       "id": "auto-unstop-1874821",
-      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+      "title": "Coderrr Hackathon 001 (online, ₹30k pool)",
       "kind": "hackathon",
-      "end": "2027-01-09",
+      "end": "2027-01-20",
       "deadline": "2027-01-06",
       "city": "Online",
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
+      "organizer": "Listed on Unstop under VIIT Pune (Coderrr)",
       "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher",
-      "prizes": "₹30,000 in cash prizes (total listed)",
-      "summary": "A Worldwide Online Hackathon | ₹30,000 Total Cash Prize Pool. Coderrr Hackathon 001 is a worldwide online hackathon designed to bring together creative thinkers, developers and problem-solvers to turn ideas into meaningful solutions.",
+      "team": "2 to 4 (solo not allowed)",
+      "eligibility": "Students and working professionals worldwide; capped at 150 participants",
+      "prizes": "₹30,000 total for the top 3 teams",
+      "summary": "Three online rounds (plan, build, finish). Register by 6 Jan 2027, 11:59 PM; teams are confirmed by 10 Jan, the challenge is revealed 11 Jan and the hackathon runs until 20 Jan.",
       "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Coderrr Hackathon on Unstop",
           "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
+      "fit": 52,
+      "fitReason": "Free, online, with a cash pool and a small field (150 people). But you need at least one teammate and the organiser is vague.",
+      "auto": false,
       "verifiedAt": "20 Dec 2026",
       "isNew": true,
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "start": "2027-01-11",
+      "theme": "Open; the challenge is revealed on 11 Jan",
+      "warning": "The organiser behind 'Coderrr' isn't named clearly; the listing just sits under VIIT Pune."
     },
     {
       "id": "auto-unstop-1874279",
@@ -8000,32 +7951,6 @@
       "added": "2026-12-20"
     },
     {
-      "id": "auto-luma-evt-7wiSAXAheAv9LAD",
-      "title": "eChai's Startup Open House in Bengaluru",
-      "kind": "meetup",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "7th Block, Bengaluru, India",
-      "organizer": "eChai Ventures",
-      "cost": "Free",
-      "url": "https://luma.com/c806yv12",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/c806yv12"
-        }
-      ],
-      "fit": 58,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "20 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-20"
-    },
-    {
       "id": "auto-luma-evt-3mjgy1ikcZRSy7U",
       "title": "CyberSwaraj: Privacy for Small Business Owners",
       "kind": "meetup",
@@ -8069,87 +7994,6 @@
         {
           "title": "Luma",
           "url": "https://luma.com/hs1ahssl"
-        }
-      ],
-      "fit": 58,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "20 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-20"
-    },
-    {
-      "id": "auto-luma-evt-B6pMfGSMiqUFOEN",
-      "title": "Startup Ecosystem Meetup by CEDAT",
-      "kind": "meetup",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "Babusabpalya, Bengaluru, India",
-      "organizer": "Akash Akku",
-      "cost": "Free",
-      "eligibility": "Registration needs the host's approval",
-      "url": "https://luma.com/fagi1xjs",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/fagi1xjs"
-        }
-      ],
-      "fit": 58,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "20 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-20"
-    },
-    {
-      "id": "auto-luma-evt-EgYLlXFwjQDjmAp",
-      "title": "GAVS Invitation to Startups: Join - Meet - Connect - Share",
-      "kind": "meetup",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "Vasanth Nagar, Bengaluru, India",
-      "organizer": "GAVS",
-      "cost": "Free",
-      "eligibility": "Registration needs the host's approval",
-      "url": "https://luma.com/h9mbh0x9",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/h9mbh0x9"
-        }
-      ],
-      "fit": 58,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "20 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-20"
-    },
-    {
-      "id": "auto-luma-evt-7iZUwWMdhIAAfOE",
-      "title": "AI Career Lab by TENCYS · Bengaluru",
-      "kind": "meetup",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "Doddanakundi Industrial Area 2, Bengaluru, India",
-      "organizer": "TENCYS",
-      "cost": "Free",
-      "eligibility": "Registration needs the host's approval",
-      "url": "https://luma.com/08600dng",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/08600dng"
         }
       ],
       "fit": 58,

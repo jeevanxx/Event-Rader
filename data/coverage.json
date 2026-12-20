@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "sections": {
     "A": {
       "checked": true,
@@ -10,7 +10,8 @@
       "checked": true,
       "partial": true,
       "found": 0,
-      "reviewed": 1
+      "reviewed": 1,
+      "removed": 6
     },
     "C": {
       "checked": true,
@@ -38,5 +39,5 @@
       "found": 0
     }
   },
-  "notes": "Reviewed the Ekam AI Build Sprint (online, solo) from the automatic check. Light day: no new wide searches."
+  "notes": "Reviewed Coderrr Hackathon 001 (online). Removed 6 startup open-house, ecosystem-meetup and career-lab listings and filtered them out of the automatic check. Light day: no new wide searches."
 }
