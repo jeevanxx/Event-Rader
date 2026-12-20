@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "sources": {
     "Unstop": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "Devfolio": {
       "ok": true,
-      "found": 30
+      "found": 29
     },
     "Hack2Skill": {
       "ok": true,
@@ -15,11 +15,11 @@
     },
     "Luma": {
       "ok": true,
-      "found": 26
+      "found": 22
     },
     "Eventopia": {
       "ok": true,
-      "found": 9
+      "found": 8
     },
     "Knowafest": {
       "ok": true,
@@ -34,7 +34,7 @@
       "found": 440
     }
   },
-  "added": 6,
-  "refreshed": 97,
-  "removed": 10
+  "added": 10,
+  "refreshed": 82,
+  "removed": 29
 }
