@@ -1,6 +1,6 @@
 {
   "lastRun": "20 Dec 2026",
-  "added": 0,
+  "added": 9,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7998,6 +7998,267 @@
       ],
       "fit": 58,
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "20 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "auto-unstop-1874966",
+      "title": "Hack&Chill 4.0",
+      "kind": "hackathon",
+      "end": "2027-01-25",
+      "deadline": "2027-01-25",
+      "city": "Delhi",
+      "region": "india",
+      "mode": "In person",
+      "venue": "exact venue to be announced",
+      "address": "Delhi, Delhi",
+      "organizer": "GDGC ADGIPS",
+      "cost": "Free",
+      "team": "2–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "summary": "Hack&Chill 4.0 is a free, 12-hour student hackathon organised by GDG On Campus ADGIPS , Dr. Akhilesh Das Gupta Institute of Professional Studies, New Delhi. Form a team, choose a track, and pitch an idea you can build in a day.",
+      "url": "https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966"
+        }
+      ],
+      "fit": 43,
+      "fitReason": "Auto-scored: a long trip to Delhi, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "20 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "auto-unstop-1851375",
+      "title": "HACKMoR 2027",
+      "kind": "hackathon",
+      "end": "2027-01-07",
+      "deadline": "2027-01-07",
+      "city": "Faridabad",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Manav Rachna University",
+      "address": "Faridabad, Haryana",
+      "organizer": "Manav Rachna University (MRU), Faridabad",
+      "cost": "Free",
+      "team": "1–4",
+      "eligibility": "All",
+      "prizes": "₹45,000 in cash prizes (total listed)",
+      "summary": "Manav Rachna University, proudly announces HACKMoR 2027 — a 36-hour National-Level Hackathon designed to foster innovation, creativity, and real-world problem solving among student technologists across India.",
+      "url": "https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375"
+        }
+      ],
+      "fit": 43,
+      "fitReason": "Auto-scored: a long trip to Faridabad, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "20 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "auto-unstop-1874325",
+      "title": "DSA CHALLENGE 2026",
+      "kind": "hackathon",
+      "end": "2026-12-23",
+      "deadline": "2026-12-23",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Sri Venkateswara College of Engineering",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, School Students",
+      "summary": "CyberHub Club, SVCE, is organizing an exciting online Data Structures and Algorithms Challenge 2026. Think you are good at problem-solving? Here's an opportunity to showcase your coding skills and logical thinking!",
+      "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "20 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "auto-unstop-1874070",
+      "title": "Can AI Understand You? Discover the Technology Behind Intelligent Conversations!",
+      "kind": "workshop",
+      "end": "2027-01-11",
+      "deadline": "2027-01-11",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "TechBairn Research",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+      "summary": "Discover the Technology Behind Intelligent Conversations! From virtual assistants to customer support bots, AI-powered conversations are changing how we interact with the digital world. But what actually happens behind the scenes?",
+      "url": "https://unstop.com/workshops-webinars/can-ai-understand-you-discover-the-technology-behind-intelligent-conversations-techbairn-research-1874070",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/can-ai-understand-you-discover-the-technology-behind-intelligent-conversations-techbairn-research-1874070"
+        }
+      ],
+      "fit": 45,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "20 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "auto-unstop-1874066",
+      "title": "Beyond Chatbots: Explore the Next Era of AI-Powered Assistants!",
+      "kind": "workshop",
+      "end": "2027-01-11",
+      "deadline": "2027-01-11",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "TechBairn",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+      "summary": "Beyond Chatbots: Explore the Next Era of AI-Powered Assistants! AI is moving beyond simple automated replies. Today's intelligent assistants are becoming more capable of understanding context, responding naturally, and helping people accomplish real tasks.",
+      "url": "https://unstop.com/workshops-webinars/beyond-chatbots-explore-the-next-era-of-ai-powered-assistants-techbairn-1874066",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/beyond-chatbots-explore-the-next-era-of-ai-powered-assistants-techbairn-1874066"
+        }
+      ],
+      "fit": 45,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "20 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "auto-unstop-1871922",
+      "title": "From Coding Practice to Job Offer: Mastering the Software Engineering Interview",
+      "kind": "workshop",
+      "end": "2027-01-05",
+      "deadline": "2026-12-28",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "TechBairn",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+      "summary": "Time: As per the event schedule. Solving coding problems is one thing, but explaining your approach, handling challenging questions, and performing under interview pressure is another.",
+      "url": "https://unstop.com/workshops-webinars/from-coding-practice-to-job-offer-mastering-the-software-engineering-interview-techbairn-1871922",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/from-coding-practice-to-job-offer-mastering-the-software-engineering-interview-techbairn-1871922"
+        }
+      ],
+      "fit": 45,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "20 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "auto-unstop-1873445",
+      "title": "Startup Conclave 2027",
+      "kind": "conference",
+      "end": "2027-02-07",
+      "deadline": "2026-12-31",
+      "city": "Nagpur",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Visvesvaraya National Institute of Technology (VNIT), Nagpur",
+      "address": "Nagpur, Maharashtra",
+      "organizer": "Visvesvaraya National Institute of Technology (VNIT), Nagpur",
+      "cost": "Free",
+      "team": "1–5",
+      "eligibility": "All",
+      "summary": "Startup Conclave is the flagship startup pitching competition of Entrepreneurship Cell, VNIT Nagpur. Conducted as part of the annual E-Summit, Consortium'27. Central India's largest business plan and pitching platform.",
+      "url": "https://unstop.com/competitions/startup-conclave-2027-vnit-nagpur-1873445",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/competitions/startup-conclave-2027-vnit-nagpur-1873445"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Nagpur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "20 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "auto-luma-evt-LHiI4IzKlx3qVYy",
+      "title": "Build Your First iPhone or Mac App with an AI Agent",
+      "kind": "meetup",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "city": "Hyderabad",
+      "region": "india",
+      "mode": "In person",
+      "address": "Kondapur, Hyderabad, India",
+      "organizer": "Shahir",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/8udxu8h2",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/8udxu8h2"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Hyderabad, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "20 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "auto-luma-evt-roqZHcKq4nymaQI",
+      "title": "The Enterprise AI Roundtable: Mumbai",
+      "kind": "meetup",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "city": "Mumbai",
+      "region": "india",
+      "mode": "In person",
+      "address": "Mumbai, India",
+      "organizer": "Unsiloed Events",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/w5u2cezi",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/w5u2cezi"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "20 Dec 2026",
       "isNew": true,

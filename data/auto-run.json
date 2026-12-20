@@ -15,7 +15,7 @@
     },
     "Luma": {
       "ok": true,
-      "found": 22
+      "found": 17
     },
     "Eventopia": {
       "ok": true,
@@ -34,7 +34,7 @@
       "found": 440
     }
   },
-  "added": 10,
-  "refreshed": 82,
-  "removed": 29
+  "added": 9,
+  "refreshed": 86,
+  "removed": 0
 }
