@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sections": {
     "A": {
       "checked": true,
@@ -11,7 +11,7 @@
       "partial": true,
       "found": 0,
       "reviewed": 1,
-      "removed": 6
+      "removed": 2
     },
     "C": {
       "checked": true,
@@ -39,5 +39,5 @@
       "found": 0
     }
   },
-  "notes": "Reviewed Coderrr Hackathon 001 (online). Removed 6 startup open-house, ecosystem-meetup and career-lab listings and filtered them out of the automatic check. Light day: no new wide searches."
+  "notes": "Reviewed HackTheThrone (HackWithPune). Removed 2 non-tech listings (an FTIR materials training and an AI-music talk) and filtered them out. Light day: no new wide searches."
 }

@@ -1,6 +1,6 @@
 {
   "lastRun": "21 Dec 2026",
-  "added": 9,
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7371,23 +7371,26 @@
       "mode": "Online",
       "venue": "Online",
       "organizer": "HackWithPune",
-      "cost": "Free",
-      "team": "1–6",
-      "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Arts, Commerce, Sciences & Others",
-      "summary": "Top 3 teams: Paid internship opportunities. Top 3 teams : 30,000 prize pool. Every elligible participant: domain name. Every participant: Verifiable digital certificate. Rewards and benefits: 100+ recipients across the hackathon.",
+      "cost": "Free to register (see warning)",
+      "team": "1 to 6",
+      "eligibility": "Students, developers, designers and tech enthusiasts across India",
+      "summary": "Three online rounds; register on Unstop by 20 Jan and join the WhatsApp group for round instructions.",
       "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "HackTheThrone on Unstop",
           "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
+      "fit": 50,
+      "fitReason": "Online, solo-friendly and has an Agentic AI track, but the prizes are modest and this organiser has charged a late-round fee before.",
+      "auto": false,
       "verifiedAt": "21 Dec 2026",
       "isNew": true,
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "prizes": "₹30,000 pool for the top 3 plus paid internship chances; certificate and domain name for participants",
+      "theme": "Agentic AI or full-stack development",
+      "warning": "Same organiser and template as CodeUnited India, which charged ₹399 per team to enter its final round. Check for fees before investing time."
     },
     {
       "id": "auto-unstop-1874821",
@@ -7856,32 +7859,6 @@
       "added": "2026-12-21"
     },
     {
-      "id": "auto-luma-evt-aJwVTSmN12oUzKc",
-      "title": "The Next Beat: Music in the Age of AI [A Futures Thinking workshop]",
-      "kind": "workshop",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "HSR Layout, Bengaluru, India",
-      "organizer": "Deepshikha Yadav",
-      "cost": "Free",
-      "url": "https://luma.com/kx3rf7y6",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/kx3rf7y6"
-        }
-      ],
-      "fit": 58,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "21 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-21"
-    },
-    {
       "id": "auto-luma-evt-mPyqnCI2217ETqu",
       "title": "The Curator: Software #1",
       "kind": "meetup",
@@ -7955,32 +7932,6 @@
       ],
       "fit": 49,
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "21 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-21"
-    },
-    {
-      "id": "auto-knowafest-hands-on-training-ftir-data-interpretation-for-natural-fiber-polymer-m-2027-01-02",
-      "title": "🔬 Hands-on Training: FTIR Data Interpretation for Natural Fiber Polymer Matrix Composites",
-      "kind": "workshop",
-      "start": "2027-01-02",
-      "end": "2027-01-02",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "E2 Research Centre",
-      "summary": "Greetings! Join us for an interactive online training session focused on analyzing and interpreting FTIR spectra for natural fiber polymer matrix composites.• Speaker: Dr. E. R.",
-      "url": "https://www.knowafest.com/event/hands-on-training-ftir-data-interpretation-for-natural-fiber-polymer-matrix-composites",
-      "sources": [
-        {
-          "title": "Knowafest",
-          "url": "https://www.knowafest.com/event/hands-on-training-ftir-data-interpretation-for-natural-fiber-polymer-matrix-composites"
-        }
-      ],
-      "fit": 54,
-      "fitReason": "Auto-scored: online, no travel. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "21 Dec 2026",
       "isNew": true,
