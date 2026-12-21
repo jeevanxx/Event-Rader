@@ -1,6 +1,6 @@
 {
   "lastRun": "21 Dec 2026",
-  "added": 0,
+  "added": 7,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7932,6 +7932,210 @@
       ],
       "fit": 49,
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "21 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "auto-unstop-1874967",
+      "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+      "kind": "hackathon",
+      "end": "2027-02-19",
+      "deadline": "2027-01-19",
+      "city": "Bhagalpur",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIIT Bhagalpur",
+      "address": "Bhagalpur, Bihar",
+      "organizer": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "cost": "Free",
+      "team": "1–3",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "prizes": "₹35,000 in cash prizes (total listed)",
+      "summary": "OSINT Sprint | Cyber Gauntlet is a two-stage hybrid cybersecurity Capture-the-Flag (CTF) competition organised by CySec (Cybersecurity Club), IIIT Bhagalpur, as part of Enyugma, the institute's annual technical fest.",
+      "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967"
+        }
+      ],
+      "fit": 43,
+      "fitReason": "Auto-scored: a long trip to Bhagalpur, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "21 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "auto-unstop-1874736",
+      "title": "HackWithUs India 2026 – National Hackathon",
+      "kind": "hackathon",
+      "end": "2027-02-01",
+      "deadline": "2027-01-21",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "WeCodeCoders",
+      "cost": "Free",
+      "team": "1–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
+      "summary": "Top three teams: Paid internship opportunities. Top three teams Prize Pool: 30,000 Rs. Top three teams: Incubation and product-development support. Every participant: Verifiable digital certificate.",
+      "url": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "21 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "auto-unstop-1870928",
+      "title": "JoyStix DTU Winter 2026 Game Jam",
+      "kind": "hackathon",
+      "end": "2027-01-05",
+      "deadline": "2026-12-31",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Delhi Technological University (DTU), New Delhi",
+      "cost": "Free",
+      "team": "1–5",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "prizes": "₹5,000 in cash prizes (total listed)",
+      "summary": "Presented by JoyStix (DTU's Video Game Development Society) — a week-long online game development challenge open to students and indie developers across India.",
+      "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "21 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "auto-unstop-1871073",
+      "title": "Inner Circle Hack '26",
+      "kind": "hackathon",
+      "end": "2027-01-01",
+      "deadline": "2027-01-01",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Jaypee Institute of Information Technology (JIIT), Noida",
+      "cost": "Free",
+      "team": "1–3",
+      "eligibility": "All",
+      "summary": "Organised by JODC, with partner communities CICE & GDG 128. Inner Circle Hack '26 is an online, invite-only hackathon organised by the JIIT Open-Source Developers' Circle (JODC). Build anything over the winter break, ship it as real open source, and get it reviewed by the club.",
+      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "21 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "auto-unstop-1874066",
+      "title": "Beyond Chatbots: Explore the Next Era of AI-Powered Assistants!",
+      "kind": "workshop",
+      "end": "2027-01-11",
+      "deadline": "2027-01-11",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "TechBairn",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+      "summary": "Beyond Chatbots: Explore the Next Era of AI-Powered Assistants! AI is moving beyond simple automated replies. Today's intelligent assistants are becoming more capable of understanding context, responding naturally, and helping people accomplish real tasks.",
+      "url": "https://unstop.com/workshops-webinars/beyond-chatbots-explore-the-next-era-of-ai-powered-assistants-techbairn-1874066",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/beyond-chatbots-explore-the-next-era-of-ai-powered-assistants-techbairn-1874066"
+        }
+      ],
+      "fit": 45,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "21 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "auto-unstop-1871922",
+      "title": "From Coding Practice to Job Offer: Mastering the Software Engineering Interview",
+      "kind": "workshop",
+      "end": "2027-01-05",
+      "deadline": "2026-12-28",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "TechBairn",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
+      "summary": "Time: As per the event schedule. Solving coding problems is one thing, but explaining your approach, handling challenging questions, and performing under interview pressure is another.",
+      "url": "https://unstop.com/workshops-webinars/from-coding-practice-to-job-offer-mastering-the-software-engineering-interview-techbairn-1871922",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/workshops-webinars/from-coding-practice-to-job-offer-mastering-the-software-engineering-interview-techbairn-1871922"
+        }
+      ],
+      "fit": 45,
+      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
+      "auto": true,
+      "verifiedAt": "21 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "auto-luma-evt-4Tw0tnblzRJ0GGN",
+      "title": "The QA Sprint: Automating AI Agent Tests with Google ADK",
+      "kind": "meetup",
+      "start": "2027-10-08",
+      "end": "2027-10-08",
+      "city": "Pune",
+      "region": "india",
+      "mode": "In person",
+      "address": "Pune, India",
+      "organizer": "Deepak Chawla",
+      "cost": "Free",
+      "eligibility": "Registration needs the host's approval",
+      "url": "https://luma.com/ai-pvso",
+      "sources": [
+        {
+          "title": "Luma",
+          "url": "https://luma.com/ai-pvso"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored: a long trip to Pune, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "21 Dec 2026",
       "isNew": true,
