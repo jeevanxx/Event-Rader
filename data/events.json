@@ -1,6 +1,6 @@
 {
-  "lastRun": "21 Dec 2026",
-  "added": 7,
+  "lastRun": "22 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -1418,31 +1418,34 @@
     {
       "id": "auto-unstop-1821912",
       "title": "Claude Build Challenge 2026",
-      "kind": "hackathon",
+      "kind": "challenge",
       "end": "2026-12-25",
       "deadline": "2026-12-25",
       "city": "Online",
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "SAGE University Bhopal",
-      "cost": "Free",
-      "team": "1",
+      "organizer": "SAGE University, Bhopal (not run by Anthropic)",
+      "cost": "Free (no fee listed)",
+      "team": "Solo",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "summary": "Put your AI knowledge to the test! Claude Build Challenge 2026 is a fast-paced online quiz designed for students, developers, and tech enthusiasts to showcase their understanding of Claude AI, generative AI fundamentals, and prompt engineering.",
+      "summary": "An online multiple-choice quiz on Unstop, despite the 'Build' in the name. Ties are broken by speed. Closes 25 Dec, 11:59 PM.",
       "url": "https://unstop.com/hackathons/claude-build-challenge-2026-sage-university-bhopal-1821912",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Claude Build Challenge on Unstop",
           "url": "https://unstop.com/hackathons/claude-build-challenge-2026-sage-university-bhopal-1821912"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "30 Nov 2026",
+      "fit": 30,
+      "fitReason": "Quick and free, and on a topic you're learning, but it's only an MCQ quiz with certificates, so it's not worth much for your portfolio.",
+      "auto": false,
+      "verifiedAt": "22 Dec 2026",
       "isNew": false,
-      "added": "2026-11-22"
+      "added": "2026-11-22",
+      "prizes": "Certificates only",
+      "theme": "MCQ quiz on Claude, generative AI basics and prompt engineering",
+      "warning": "It's a quiz, not a build challenge, and it isn't affiliated with Anthropic."
     },
     {
       "id": "auto-unstop-1817240",
@@ -7007,7 +7010,7 @@
       "fitReason": "A real, hard AI engineering problem (LLM + SQL + guardrails) you can do solo from home, and the prize is an internship rather than cash. Good portfolio piece even if you don't win.",
       "auto": false,
       "verifiedAt": "19 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-18",
       "start": "2026-12-25",
       "prizes": "Internship offers for the best builders (no cash prizes listed); top 20–25 get a 30-minute call with the team",
@@ -7041,7 +7044,7 @@
       "fitReason": "Auto-scored: a long trip to Mathura, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "21 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-18"
     },
     {
@@ -7072,7 +7075,7 @@
       "fitReason": "Auto-scored: a long trip to Bhopal, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "21 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-18"
     },
     {
@@ -7101,7 +7104,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "21 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-18"
     },
     {
@@ -7130,7 +7133,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "21 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-18"
     },
     {
@@ -7157,7 +7160,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "19 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-18"
     },
     {
@@ -7184,7 +7187,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "19 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-18"
     },
     {
@@ -7215,7 +7218,7 @@
       "fitReason": "Auto-scored: a long trip to Gurgaon, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "21 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-18"
     },
     {
@@ -7244,7 +7247,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "21 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-18"
     },
     {
