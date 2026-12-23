@@ -1,6 +1,6 @@
 {
-  "lastRun": "22 Dec 2026",
-  "added": 8,
+  "lastRun": "23 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7249,7 +7249,7 @@
       "fitReason": "Auto-scored: a long trip to Surat, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "20 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-19"
     },
     {
@@ -7279,7 +7279,7 @@
       "fitReason": "Auto-scored: a long trip to Delhi, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "22 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-19"
     },
     {
@@ -7305,7 +7305,7 @@
       "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "19 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-19"
     },
     {
@@ -7331,7 +7331,7 @@
       "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "20 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-19"
     },
     {
@@ -8119,7 +8119,7 @@
     },
     {
       "id": "auto-unstop-1874015",
-      "title": "Google Cloud Arcade Program 2027",
+      "title": "Google Cloud Arcade 2027 (intro session, listed on Unstop)",
       "kind": "workshop",
       "end": "2027-06-30",
       "deadline": "2027-06-30",
@@ -8127,24 +8127,26 @@
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Google Cloud",
+      "organizer": "Listed under Google Cloud on Unstop",
       "cost": "Free",
-      "team": "1",
+      "team": "Solo",
       "eligibility": "All",
-      "summary": "Ready to Explore Google Cloud and Earn Exciting Rewards? Join us for an exciting introduction to the Google Cloud Arcade Program 2027, an opportunity for students and technology enthusiasts to learn cloud computing through hands-on experience, interactive labs, and practical…",
+      "summary": "An intro session on how to join Google Cloud Arcade, a free self-paced programme where you complete Google Cloud labs and quests to earn skill badges and merchandise. Listing open until 30 June 2027.",
       "url": "https://unstop.com/workshops-webinars/google-cloud-arcade-program-2027-google-cloud-1874015",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Unstop listing",
           "url": "https://unstop.com/workshops-webinars/google-cloud-arcade-program-2027-google-cloud-1874015"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "22 Dec 2026",
+      "fit": 55,
+      "fitReason": "Free, self-paced and from home, and Google Cloud skill badges look good on a profile. It's learning, not a competition.",
+      "auto": false,
+      "verifiedAt": "23 Dec 2026",
       "isNew": true,
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "theme": "Google Cloud hands-on labs, quests and skill badges, with goodies and credits",
+      "warning": "The listing is an intro session; the actual Arcade programme runs on Google Cloud Skills Boost. Check that the session host is official before sharing details."
     },
     {
       "id": "auto-unstop-1874232",
@@ -8234,33 +8236,6 @@
       "added": "2026-12-22"
     },
     {
-      "id": "auto-eventopia-hacknsky-27-2027-01-21",
-      "title": "HacknSky 27",
-      "kind": "hackathon",
-      "start": "2027-01-21",
-      "end": "2027-01-23",
-      "city": "Thrissur",
-      "region": "kerala",
-      "mode": "In person",
-      "venue": "RiverEdge Resort, Athirapilly (Day 1) and Sky Storm Cable Car, Chalakudy (Day 2), Thrissur, Kerala",
-      "address": "RiverEdge Resort, Athirapilly (Day 1) and Sky Storm Cable Car, Chalakudy (Day 2), Thrissur, Kerala, Thrissur, Kerala",
-      "cost": "Free",
-      "summary": "HACKnSKY is a 24-hour national-level destination hackathon and the flagship event of DATARA '27, organised by DELTA, the Data Oriented Thinkers' Association at Christ College of Engineering, Irinjalakuda.",
-      "url": "https://eventopia.in/event/hacknsky-27-2027-01-22-cs5",
-      "sources": [
-        {
-          "title": "Eventopia",
-          "url": "https://eventopia.in/event/hacknsky-27-2027-01-22-cs5"
-        }
-      ],
-      "fit": 60,
-      "fitReason": "Auto-scored: in your state or next door, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "22 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-22"
-    },
-    {
       "id": "auto-eventopia-step-hacksprint-2027-24-hour-hackathon-gameathon-rs-1-5-lakh-prizes-2027-03-18",
       "title": "STEP HackSprint 2027 | 24-hour Hackathon + Gameathon | Rs 1.5 Lakh Prizes",
       "kind": "hackathon",
@@ -8291,6 +8266,7 @@
   "lastAutoRun": "22 Dec 2026",
   "removed": [
     "auto-devfolio-startup-sengal-2026",
+    "auto-eventopia-hacknsky-27-2027-01-21",
     "auto-eventopia-hackz-26-national-level-inter-collegiate-hackathon-by-csea-prize-pool--2027-01-28",
     "auto-knowafest-winter-internship-2026-2027-kpriet-2026-12-14",
     "auto-unstop-1799780",
