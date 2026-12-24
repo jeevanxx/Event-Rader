@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-24",
   "sections": {
     "A": {
       "checked": true,
@@ -10,7 +10,7 @@
       "checked": true,
       "partial": true,
       "found": 0,
-      "reviewed": 3
+      "reviewed": 1
     },
     "C": {
       "checked": true,
@@ -35,8 +35,8 @@
     "G": {
       "checked": true,
       "partial": true,
-      "found": 2
+      "found": 0
     }
   },
-  "notes": "My daily check didn't run from 24 Nov to 6 Dec (the scheduler fired 13 days late); the free GitHub check ran every day. Today: reviewed BeachHack Season 8, AURELION 2.0 and GARAGE; added HackIndia Overdrive and AFTERHOURS.exe from Internshala. India Hackathons (indiahackathons.com) isn't responding: 0 events on the last run and no reply to a direct request."
+  "notes": "Reviewed VERTEX INNOVATE 2027 (SNMV Coimbatore). DAY ZERO 2027 (Kerala, Devfolio) wasn't in today's open list, so it stays unreviewed. Light day: no new wide searches."
 }
