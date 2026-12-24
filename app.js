@@ -8,7 +8,8 @@
   const SUB_PUBLIC_SPKI = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlov9fRBCD2BZVZxHcxoumwia0ubxjAk0hg3m/ovIZ/A7ZnrhrCmVQgZHNr5cMoEIaaNcg9HFD58LedfArRP8ce5/7t2z0lAOt8QydgRC6azfcphy2HnBXvf5R6tRPaUZjLYs/9gkm/P6uBLu7IEdE4POSwNTCCKCG9p2co9Kud9F81OxVzJ3v9vbAnScULVZl5Jz4r1MeTCjr0teAQ9AC3ZHMmjaT+i8qAkATi4MzJRmqWj4UNsNP/EdoN4C4XhlVDwTmjYK6sbL5xKfNWdgzk1jkEUs+luqsvTLSQEaAWaxWQPT9lie2ivYK6pEfR0TLFSwe+CMu/mImYQISKs/YwIDAQAB";
 
   const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-  const KIND = { hackathon:"Hackathon", workshop:"Workshop", conference:"Conference", meetup:"Meetup", competition:"Challenge" };
+  const KIND = { hackathon:"Hackathon", workshop:"Workshop", conference:"Conference", meetup:"Meetup", competition:"Challenge", challenge:"Challenge" };
+  const KIND_GROUP = { hackathon: ["hackathon"], workshop: ["workshop"], meetup: ["meetup", "conference"], challenge: ["competition", "challenge"] };
   const REGION = { kanyakumari:"Kanyakumari", tamilnadu:"Tamil Nadu", kerala:"Kerala", bangalore:"Bengaluru", india:"Rest of India", online:"Online" };
   const WEEKDAYS = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
   const MONTHS_LONG = ["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -20,8 +21,14 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} }
   };
   let statuses = store.get("radar-status", {});
-  let { view = "upcoming", region = "all", layout = "list" } = store.get("radar-filters", {});
-  const saveFilters = () => store.set("radar-filters", { view, region, layout });
+  let { view = "upcoming", region = "all", layout = "list", kind = "all", openOnly = false, freeOnly = false, sort = "date" } = store.get("radar-filters", {});
+  if (!KIND_GROUP[kind]) kind = "all";
+  if (!["date", "deadline", "fit"].includes(sort)) sort = "date";
+  const saveFilters = () => store.set("radar-filters", { view, region, layout, kind, openOnly, freeOnly, sort });
+  let notes = store.get("radar-notes", {}); // id -> your own note
+  // Keep a copy of the marks where the service worker can read them for background reminders.
+  const syncMarks = () => { try { if (self.RadarReminders && "indexedDB" in self) RadarReminders.idbSet("statuses", statuses).catch(() => {}); } catch (_) {} };
+  const saveStatuses = () => { store.set("radar-status", statuses); syncMarks(); };
   // Registration helper: details to paste into forms, and which good-fit events to ask about.
   let profile = store.get("radar-profile", {});
   let askCfg = { minFit: 60, askOn: true, ...store.get("radar-ask-cfg", {}) };
@@ -117,8 +124,14 @@
           ${btn("registered", "Registered")}
           ${btn("skipped", "Skip")}
           ${gcalUrl(e) ? `<a class="act" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">Add to calendar</a>` : ""}
+          ${gcalDeadlineUrl(e) ? `<a class="act" href="${esc(gcalDeadlineUrl(e))}" target="_blank" rel="noopener">Add deadline</a>` : ""}
+          <button class="act" data-share="${esc(e.id)}">Share</button>
           ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">Event page ↗</a>` : ""}
         </div>
+        <details class="note"${notes[e.id] ? " open" : ""}>
+          <summary>${notes[e.id] ? "My note" : "Add a note"}</summary>
+          <textarea data-note="${esc(e.id)}" rows="2" maxlength="2000" placeholder="Team, payment, idea, login used…" aria-label="Note for ${esc(e.title)}">${esc(notes[e.id] || "")}</textarea>
+        </details>
       </div>
     </article>`;
   }
@@ -135,6 +148,27 @@
     return "https://calendar.google.com/calendar/render?action=TEMPLATE" +
       `&text=${encodeURIComponent(e.title)}&dates=${ymd(iso(s))}/${ymd(iso(after))}` +
       `&details=${encodeURIComponent(details)}&location=${encodeURIComponent(where)}`;
+  }
+  // A separate all-day reminder on the registration deadline (only while it's still open).
+  function gcalDeadlineUrl(e) {
+    const d = parse(e.deadline); if (!d || days(e.deadline) < 0) return "";
+    const after = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+    const details = [`Last day to register for ${e.title}.`, e.cost ? `Cost: ${e.cost}` : "", safeUrl(e.url)].filter(Boolean).join("\n\n");
+    return "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+      `&text=${encodeURIComponent("Register: " + e.title)}&dates=${ymd(iso(d))}/${ymd(iso(after))}` +
+      `&details=${encodeURIComponent(details)}`;
+  }
+  async function shareEvent(e) {
+    const when = e.start ? (e.end && e.end !== e.start ? `${fmt(e.start)} – ${fmt(e.end)}` : fmt(e.start)) : e.end ? `ends ${fmt(e.end)}` : "date TBA";
+    const where = e.city || REGION[e.region] || e.mode || "";
+    const text = [`${e.title} (${KIND[e.kind] || "Event"})`, `${when}${where ? ` · ${where}` : ""}${e.cost ? ` · ${e.cost}` : ""}`, e.deadline && days(e.deadline) >= 0 ? `Register by ${fmt(e.deadline)}` : ""].filter(Boolean).join("\n");
+    const url = safeUrl(e.url) || `${location.origin}${location.pathname}#ev-${e.id}`;
+    if (navigator.share) {
+      try { await navigator.share({ title: e.title, text, url }); } catch (err) { if (err && err.name !== "AbortError") toast("Couldn't open sharing."); }
+      return;
+    }
+    try { await navigator.clipboard.writeText(`${text}\n${url}`); toast("Event details copied. Paste them into WhatsApp or anywhere."); }
+    catch (_) { toast("Couldn't copy the details."); }
   }
   const kindClass = (e) => e.kind === "hackathon" ? "hackathon" : e.kind === "workshop" ? "workshop" : "other";
   // Days an event occupies: start..end (capped at 21 days so long online windows don't flood the month), or just its end date.
@@ -227,7 +261,7 @@
       </div>
     </li>`).join("");
   }
-  function setStatus(id, st) { statuses[id] = st; store.set("radar-status", statuses); render(); }
+  function setStatus(id, st) { statuses[id] = st; saveStatuses(); render(); }
   // Only ever runs from a tap on "Yes": opens the event's own page and copies the saved details.
   function registerFor(e) {
     const url = safeUrl(e.url); if (!url) { toast("This event has no registration link yet."); return; }
@@ -279,28 +313,60 @@
   const matches = (e) => {
     if (qKey !== query) { qKey = query; qWords = norm(query).split(/\s+/).filter(Boolean).map((w) => new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); }
     if (!qWords.length) return true;
-    const h = haystack(e); return qWords.every((r) => r.test(h));
+    const h = haystack(e) + (notes[e.id] ? " " + norm(notes[e.id]) : ""); return qWords.every((r) => r.test(h));
   };
 
   const sortKey = (e) => { const d = parse(e.start); return d ? d.getTime() : 8.64e15; };
+  const isFree = (e) => /^\s*free/i.test(String(e.cost || ""));
+  // "Can still register" hides upcoming events whose registration closed; past events stay in Past.
+  const passesFilters = (e) => (kind === "all" || KIND_GROUP[kind].includes(e.kind)) && (!freeOnly || isFree(e)) && (!openOnly || isPast(e) || !(e.deadline && days(e.deadline) < 0));
+  const filtersOn = () => kind !== "all" || openOnly || freeOnly || region !== "all" || !!query.trim();
+  function sorter() {
+    if (view === "past") return (a, b) => sortKey(b) - sortKey(a);
+    if (sort === "fit") return (a, b) => (b.fit ?? -1) - (a.fit ?? -1) || sortKey(a) - sortKey(b);
+    if (sort === "deadline") {
+      const k = (e) => { const n = e.deadline ? days(e.deadline) : null; return n === null || n < 0 ? 1e9 + (n === null ? 0 : 1) : n; };
+      return (a, b) => k(a) - k(b) || sortKey(a) - sortKey(b);
+    }
+    return (a, b) => sortKey(a) - sortKey(b);
+  }
+
+  // ---- Reminders ------------------------------------------------------------
+  const bgReminders = { on: false };
+  function renderComing() {
+    const list = self.RadarReminders ? RadarReminders.compute(events, statuses, new Date()) : [];
+    $("coming").hidden = !list.length;
+    $("comingList").innerHTML = list.map((r) => `<li class="${r.type}${r.n <= 1 ? " soon" : ""}"><button class="agrow" data-jump="${esc(r.e.id)}"><span><b>${esc(r.e.title)}</b><small>${esc(r.text)} · ${esc(r.e.city || REGION[r.e.region] || "")}</small></span></button></li>`).join("");
+    $("comingHint").textContent = bgReminders.on
+      ? "You'll also get a phone reminder the day before, even with the app closed (Android, roughly once a day)."
+      : "Events you mark Registered (starting within a week) and Interested (registration closing within 3 days) show up here.";
+  }
 
   function render() {
     document.querySelectorAll("#views .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
     document.querySelectorAll("#regions .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.region === region));
+    document.querySelectorAll("#kinds .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.kind === kind));
+    $("openOnly").setAttribute("aria-pressed", openOnly); $("freeOnly").setAttribute("aria-pressed", freeOnly);
+    $("sort").value = sort; $("sortWrap").hidden = layout === "cal" || view === "past";
+    $("clearFilters").hidden = !filtersOn();
+    renderComing();
+    document.body.classList.toggle("searching", !!query.trim());
     renderPicks();
     renderAsk();
     document.querySelectorAll("#layouts button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.layout === layout));
-    const inRegion = events.filter((e) => (region === "all" || (region === "joy" ? e.joy : e.region === region)) && matches(e));
+    const inRegion = events.filter((e) => (region === "all" || (region === "joy" ? e.joy : e.region === region)) && passesFilters(e) && matches(e));
     $("qCount").textContent = query.trim() ? `${inRegion.filter((e) => !isPast(e)).length} upcoming match${inRegion.filter((e) => !isPast(e)).length === 1 ? "" : "es"}` : "";
     $("cal").hidden = layout !== "cal"; $("list").hidden = layout === "cal"; $("views").hidden = layout === "cal";
     if (layout === "cal") renderCal(inRegion);
     const counts = { upcoming: 0, interested: 0, registered: 0, skipped: 0, past: 0 };
     inRegion.forEach((e) => { const b = bucket(e); counts[b]++; if (b === "interested" || b === "registered") counts.upcoming++; });
     Object.keys(counts).forEach((k) => { $("n-" + k).textContent = counts[k] || ""; });
-    const list = inRegion.filter(inView).sort((a, b) => view === "past" ? sortKey(b) - sortKey(a) : sortKey(a) - sortKey(b));
+    const list = inRegion.filter(inView).sort(sorter());
     if (!list.length) {
       const msg = query.trim()
         ? `<strong>No events match “${esc(query.trim())}” here.</strong>Try fewer words, or check All places and the other tabs (Past, Skipped).`
+        : filtersOn() && events.length
+        ? `<strong>Nothing matches these filters.</strong>Tap <b>Clear filters</b> above to see everything.`
         : region === "joy" && view === "upcoming"
         ? "<strong>No Joy University events open for registration right now.</strong>Campus updates are listed above; new Joy events appear here as soon as they're posted."
         : `<strong>${events.length ? "Nothing here for this filter yet." : "No events yet."}</strong>The daily check adds new hackathons, workshops and meetups as it finds them.`;
@@ -314,6 +380,13 @@
   document.addEventListener("click", (ev) => {
     const v = ev.target.closest("[data-view]"); if (v) { view = v.dataset.view; saveFilters(); render(); return; }
     const r = ev.target.closest("[data-region]"); if (r) { region = r.dataset.region; saveFilters(); render(); return; }
+    const k = ev.target.closest("[data-kind]"); if (k) { kind = k.dataset.kind; saveFilters(); render(); return; }
+    if (ev.target.closest("#openOnly")) { openOnly = !openOnly; saveFilters(); render(); return; }
+    if (ev.target.closest("#freeOnly")) { freeOnly = !freeOnly; saveFilters(); render(); return; }
+    if (ev.target.closest("#clearFilters")) { kind = "all"; openOnly = false; freeOnly = false; region = "all"; query = ""; $("q").value = ""; saveFilters(); render(); return; }
+    const sh = ev.target.closest("[data-share]"); if (sh) { const e = events.find((x) => x.id === sh.dataset.share); if (e) shareEvent(e); return; }
+    if (ev.target.closest("#exportBtn")) { exportBackup(); return; }
+    if (ev.target.closest("#importBtn")) { $("importFile").click(); return; }
     const l = ev.target.closest("[data-layout]"); if (l) { layout = l.dataset.layout; saveFilters(); render(); return; }
     const dd = ev.target.closest("[data-day]"); if (dd) { calDay = dd.dataset.day; const d = parse(calDay); if (d && d.getMonth() !== calMonth.getMonth()) calMonth = new Date(d.getFullYear(), d.getMonth(), 1); render(); return; }
     if (ev.target.closest("#calPrev, #calNext")) { const step = ev.target.closest("#calPrev") ? -1 : 1; calMonth = new Date(calMonth.getFullYear(), calMonth.getMonth() + step, 1); render(); return; }
@@ -339,7 +412,7 @@
     if (a) {
       const id = a.dataset.id, next = statuses[id] === a.dataset.set ? "new" : a.dataset.set;
       if (next === "new") delete statuses[id]; else statuses[id] = next;
-      store.set("radar-status", statuses); render();
+      saveStatuses(); render();
     }
   });
 
@@ -474,6 +547,7 @@
       reg.showNotification("Event Radar", { body: "Notifications allowed. One last step on GitHub.", icon: "icons/icon-192.png", badge: "icons/badge-96.png", tag: "radar-local" });
       window.open(url, "_blank", "noopener");
       refreshPushUi();
+      setupBackgroundReminders();
     } catch (err) {
       showPushPanel(`<strong>Couldn't turn on alerts.</strong> ${esc(err && err.message ? err.message : "Try again in Chrome or Edge.")}`, '<button class="btn" id="pushStart">Try again</button>');
     }
@@ -492,8 +566,54 @@
     }
   });
 
+  $("sort").addEventListener("change", (ev) => { sort = ev.target.value; saveFilters(); render(); });
+  // Notes save as you type, without redrawing the list (so the keyboard stays open).
+  let noteTimer = null;
+  document.addEventListener("input", (ev) => {
+    const t = ev.target.closest && ev.target.closest("[data-note]"); if (!t) return;
+    const id = t.dataset.note, v = t.value;
+    if (v.trim()) notes[id] = v; else delete notes[id];
+    const sum = t.closest("details") && t.closest("details").querySelector("summary"); if (sum) sum.textContent = v.trim() ? "My note" : "Add a note";
+    clearTimeout(noteTimer); noteTimer = setTimeout(() => store.set("radar-notes", notes), 300);
+  });
+  document.addEventListener("focusout", (ev) => { if (ev.target.closest && ev.target.closest("[data-note]")) { clearTimeout(noteTimer); store.set("radar-notes", notes); } });
+
+  // ---- Backup -----------------------------------------------------------------
+  function exportBackup() {
+    store.set("radar-notes", notes);
+    const data = { app: "event-radar", version: 1, exportedAt: new Date().toISOString(), statuses, notes, profile, askCfg, asked, filters: store.get("radar-filters", {}) };
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = `event-radar-backup-${iso(today())}.json`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    toast("Backup file saved. Keep it private: it has your details.");
+  }
+  const plainObj = (o) => o && typeof o === "object" && !Array.isArray(o) ? o : {};
+  $("importFile").addEventListener("change", async (ev) => {
+    const f = ev.target.files && ev.target.files[0]; ev.target.value = "";
+    if (!f) return;
+    let data;
+    try { data = JSON.parse(await f.text()); } catch (_) { toast("That file isn't an Event Radar backup."); return; }
+    if (!data || data.app !== "event-radar") { toast("That file isn't an Event Radar backup."); return; }
+    const when = data.exportedAt ? new Date(data.exportedAt).toLocaleDateString() : "an earlier date";
+    if (!confirm(`Replace the marks, notes and details on this device with the backup from ${when}?`)) return;
+    const okStatus = (v) => ["interested", "registered", "skipped"].includes(v);
+    statuses = Object.fromEntries(Object.entries(plainObj(data.statuses)).filter(([, v]) => okStatus(v)));
+    notes = Object.fromEntries(Object.entries(plainObj(data.notes)).filter(([, v]) => typeof v === "string" && v.trim()).map(([k, v]) => [k, v.slice(0, 2000)]));
+    profile = Object.fromEntries(Object.entries(plainObj(data.profile)).filter(([k, v]) => PROFILE_FIELDS.some(([f2]) => f2 === k) && typeof v === "string"));
+    const c = plainObj(data.askCfg); askCfg = { minFit: Number.isFinite(c.minFit) ? c.minFit : 60, askOn: c.askOn !== false };
+    asked = plainObj(data.asked);
+    saveStatuses(); store.set("radar-notes", notes); store.set("radar-profile", profile); store.set("radar-ask-cfg", askCfg); store.set("radar-asked", asked);
+    $("profileDlg").close(); render();
+    toast(`Restored ${Object.keys(statuses).length} marks and ${Object.keys(notes).length} notes.`);
+  });
+
   $("q").addEventListener("input", (ev) => { query = ev.target.value; render(); });
-  $("q").addEventListener("keydown", (ev) => { if (ev.key === "Escape") { ev.target.value = ""; query = ""; render(); } });
+  $("q").addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape") { ev.target.value = ""; query = ""; render(); }
+    if (ev.key === "Enter") { ev.preventDefault(); ev.target.blur(); const el = $(layout === "cal" ? "cal" : "list"); el.scrollIntoView({ block: "start", behavior: "smooth" }); }
+  });
   $("profileDlg").addEventListener("cancel", () => { pendingRegister = null; });
   $("profileForm").addEventListener("submit", (ev) => {
     const save = ev.submitter && ev.submitter.value === "save";
@@ -509,6 +629,19 @@
     if (e && profileText()) registerFor(e); else toast("Details saved on this device");
   });
 
+  // Background reminders: Chrome on Android can wake the installed app about once a day.
+  async function setupBackgroundReminders() {
+    syncMarks();
+    try {
+      const reg = await navigator.serviceWorker.ready;
+      if (!("periodicSync" in reg) || Notification.permission !== "granted") return;
+      const perm = await navigator.permissions.query({ name: "periodic-background-sync" });
+      if (perm.state !== "granted") return;
+      await reg.periodicSync.register("radar-reminders", { minInterval: 12 * 60 * 60 * 1000 });
+      bgReminders.on = true; renderComing();
+    } catch (_) {}
+  }
+
   // ---- Boot ---------------------------------------------------------------
   render();
   load();
@@ -518,6 +651,7 @@
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(); });
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").then(refreshPushUi).catch(() => {});
+    setupBackgroundReminders();
   } else {
     refreshPushUi();
   }

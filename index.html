@@ -33,6 +33,11 @@
     <span class="scout" id="scout"></span>
   </header>
 
+  <div class="search" role="search">
+    <input type="search" id="q" placeholder="Search: AI, Chennai, free, your notes…" aria-label="Search events" autocomplete="off" enterkeyhint="search">
+    <span class="qcount" id="qCount" aria-live="polite"></span>
+  </div>
+
   <section class="notice" id="iosHint" hidden>
     <p><strong>Install on iPhone:</strong> tap the Share button, then <b>Add to Home Screen</b>. Notifications work after you open the app from the home screen.</p>
   </section>
@@ -40,6 +45,12 @@
   <section class="notice" id="pushPanel" hidden>
     <p id="pushText"></p>
     <div class="row" id="pushActions"></div>
+  </section>
+
+  <section class="coming" id="coming" hidden aria-labelledby="comingTitle">
+    <h2 id="comingTitle">Coming up for you</h2>
+    <ul id="comingList"></ul>
+    <p class="hint" id="comingHint"></p>
   </section>
 
   <section class="ask" id="ask" hidden aria-labelledby="askTitle">
@@ -60,22 +71,37 @@
   </section>
 
   <div class="bar">
-    <div class="search" role="search">
-      <input type="search" id="q" placeholder="Search events: AI, Chennai, free, Devfolio…" aria-label="Search events" autocomplete="off" enterkeyhint="search">
-      <span class="qcount" id="qCount" aria-live="polite"></span>
-    </div>
     <div class="seg" id="layouts" role="group" aria-label="Layout">
       <button data-layout="list" aria-pressed="true">List</button>
       <button data-layout="cal" aria-pressed="false">Calendar</button>
     </div>
-    <div class="row" id="views" role="group" aria-label="Show">
+    <div class="row scroll" id="views" role="group" aria-label="Show">
       <button class="chip" data-view="upcoming" aria-pressed="true">Upcoming<span class="n" id="n-upcoming"></span></button>
       <button class="chip" data-view="interested" aria-pressed="false">Interested<span class="n" id="n-interested"></span></button>
       <button class="chip" data-view="registered" aria-pressed="false">Registered<span class="n" id="n-registered"></span></button>
       <button class="chip" data-view="skipped" aria-pressed="false">Skipped<span class="n" id="n-skipped"></span></button>
       <button class="chip" data-view="past" aria-pressed="false">Past<span class="n" id="n-past"></span></button>
     </div>
-    <div class="row" id="regions" role="group" aria-label="Region">
+    <div class="row scroll" id="kinds" role="group" aria-label="Type">
+      <button class="chip" data-kind="all" aria-pressed="true">All types</button>
+      <button class="chip" data-kind="hackathon" aria-pressed="false">Hackathons</button>
+      <button class="chip" data-kind="workshop" aria-pressed="false">Workshops</button>
+      <button class="chip" data-kind="meetup" aria-pressed="false">Meetups &amp; talks</button>
+      <button class="chip" data-kind="challenge" aria-pressed="false">Challenges</button>
+    </div>
+    <div class="row opts">
+      <button class="chip tog" id="openOnly" aria-pressed="false">Can still register</button>
+      <button class="chip tog" id="freeOnly" aria-pressed="false">Free only</button>
+      <label class="sortby" id="sortWrap">Sort
+        <select id="sort">
+          <option value="date">Event date</option>
+          <option value="deadline">Closing soonest</option>
+          <option value="fit">Best fit</option>
+        </select>
+      </label>
+      <button class="clear" id="clearFilters" hidden>Clear filters</button>
+    </div>
+    <div class="row scroll" id="regions" role="group" aria-label="Region">
       <button class="chip" data-region="all" aria-pressed="true">All places</button>
       <button class="chip" data-region="kanyakumari" aria-pressed="false">Kanyakumari</button>
       <button class="chip" data-region="tamilnadu" aria-pressed="false">Tamil Nadu</button>
@@ -105,7 +131,7 @@
 </div>
 <dialog class="sheet" id="profileDlg" aria-labelledby="profileTitle">
   <form method="dialog" id="profileForm">
-    <h2 id="profileTitle">My registration details</h2>
+    <h2 id="profileTitle">My details</h2>
     <p class="hint">Saved only on this device. When you say yes to an event, these are copied so you can paste them into its form.</p>
     <label>Full name<input name="name" autocomplete="name"></label>
     <label>Email<input name="email" type="email" autocomplete="email"></label>
@@ -118,6 +144,14 @@
     <div class="row">
       <button class="btn" value="save">Save</button>
       <button class="btn ghost" value="cancel" formnovalidate>Cancel</button>
+    </div>
+    <hr>
+    <h3>Backup</h3>
+    <p class="hint">Your marks (Interested, Registered, Skipped), notes and details live only in this browser. Save a backup file to move them to another phone or keep them safe. The file includes your details above, so keep it private.</p>
+    <div class="row">
+      <button class="btn ghost" type="button" id="exportBtn">Save backup file</button>
+      <button class="btn ghost" type="button" id="importBtn">Restore from file</button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
     </div>
   </form>
 </dialog>
@@ -133,6 +167,7 @@
   </form>
 </dialog>
 <div class="toast" id="toast" role="status" hidden></div>
+<script src="reminders.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

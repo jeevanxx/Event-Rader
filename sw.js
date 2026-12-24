@@ -1,11 +1,13 @@
 // Event Radar service worker: offline shell, fresh event data, push notifications.
-const VERSION = "v6";
+const VERSION = "v7";
+importScripts("reminders.js");
 const SHELL = `radar-shell-${VERSION}`;
 const DATA = "radar-data";
 const SHELL_FILES = [
   "./",
   "index.html",
   "app.js",
+  "reminders.js",
   "styles.css",
   "manifest.webmanifest",
   "icons/icon-192.png",
@@ -92,3 +94,21 @@ self.addEventListener("notificationclick", (e) => {
     })
   );
 });
+
+// Background reminders for events you marked (Chrome on Android, installed app, roughly once a day).
+async function remind() {
+  const R = self.RadarReminders;
+  const statuses = (await R.idbGet("statuses").catch(() => null)) || {};
+  if (!Object.keys(statuses).length) return;
+  const today = R.iso(new Date());
+  if ((await R.idbGet("remindedOn").catch(() => null)) === today) return;
+  let data = null;
+  try { data = await (await fetch("data/events.json?t=" + Date.now(), { cache: "no-store" })).json(); }
+  catch (_) { const hit = await caches.open(DATA).then((c) => c.match("data/events.json")); if (hit) data = await hit.json().catch(() => null); }
+  if (!data || !Array.isArray(data.events)) return;
+  const note = R.notification(R.compute(data.events, statuses, new Date()));
+  if (!note) return;
+  await self.registration.showNotification(note.title, { body: note.body, icon: "icons/icon-192.png", badge: "icons/badge-96.png", tag: "radar-reminder", data: { url: "./#coming" } });
+  await R.idbSet("remindedOn", today);
+}
+self.addEventListener("periodicsync", (e) => { if (e.tag === "radar-reminders") e.waitUntil(remind()); });

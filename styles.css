@@ -174,3 +174,38 @@ dialog.sheet input:not([type=checkbox]){font:inherit;font-weight:400;padding:8px
 .search input{flex:1 1 260px;font:inherit;font-size:16px;padding:10px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink)}
 .search input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 .qcount{font-size:13px;color:var(--muted);font-family:var(--f-mono)}
+
+/* Filters */
+.opts{align-items:center}
+.chip.tog::before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border:1.5px solid currentColor;border-radius:3px}
+.chip.tog[aria-pressed="true"]::before{background:currentColor;box-shadow:inset 0 0 0 2px var(--ink)}
+.sortby{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.sortby[hidden]{display:none}
+.sortby select{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink)}
+.clear{font:inherit;font-size:13px;background:none;border:none;color:var(--accent);text-decoration:underline;cursor:pointer;padding:6px 4px}
+@media (max-width:640px){
+  .row.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 2px;scroll-padding:0 16px}
+  .row.scroll::-webkit-scrollbar{display:none}
+  .row.scroll .chip{flex:none}
+}
+/* Notes */
+.note{font-size:13px}
+.note summary{cursor:pointer;color:var(--muted);width:max-content}
+.note textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical;box-sizing:border-box}
+/* Coming up */
+.coming{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.coming h2{font-family:var(--f-display);font-size:20px;margin:0}
+.coming ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.coming .hint{margin:0;font-size:12.5px;color:var(--muted)}
+.coming li.soon .agrow{border-color:var(--hot-soft);background:var(--hot-soft)}
+.coming li.soon .agrow small{color:var(--hot);font-weight:700}
+/* Dialog extras */
+dialog.sheet{max-height:calc(100dvh - 32px);overflow:auto;box-sizing:border-box}
+dialog.sheet hr{border:none;border-top:1px solid var(--line);margin:6px 0 0;width:100%}
+dialog.sheet h3{font-family:var(--f-display);font-size:16px;margin:0}
+.qcount:empty,.status:empty{display:none}
+body.searching #coming,body.searching #ask,body.searching #picks,body.searching #joyFeed{display:none}
+.chip.tog::before{text-align:center;line-height:12px;font-size:11px;font-weight:700}
+.chip.tog[aria-pressed="true"]::before{content:"✓";background:transparent;box-shadow:none}
+/* Keep jumped-to cards clear of the sticky top bar */
+.list,.cal,.pass{scroll-margin-top:calc(68px + env(safe-area-inset-top,0px))}
