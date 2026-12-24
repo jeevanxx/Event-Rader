@@ -68,11 +68,11 @@
   function deadlineChip(e) {
     if (!e.deadline) return "";
     const n = days(e.deadline);
-    if (n === null) return `<span class="dl calm">Register by ${esc(e.deadline)}</span>`;
+    if (n === null) return `<span class="dl calm">Closes ${esc(e.deadline)}</span>`;
     if (n < 0) return `<span class="dl closed">Registration closed</span>`;
     const cls = n <= 3 ? "hot" : n <= 10 ? "warn" : "calm";
     const when = n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`;
-    return `<span class="dl ${cls}">Register by ${fmt(e.deadline)} · ${when}</span>`;
+    return `<span class="dl ${cls}">Closes ${fmt(e.deadline)} (${when})</span>`;
   }
   function stub(e) {
     const s = parse(e.start);
@@ -93,7 +93,7 @@
   function sources(e) {
     const list = Array.isArray(e.sources) ? e.sources.map((s) => ({ u: safeUrl(s.url), t: s.title || "source" })).filter((s) => s.u) : [];
     if (!list.length && !e.verifiedAt) return "";
-    return `<p class="src">${e.verifiedAt ? `Checked ${esc(e.verifiedAt)}` : ""}${list.length ? ` · Sources: ${list.map((s) => `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join(", ")}` : ""}</p>`;
+    return `<p class="src">${e.verifiedAt ? `Checked ${esc(e.verifiedAt)}` : ""}${list.length ? `, Sources: ${list.map((s) => `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join(", ")}` : ""}</p>`;
   }
   // Short card; everything else sits under "More details" (open state survives re-renders).
   const openMore = new Set();
@@ -103,7 +103,7 @@
     const btn = (val, label) => `<button class="act ${st === val ? "on" : ""}" data-id="${esc(e.id)}" data-set="${val}">${label}</button>`;
     const note = notes[e.id] || "";
     const cost = e.cost && e.cost.length <= 24 ? e.cost : (/^\s*free/i.test(String(e.cost || "")) ? "Free" : "");
-    return `<article class="pass k-${kindClass(e)}" id="ev-${esc(e.id)}">
+    return `<article class="pass k-${kindClass(e)}" id="ev-${esc(e.id)}">${st === "registered" ? '<span class="stamp">Registered</span>' : ""}
       ${stub(e)}
       <div class="body">
         <div class="top">
@@ -114,7 +114,7 @@
           ${e.auto ? '<span class="tag auto" title="Found automatically from a listing site; not reviewed by a person">Auto-found</span>' : '<span class="tag checked" title="Checked against the official page">Checked</span>'}
           ${e.warning ? '<span class="tag warn" title="Something on the listing needs checking: see More details">Check details</span>' : ""}
         </div>
-        <div class="place"><span class="v">${esc(e.city || e.venue || REGION[e.region] || "Venue not announced")}${e.mode && e.mode !== e.city ? ` · ${esc(e.mode)}` : ""}</span></div>
+        <div class="place"><span class="v">${esc(e.city || e.venue || REGION[e.region] || "Venue not announced")}${e.mode && e.mode !== e.city ? `, ${esc(e.mode)}` : ""}</span></div>
         <div class="chips">
           ${deadlineChip(e)}
           ${typeof e.fit === "number" ? `<span class="pill fitpill" title="How well this suits you, out of 100">Fit ${e.fit}</span>` : ""}
@@ -179,7 +179,7 @@
   async function shareEvent(e) {
     const when = e.start ? (e.end && e.end !== e.start ? `${fmt(e.start)} – ${fmt(e.end)}` : fmt(e.start)) : e.end ? `ends ${fmt(e.end)}` : "date TBA";
     const where = e.city || REGION[e.region] || e.mode || "";
-    const text = [`${e.title} (${KIND[e.kind] || "Event"})`, `${when}${where ? ` · ${where}` : ""}${e.cost ? ` · ${e.cost}` : ""}`, e.deadline && days(e.deadline) >= 0 ? `Register by ${fmt(e.deadline)}` : ""].filter(Boolean).join("\n");
+    const text = [`${e.title} (${KIND[e.kind] || "Event"})`, `${when}${where ? `, ${where}` : ""}${e.cost ? `, ${e.cost}` : ""}`, e.deadline && days(e.deadline) >= 0 ? `Register by ${fmt(e.deadline)}` : ""].filter(Boolean).join("\n");
     const url = safeUrl(e.url) || `${location.origin}${location.pathname}#ev-${e.id}`;
     if (navigator.share) {
       try { await navigator.share({ title: e.title, text, url }); } catch (err) { if (err && err.name !== "AbortError") toast("Couldn't open sharing."); }
@@ -240,7 +240,7 @@
     const row = (x) => {
       const e = x.e;
       const when = x.type === "deadline" ? "Registration closes" : (e.start && e.end && e.start !== e.end ? `${fmt(e.start)} – ${fmt(e.end)}` : e.start ? fmt(e.start) : `Ends ${fmt(e.end)}`);
-      return `<li class="${x.type}"><button class="agrow" data-jump="${esc(e.id)}"><i class="${x.type === "deadline" ? "dl-mark" : "dot " + kindClass(e)}"></i><span><b>${esc(e.title)}</b><small>${esc(when)} · ${esc(e.city || REGION[e.region] || "")}${typeof e.fit === "number" ? ` · fit ${e.fit}` : ""}</small></span></button></li>`;
+      return `<li class="${x.type}"><button class="agrow" data-jump="${esc(e.id)}"><i class="${x.type === "deadline" ? "dl-mark" : "dot " + kindClass(e)}"></i><span><b>${esc(e.title)}</b><small>${esc(when)}, ${esc(e.city || REGION[e.region] || "")}${typeof e.fit === "number" ? `, fit ${e.fit}` : ""}</small></span></button></li>`;
     };
     const ord = [...items.filter((x) => x.type === "deadline"), ...items.filter((x) => x.type === "on").sort((a, b) => (b.e.fit || 0) - (a.e.fit || 0))];
     $("agenda").innerHTML = head + `<ul>${ord.map(row).join("")}</ul>`;
@@ -252,7 +252,7 @@
     // Reviewed events first; auto-found ones only fill empty spots.
     const top = [...open.filter((e) => !e.auto), ...open.filter((e) => e.auto)].slice(0, 3);
     $("picks").hidden = !top.length;
-    $("pickList").innerHTML = top.map((e) => `<li><b>${esc(e.title)}</b> · ${e.start ? fmt(e.start) : e.end ? "ends " + fmt(e.end) : "date TBA"} · ${esc(e.city || "")}<span class="why">${esc(e.fitReason || "")}</span></li>`).join("");
+    $("pickList").innerHTML = top.map((e) => `<li><b>${esc(e.title)}</b>, ${e.start ? fmt(e.start) : e.end ? "ends " + fmt(e.end) : "date TBA"}, ${esc(e.city || "")}<span class="why">${esc(e.fitReason || "")}</span></li>`).join("");
   }
   // ---- Ask before registering ----------------------------------------------
   const PROFILE_FIELDS = [["name", "Name"], ["email", "Email"], ["phone", "Phone"], ["college", "College"], ["course", "Course and year"], ["city", "City"]];
@@ -274,7 +274,7 @@
     $("askMore").hidden = all.length <= 2;
     $("askMore").textContent = askAll ? "Show fewer" : `Show ${all.length - 2} more`;
     $("askList").innerHTML = list.map((e) => `<li>
-      <button class="asktitle" data-jump="${esc(e.id)}"><b>${esc(e.title)}</b><small>${e.start ? fmt(e.start) : e.end ? "ends " + fmt(e.end) : "date TBA"} · ${esc(e.city || REGION[e.region] || "")} · fit ${e.fit}${e.cost ? ` · ${esc(e.cost)}` : ""}</small></button>
+      <button class="asktitle" data-jump="${esc(e.id)}"><b>${esc(e.title)}</b><small>${e.start ? fmt(e.start) : e.end ? "ends " + fmt(e.end) : "date TBA"}, ${esc(e.city || REGION[e.region] || "")}, fit ${e.fit}${e.cost ? `, ${esc(e.cost)}` : ""}</small></button>
       ${deadlineChip(e)}
       <div class="row">
         <button class="btn" data-ask="yes" data-id="${esc(e.id)}">Yes, register</button>
@@ -305,7 +305,7 @@
   function confirmRegister(e) {
     if (!isOpen(e)) { toast(`Registration for ${e.title} has closed.`); return; }
     confirmId = e.id;
-    $("confirmText").innerHTML = `<b>${esc(e.title)}</b><br>${e.start ? fmt(e.start) : "Date TBA"} · ${esc(e.city || REGION[e.region] || "")}${e.cost ? ` · ${esc(e.cost)}` : ""}${e.deadline ? `<br>Register by ${fmt(e.deadline)}` : ""}`;
+    $("confirmText").innerHTML = `<b>${esc(e.title)}</b><br>${e.start ? fmt(e.start) : "Date TBA"}, ${esc(e.city || REGION[e.region] || "")}${e.cost ? `, ${esc(e.cost)}` : ""}${e.deadline ? `<br>Register by ${fmt(e.deadline)}` : ""}`;
     $("confirmDlg").showModal();
   }
   function openProfile() {
@@ -358,7 +358,7 @@
   function renderComing() {
     const list = self.RadarReminders ? RadarReminders.compute(events, statuses, new Date()) : [];
     $("coming").hidden = !list.length;
-    $("comingList").innerHTML = list.map((r) => `<li class="${r.type}${r.n <= 1 ? " soon" : ""}"><button class="agrow" data-jump="${esc(r.e.id)}"><span><b>${esc(r.e.title)}</b><small>${esc(r.text)} · ${esc(r.e.city || REGION[r.e.region] || "")}</small></span></button></li>`).join("");
+    $("comingList").innerHTML = list.map((r) => `<li class="${r.type}${r.n <= 1 ? " soon" : ""}"><button class="agrow" data-jump="${esc(r.e.id)}"><span><b>${esc(r.e.title)}</b><small>${esc(r.text)}, ${esc(r.e.city || REGION[r.e.region] || "")}</small></span></button></li>`).join("");
     $("comingHint").textContent = bgReminders.on
       ? "You'll also get a phone reminder the day before, even with the app closed (Android, roughly once a day)."
       : "Events you mark Registered (starting within a week) and Interested (registration closing within 3 days) show up here.";
@@ -456,7 +456,7 @@
         const u = safeUrl(x.url);
         return `<li><span class="jd">${x.date ? fmt(x.date) : ""}</span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.title)}</a>` : esc(x.title)}</li>`;
       }).join("");
-      $("joyNote").textContent = `From Joy University's events page · updated ${j.updated || ""}. Most of these are reports on events that already happened; anything you can register for appears in the list below.`;
+      $("joyNote").textContent = `From Joy University's events page, updated ${j.updated || ""}. Most of these are reports on events that already happened; anything you can register for appears in the list below.`;
     } catch (_) {}
   }
 
@@ -467,12 +467,12 @@
       const data = await res.json();
       events = Array.isArray(data.events) ? data.events : [];
       if (location.search) { const q0 = new URLSearchParams(location.search).get("q"); if (q0 && !query) { query = q0; $("q").value = q0; } }
-      let line = data.lastRun ? `Last checked ${data.lastRun}${typeof data.added === "number" ? ` · ${data.added} new` : ""}` : "";
-      if (data.lastAutoRun) line += ` · auto-check ${data.lastAutoRun}`;
+      let line = data.lastRun ? `Last checked ${data.lastRun}${typeof data.added === "number" ? `, ${data.added} new` : ""}` : "";
+      if (data.lastAutoRun) line += `, auto-check ${data.lastAutoRun}`;
       try {
         const cov = await (await fetch("data/coverage.json?t=" + Date.now(), { cache: "no-store" })).json();
         const secs = Object.values(cov.sections || {});
-        if (secs.length) line += ` · ${secs.filter((s) => s.checked).length} of ${secs.length} source groups checked`;
+        if (secs.length) line += `, ${secs.filter((s) => s.checked).length} of ${secs.length} source groups checked`;
         if (cov.notes) $("scout").title = cov.notes;
       } catch (_) {}
       if (line) $("scout").textContent = line;
