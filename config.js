@@ -4,5 +4,5 @@
 // Never put the secret / service_role key here: that one goes only in GitHub's repository secrets.
 self.RADAR_CLOUD = {
   url: "https://avfhdhavujzrwcmhflgl.supabase.co",
-  publishableKey: ""  // starts with "sb_publishable_" (or the older "anon" public key, which starts with "eyJ")
+  publishableKey: "sb_publishable_eJFgYIqHDn5H34nk9X4I_Q_yomguOU5"
 };
