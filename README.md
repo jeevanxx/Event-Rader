@@ -22,6 +22,10 @@ An installable web app (PWA) that lists hackathons, workshops, meetups and chall
 
 `id, title, kind, start, end, deadline, city, region (kanyakumari | tamilnadu | kerala | bangalore | india | online), mode, venue, address, organizer, cost, team, eligibility, prizes, theme, perks, bring, summary, warning, url, sources[], verifiedAt, fit, fitReason, isNew, added`
 
+## Accounts (optional, Supabase)
+
+Sign in with Google or an emailed link to sync marks, notes and details across devices and get personal reminders. Off until `config.js` has a Supabase project URL and publishable key; see [SUPABASE_SETUP.md](SUPABASE_SETUP.md). Database tables and security rules are in `supabase/schema.sql`. The browser library is self-hosted in `vendor/` (supabase-js, MIT). `scripts/reminders.mjs` (workflow *Send personal reminders*, daily about 7:47 AM IST) sends each signed-in person their reminders.
+
 ## Secrets
 
-`VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `SUB_PRIVATE_KEY` (RSA private key that decrypts device codes).
+`VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `SUB_PRIVATE_KEY` (RSA private key that decrypts device codes). Optional, for accounts: `SUPABASE_URL`, `SUPABASE_SECRET_KEY`.

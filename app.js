@@ -18,8 +18,9 @@
   // ---- Local state (per device) ------------------------------------------
   const store = {
     get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (_) { return d; } },
-    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} }
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} if (SYNCED.has(k) && store.onChange) store.onChange(k); }
   };
+  const SYNCED = new Set(["radar-status", "radar-notes", "radar-profile", "radar-ask-cfg", "radar-asked"]); // these follow your account
   let statuses = store.get("radar-status", {});
   let { view = "upcoming", region = "all", layout = "list", kind = "all", openOnly = false, freeOnly = false, sort = "date" } = store.get("radar-filters", {});
   if (!KIND_GROUP[kind]) kind = "all";
@@ -608,7 +609,7 @@
       return;
     }
     $("notifyBtn").hidden = false;
-    showPushPanel("<strong>Get alerts on this device</strong> for new events, changed dates and registrations closing soon.", '<button class="btn" id="pushStart">Turn on alerts</button>');
+    showPushPanel(`<strong>Get alerts on this device</strong> for new events, changed dates and registrations closing soon.${cloud.on && !cloud.user ? " Sign in under <b>My details</b> first to skip the GitHub step and get reminders for your events." : ""}`, '<button class="btn" id="pushStart">Turn on alerts</button>');
   }
 
   async function startPush() {
@@ -618,6 +619,13 @@
       const reg = await navigator.serviceWorker.ready;
       let sub = await reg.pushManager.getSubscription();
       if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64uToBytes(VAPID_PUBLIC_KEY) });
+      if (cloud.user) {
+        // Signed in: save this device to your account instead of the GitHub step.
+        if (!(await linkPush(true))) throw new Error("Couldn't save this device to your account. Check your connection and try again.");
+        reg.showNotification("Event Radar", { body: "Alerts are on for this device.", icon: "icons/icon-192-v2.png", badge: "icons/badge-96.png", tag: "radar-local" }).catch(() => {});
+        toast("Alerts are on for this device"); refreshPushUi(); setupBackgroundReminders();
+        return;
+      }
       const code = await encryptSubscription(sub.toJSON());
       const url = issueUrl(code, deviceName());
       store.set("radar-push-registered", { endpoint: sub.endpoint, issueUrl: url, code, confirmed: false });
@@ -675,6 +683,22 @@
     toast("Backup file saved. Keep it private: it has your details.");
   }
   const plainObj = (o) => o && typeof o === "object" && !Array.isArray(o) ? o : {};
+  // Checks marks, notes and details from a backup file or the server before they replace what's on this device.
+  function cleanState(d) {
+    const okStatus = (v) => ["interested", "registered", "skipped"].includes(v);
+    const c = plainObj(d.askCfg || d.ask_cfg);
+    return {
+      statuses: Object.fromEntries(Object.entries(plainObj(d.statuses)).filter(([, v]) => okStatus(v))),
+      notes: Object.fromEntries(Object.entries(plainObj(d.notes)).filter(([, v]) => typeof v === "string" && v.trim()).map(([k, v]) => [k, v.slice(0, 2000)])),
+      profile: Object.fromEntries(Object.entries(plainObj(d.profile)).filter(([k, v]) => PROFILE_FIELDS.some(([f2]) => f2 === k) && typeof v === "string")),
+      askCfg: { minFit: Number.isFinite(c.minFit) ? c.minFit : 60, askOn: c.askOn !== false },
+      asked: Object.fromEntries(Object.entries(plainObj(d.asked)).filter(([, v]) => typeof v === "string"))
+    };
+  }
+  function applyState(st) {
+    statuses = st.statuses; notes = st.notes; profile = st.profile; askCfg = st.askCfg; asked = st.asked;
+    saveStatuses(); store.set("radar-notes", notes); store.set("radar-profile", profile); store.set("radar-ask-cfg", askCfg); store.set("radar-asked", asked);
+  }
   $("importFile").addEventListener("change", async (ev) => {
     const f = ev.target.files && ev.target.files[0]; ev.target.value = "";
     if (!f) return;
@@ -683,13 +707,7 @@
     if (!data || data.app !== "event-radar") { toast("That file isn't an Event Radar backup."); return; }
     const when = data.exportedAt ? new Date(data.exportedAt).toLocaleDateString() : "an earlier date";
     if (!confirm(`Replace the marks, notes and details on this device with the backup from ${when}?`)) return;
-    const okStatus = (v) => ["interested", "registered", "skipped"].includes(v);
-    statuses = Object.fromEntries(Object.entries(plainObj(data.statuses)).filter(([, v]) => okStatus(v)));
-    notes = Object.fromEntries(Object.entries(plainObj(data.notes)).filter(([, v]) => typeof v === "string" && v.trim()).map(([k, v]) => [k, v.slice(0, 2000)]));
-    profile = Object.fromEntries(Object.entries(plainObj(data.profile)).filter(([k, v]) => PROFILE_FIELDS.some(([f2]) => f2 === k) && typeof v === "string"));
-    const c = plainObj(data.askCfg); askCfg = { minFit: Number.isFinite(c.minFit) ? c.minFit : 60, askOn: c.askOn !== false };
-    asked = plainObj(data.asked);
-    saveStatuses(); store.set("radar-notes", notes); store.set("radar-profile", profile); store.set("radar-ask-cfg", askCfg); store.set("radar-asked", asked);
+    applyState(cleanState(data));
     $("profileDlg").close(); render();
     toast(`Restored ${Object.keys(statuses).length} marks and ${Object.keys(notes).length} notes.`);
   });
@@ -727,12 +745,166 @@
     } catch (_) {}
   }
 
+  // ---- Account and sync (Supabase) ------------------------------------------
+  // Off unless config.js has a project URL and publishable key. Signed out, everything stays on this device.
+  const CLOUD = self.RADAR_CLOUD || {};
+  const cloud = { on: !!(CLOUD.url && CLOUD.publishableKey), sb: null, user: null, applying: false, timer: null, lastPull: 0, status: "" };
+  const appUrl = () => location.origin + location.pathname;
+  function setSync(text) { cloud.status = text; const el = $("syncStatus"); if (el) el.textContent = text; }
+  function renderAccount() {
+    $("account").hidden = !cloud.on;
+    if (!cloud.on) return;
+    $("acctOut").hidden = !!cloud.user; $("acctIn").hidden = !cloud.user;
+    $("acctEmail").textContent = cloud.user ? (cloud.user.email || "your account") : "";
+    $("detailsHint").textContent = cloud.user
+      ? "Synced to your account. When you say yes to an event, these are copied so you can paste them into its form."
+      : "Saved only on this device. When you say yes to an event, these are copied so you can paste them into its form.";
+    $("profileBtn").classList.toggle("signedin", !!cloud.user);
+    setSync(cloud.status);
+  }
+  const localState = () => ({ statuses, notes, profile, askCfg, asked });
+  // Union of two states; "top" wins where both have a value.
+  function merge(base, top) {
+    return {
+      statuses: { ...base.statuses, ...top.statuses }, notes: { ...base.notes, ...top.notes },
+      profile: { ...base.profile, ...top.profile }, askCfg: { ...base.askCfg, ...top.askCfg }, asked: { ...base.asked, ...top.asked }
+    };
+  }
+  async function pull() {
+    if (!cloud.user) return;
+    const uid = cloud.user.id;
+    cloud.lastPull = Date.now();
+    setSync("Syncing…");
+    const { data, error } = await cloud.sb.from("user_state").select("statuses,notes,profile,ask_cfg,asked,updated_at").eq("user_id", uid).maybeSingle();
+    if (error) { setSync(navigator.onLine ? "Couldn't sync just now. I'll try again." : "Offline. Changes will sync when you're back online."); return; }
+    if (!cloud.user || cloud.user.id !== uid) return;
+    const linked = store.get("radar-cloud-user", null) === uid;
+    const dirty = store.get("radar-cloud-dirty", false);
+    let next = null, needPush = false;
+    if (!data) needPush = true;                                                      // new account: upload this device
+    else if (!linked) { next = merge(localState(), cleanState(data)); needPush = true; } // first sign-in here: combine both
+    else if (dirty) { next = merge(cleanState(data), localState()); needPush = true; }  // changes made offline: keep them
+    else if (data.updated_at !== store.get("radar-cloud-sync", null)) next = cleanState(data);
+    if (next) { cloud.applying = true; try { applyState(next); } finally { cloud.applying = false; } render(); }
+    store.set("radar-cloud-user", uid);
+    if (needPush) await push();
+    else { store.set("radar-cloud-sync", data.updated_at); setSync(`Synced ${new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}`); }
+  }
+  async function push() {
+    if (!cloud.user) return;
+    clearTimeout(cloud.timer);
+    const st = localState();
+    const row = { user_id: cloud.user.id, statuses: st.statuses, notes: st.notes, profile: st.profile, ask_cfg: st.askCfg, asked: st.asked, updated_at: new Date().toISOString() };
+    const { data, error } = await cloud.sb.from("user_state").upsert(row, { onConflict: "user_id" }).select("updated_at").single();
+    if (error) { store.set("radar-cloud-dirty", true); setSync(navigator.onLine ? "Couldn't save to your account just now. I'll try again." : "Offline. Changes will sync when you're back online."); return; }
+    store.set("radar-cloud-dirty", false); store.set("radar-cloud-sync", data.updated_at);
+    setSync(`Synced ${new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}`);
+  }
+  store.onChange = () => {
+    if (!cloud.user || cloud.applying) return;
+    try { localStorage.setItem("radar-cloud-dirty", "true"); } catch (_) {}
+    clearTimeout(cloud.timer); cloud.timer = setTimeout(push, 1200);
+  };
+  // Saves this device's push address to your account so personal reminders and alerts reach it.
+  async function linkPush(force) {
+    if (!cloud.user || !pushSupported || Notification.permission !== "granted") return false;
+    try {
+      const reg = await navigator.serviceWorker.ready;
+      const sub = await reg.pushManager.getSubscription(); if (!sub) return false;
+      const known = store.get("radar-push-registered", null);
+      if (!force && known && known.cloud === cloud.user.id && known.endpoint === sub.endpoint) return true;
+      const { error } = await cloud.sb.from("push_subscriptions").upsert({ user_id: cloud.user.id, endpoint: sub.endpoint, subscription: sub.toJSON(), device: deviceName() }, { onConflict: "user_id,endpoint" });
+      if (error) return false;
+      store.set("radar-push-registered", { ...(known && known.endpoint === sub.endpoint ? known : {}), endpoint: sub.endpoint, confirmed: true, cloud: cloud.user.id });
+      return true;
+    } catch (_) { return false; }
+  }
+  async function unlinkPush() {
+    try {
+      const reg = await navigator.serviceWorker.ready; const sub = await reg.pushManager.getSubscription();
+      if (sub) await cloud.sb.from("push_subscriptions").delete().eq("endpoint", sub.endpoint);
+      const known = store.get("radar-push-registered", null);
+      if (known && known.cloud) store.set("radar-push-registered", known.issueUrl ? { ...known, cloud: null } : null);
+    } catch (_) {}
+  }
+  function onAuth(session) {
+    const u = session && session.user ? session.user : null;
+    const changed = (u && u.id) !== (cloud.user && cloud.user.id);
+    cloud.user = u;
+    if (!u) setSync("");
+    renderAccount();
+    if (u && changed) setTimeout(async () => { await pull(); if (await linkPush(false)) refreshPushUi(); }, 0);
+    if (changed) refreshPushUi();
+  }
+  async function initCloud() {
+    if (!cloud.on) return;
+    renderAccount();
+    // A failed sign-in comes back as #error=…&error_description=… in the address.
+    const h = new URLSearchParams(location.hash.slice(1));
+    if (h.get("error_description")) { toast(`Sign-in didn't work: ${h.get("error_description").replace(/\+/g, " ")}`); history.replaceState(null, "", appUrl() + location.search); }
+    if (!self.supabase) {
+      await new Promise((res) => { const sc = document.createElement("script"); sc.src = "vendor/supabase-js-2.121.0.js"; sc.onload = res; sc.onerror = res; document.head.appendChild(sc); });
+    }
+    if (!self.supabase) { setSync("Couldn't load sign-in. Check your connection and reopen the app."); return; }
+    // "implicit" so the emailed link works even when it opens in a different browser than the one you asked from.
+    cloud.sb = self.supabase.createClient(CLOUD.url, CLOUD.publishableKey, { auth: { flowType: "implicit", persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storageKey: "radar-auth" } });
+    cloud.sb.auth.onAuthStateChange((event, session) => {
+      if (event === "SIGNED_IN" && !cloud.user) setTimeout(() => toast("Signed in. Your marks and notes now sync."), 300);
+      onAuth(session);
+    });
+  }
+  document.addEventListener("click", async (ev) => {
+    if (!cloud.sb) { if (ev.target.closest("#googleBtn, #emailBtn")) toast("Sign-in is still loading. Try again in a moment."); return; }
+    if (ev.target.closest("#googleBtn")) {
+      const { error } = await cloud.sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: appUrl() } });
+      if (error) toast(`Google sign-in isn't working: ${error.message}`);
+      return;
+    }
+    if (ev.target.closest("#emailBtn")) {
+      const email = $("signinEmail").value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { toast("Type your email address first."); $("signinEmail").focus(); return; }
+      const b = $("emailBtn"); b.disabled = true;
+      const { error } = await cloud.sb.auth.signInWithOtp({ email, options: { emailRedirectTo: appUrl() } });
+      b.disabled = false;
+      if (error) toast(/rate|limit|seconds/i.test(error.message) ? "Too many sign-in emails just now. Wait a minute and try again." : `Couldn't send the link: ${error.message}`);
+      else { toast(`Sign-in link sent to ${email}. Open it on this device.`); setSync(""); }
+      return;
+    }
+    if (ev.target.closest("#signOutBtn")) {
+      await push(); await unlinkPush();
+      await cloud.sb.auth.signOut();
+      store.set("radar-cloud-user", null); store.set("radar-cloud-sync", null); store.set("radar-cloud-dirty", false);
+      toast("Signed out. Your marks stay on this device."); refreshPushUi();
+      return;
+    }
+    if (ev.target.closest("#deleteCloudBtn")) {
+      if (!confirm("Delete the marks, notes and details saved in your account, and stop reminders on all your devices? What's on this device stays.")) return;
+      const uid = cloud.user && cloud.user.id; if (!uid) return;
+      clearTimeout(cloud.timer);
+      const a = await cloud.sb.from("push_subscriptions").delete().eq("user_id", uid);
+      const b = await cloud.sb.from("user_state").delete().eq("user_id", uid);
+      if (a.error || b.error) { toast("Couldn't delete everything. Try again."); return; }
+      await cloud.sb.auth.signOut();
+      store.set("radar-cloud-user", null); store.set("radar-cloud-sync", null); store.set("radar-cloud-dirty", false);
+      const known = store.get("radar-push-registered", null); if (known && known.cloud) store.set("radar-push-registered", null);
+      toast("Deleted your synced data and signed out."); refreshPushUi();
+    }
+  });
+  // Pick up changes made on your other devices when you come back to the app.
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && cloud.user && Date.now() - cloud.lastPull > 60000) pull(); });
+  window.addEventListener("online", () => { if (cloud.user && store.get("radar-cloud-dirty", false)) push(); });
+
   // ---- Boot ---------------------------------------------------------------
   render();
   load();
   loadJoy();
+  initCloud();
   window.addEventListener("online", load);
-  window.addEventListener("hashchange", () => { if (events.length) handleHash(); });
+  window.addEventListener("hashchange", () => {
+    // A sign-in link opened in a tab that already had the app: reload so sign-in can finish.
+    if (cloud.on && /(^|[#&])(access_token|error_description)=/.test(location.hash)) { location.reload(); return; }
+    if (events.length) handleHash();
+  });
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(); });
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").then(refreshPushUi).catch(() => {});

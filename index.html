@@ -146,7 +146,26 @@
 <dialog class="sheet" id="profileDlg" aria-labelledby="profileTitle">
   <form method="dialog" id="profileForm">
     <h2 id="profileTitle">My details</h2>
-    <p class="hint">Saved only on this device. When you say yes to an event, these are copied so you can paste them into its form.</p>
+    <section class="account" id="account" hidden aria-label="Account">
+      <div id="acctOut">
+        <p class="hint">Sign in to keep your marks, notes and details on all your devices, and to get reminders for events you registered for. Without signing in, everything stays on this device.</p>
+        <button class="btn google" type="button" id="googleBtn">Continue with Google</button>
+        <div class="emailrow">
+          <input type="email" id="signinEmail" placeholder="you@example.com" autocomplete="email" aria-label="Email for a sign-in link">
+          <button class="btn ghost" type="button" id="emailBtn">Email me a link</button>
+        </div>
+      </div>
+      <div id="acctIn" hidden>
+        <p class="who">Signed in as <b id="acctEmail"></b></p>
+        <p class="hint" id="syncStatus"></p>
+        <div class="row">
+          <button class="btn ghost" type="button" id="signOutBtn">Sign out</button>
+          <button class="clear" type="button" id="deleteCloudBtn">Delete my synced data</button>
+        </div>
+      </div>
+      <hr>
+    </section>
+    <p class="hint" id="detailsHint">Saved only on this device. When you say yes to an event, these are copied so you can paste them into its form.</p>
     <label>Full name<input name="name" autocomplete="name"></label>
     <label>Email<input name="email" type="email" autocomplete="email"></label>
     <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
@@ -191,6 +210,7 @@
   </form>
 </dialog>
 <div class="toast" id="toast" role="status" hidden></div>
+<script src="config.js"></script>
 <script src="reminders.js"></script>
 <script src="app.js"></script>
 </body>

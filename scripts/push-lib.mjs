@@ -86,6 +86,41 @@ export async function listSubscriptions() {
   return subs;
 }
 
+// ---- Supabase (optional) ------------------------------------------------------
+// Devices of signed-in people live in the push_subscriptions table. Needs SUPABASE_URL and SUPABASE_SECRET_KEY
+// (the secret / service_role key: it bypasses row level security, so it only ever lives in GitHub secrets).
+const SUPABASE_URL = String(process.env.SUPABASE_URL || "").trim().replace(/\/+$/, "");
+const SUPABASE_KEY = String(process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY || "").replace(/["'\s]/g, "");
+export const cloudOn = () => !!(SUPABASE_URL && SUPABASE_KEY);
+export async function supa(path, opts = {}) {
+  const headers = { apikey: SUPABASE_KEY, accept: "application/json", ...(opts.body ? { "content-type": "application/json" } : {}), ...(opts.headers || {}) };
+  // Older service_role keys are JWTs and also go in Authorization; new sb_secret_ keys only use the apikey header.
+  if (SUPABASE_KEY.startsWith("eyJ")) headers.authorization = `Bearer ${SUPABASE_KEY}`;
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, { ...opts, headers });
+  if (!res.ok) throw new Error(`Supabase ${opts.method || "GET"} ${path.split("?")[0]} -> ${res.status} ${await res.text()}`);
+  const text = await res.text();
+  return text ? JSON.parse(text) : null;
+}
+export async function listCloudSubscriptions() {
+  if (!cloudOn()) return [];
+  const rows = await supa("push_subscriptions?select=id,user_id,endpoint,subscription");
+  return rows.filter((r) => r.subscription && r.subscription.endpoint && r.subscription.keys).map((r) => ({ cloud: r, sub: r.subscription }));
+}
+export async function retireCloud(row) {
+  await supa(`push_subscriptions?id=eq.${encodeURIComponent(row.id)}`, { method: "DELETE" });
+}
+// Every device once: GitHub-registered and account-registered, without sending twice to the same endpoint.
+export async function listAllSubscriptions() {
+  const out = [], seen = new Set();
+  let cloudSubs = [];
+  try { cloudSubs = await listCloudSubscriptions(); } catch (err) { console.log(`Couldn't read devices from Supabase: ${err.message}`); }
+  for (const s of [...cloudSubs, ...(await listSubscriptions())]) {
+    if (seen.has(s.sub.endpoint)) continue;
+    seen.add(s.sub.endpoint); out.push(s);
+  }
+  return out;
+}
+
 // Sends one notification. Returns "ok", "gone" (device unsubscribed) or "error".
 export async function send(sub, payload) {
   try {

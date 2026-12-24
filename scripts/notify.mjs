@@ -1,7 +1,7 @@
 // Runs when data/events.json changes: works out what's new or changed and pushes one summary alert to every device.
 import fs from "node:fs";
 import { execSync } from "node:child_process";
-import { setupPush, listSubscriptions, send, retire, APP_URL } from "./push-lib.mjs";
+import { setupPush, listAllSubscriptions, send, retire, retireCloud, APP_URL } from "./push-lib.mjs";
 
 const read = (s) => { try { return JSON.parse(s); } catch (_) { return null; } };
 const cur = read(fs.readFileSync("data/events.json", "utf8")) || { events: [] };
@@ -75,10 +75,11 @@ console.log(JSON.stringify(payload, null, 2));
 
 if (process.env.DRY_RUN) process.exit(0);
 setupPush();
-const subs = await listSubscriptions();
+const subs = await listAllSubscriptions();
 console.log(`Sending to ${subs.length} device(s).`);
-for (const { issue, sub } of subs) {
+for (const { issue, cloud, sub } of subs) {
   const r = await send(sub, payload);
-  console.log(`#${issue.number}: ${r}`);
+  console.log(`${issue ? "#" + issue.number : "account device " + cloud.id}: ${r}`);
+  if (r === "gone" && cloud) { await retireCloud(cloud); continue; }
   if (r === "gone") await retire(issue, "This device stopped accepting notifications (it was unsubscribed or the app was removed), so I've turned alerts off for it. Tap **Turn on alerts** in the app to turn them back on.");
 }

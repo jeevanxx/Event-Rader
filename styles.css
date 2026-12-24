@@ -318,3 +318,15 @@ details.markmenu .menu button[aria-checked="true"]::before{content:"";position:a
 @media (max-width:640px){#views.row.scroll{padding-bottom:0}}
 .fpanel .chip,.tools .chip{border-radius:var(--r-ctl)}
 .pill.fitpill{color:var(--green)}
+
+/* Account (sign-in and sync) */
+.account{display:flex;flex-direction:column;gap:10px}
+.account[hidden]{display:none}
+.account #acctOut,.account #acctIn{display:flex;flex-direction:column;gap:10px}
+.account #acctOut[hidden],.account #acctIn[hidden]{display:none}
+.account .who{margin:0}
+.account .btn.google{background:var(--surface);color:var(--ink);border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.account .btn.google::before{content:"G";font-weight:800;color:#4285f4;font-family:Arial,sans-serif}
+.emailrow{display:flex;gap:8px;flex-wrap:wrap}
+.emailrow input{flex:1 1 180px;min-width:0}
+.barbtn.signedin::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-left:6px;vertical-align:1px}
