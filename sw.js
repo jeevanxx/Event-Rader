@@ -1,5 +1,5 @@
 // Event Radar service worker: offline shell, fresh event data, push notifications.
-const VERSION = "v7";
+const VERSION = "v8";
 importScripts("reminders.js");
 const SHELL = `radar-shell-${VERSION}`;
 const DATA = "radar-data";

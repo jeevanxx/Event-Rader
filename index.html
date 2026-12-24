@@ -55,8 +55,9 @@
 
   <section class="ask" id="ask" hidden aria-labelledby="askTitle">
     <h2 id="askTitle">Register for these?</h2>
-    <p class="hint">Good-fit events that are still open. Nothing is registered unless you tap <b>Yes</b>: that opens the registration page, copies your details so you can paste them into the form, and moves the event to Registered.</p>
+    <p class="hint">Good-fit events still open. Nothing happens unless you tap <b>Yes</b>: it opens the form, copies your details to paste, and marks the event Registered.</p>
     <ul id="askList"></ul>
+    <button class="clear" id="askMore" hidden></button>
   </section>
 
   <section class="picks" id="picks" hidden>
@@ -64,11 +65,11 @@
     <ol id="pickList"></ol>
   </section>
 
-  <section class="joyfeed" id="joyFeed" hidden>
-    <h2>At Joy University</h2>
+  <details class="joyfeed" id="joyFeed" hidden>
+    <summary><h2>At Joy University</h2><span class="n" id="joyCount"></span></summary>
     <ul id="joyList"></ul>
     <p class="src" id="joyNote"></p>
-  </section>
+  </details>
 
   <div class="bar">
     <div class="seg" id="layouts" role="group" aria-label="Layout">
@@ -82,16 +83,8 @@
       <button class="chip" data-view="skipped" aria-pressed="false">Skipped<span class="n" id="n-skipped"></span></button>
       <button class="chip" data-view="past" aria-pressed="false">Past<span class="n" id="n-past"></span></button>
     </div>
-    <div class="row scroll" id="kinds" role="group" aria-label="Type">
-      <button class="chip" data-kind="all" aria-pressed="true">All types</button>
-      <button class="chip" data-kind="hackathon" aria-pressed="false">Hackathons</button>
-      <button class="chip" data-kind="workshop" aria-pressed="false">Workshops</button>
-      <button class="chip" data-kind="meetup" aria-pressed="false">Meetups &amp; talks</button>
-      <button class="chip" data-kind="challenge" aria-pressed="false">Challenges</button>
-    </div>
-    <div class="row opts">
-      <button class="chip tog" id="openOnly" aria-pressed="false">Can still register</button>
-      <button class="chip tog" id="freeOnly" aria-pressed="false">Free only</button>
+    <div class="row tools">
+      <button class="chip filterbtn" id="filterBtn" aria-expanded="false" aria-controls="filterPanel">Filters<span class="n" id="filterCount"></span></button>
       <label class="sortby" id="sortWrap">Sort
         <select id="sort">
           <option value="date">Event date</option>
@@ -101,7 +94,24 @@
       </label>
       <button class="clear" id="clearFilters" hidden>Clear filters</button>
     </div>
-    <div class="row scroll" id="regions" role="group" aria-label="Region">
+    <div class="fpanel" id="filterPanel" hidden>
+      <div class="fgroup"><span class="flabel">Type</span>
+        <div class="row" id="kinds" role="group" aria-label="Type">
+      <button class="chip" data-kind="all" aria-pressed="true">All types</button>
+      <button class="chip" data-kind="hackathon" aria-pressed="false">Hackathons</button>
+      <button class="chip" data-kind="workshop" aria-pressed="false">Workshops</button>
+      <button class="chip" data-kind="meetup" aria-pressed="false">Meetups &amp; talks</button>
+      <button class="chip" data-kind="challenge" aria-pressed="false">Challenges</button>
+        </div>
+      </div>
+      <div class="fgroup"><span class="flabel">Show only</span>
+        <div class="row">
+          <button class="chip tog" id="openOnly" aria-pressed="false">Can still register</button>
+          <button class="chip tog" id="freeOnly" aria-pressed="false">Free only</button>
+        </div>
+      </div>
+      <div class="fgroup"><span class="flabel">Place</span>
+        <div class="row" id="regions" role="group" aria-label="Region">
       <button class="chip" data-region="all" aria-pressed="true">All places</button>
       <button class="chip" data-region="kanyakumari" aria-pressed="false">Kanyakumari</button>
       <button class="chip" data-region="tamilnadu" aria-pressed="false">Tamil Nadu</button>
@@ -110,6 +120,8 @@
       <button class="chip" data-region="india" aria-pressed="false">Rest of India</button>
       <button class="chip" data-region="online" aria-pressed="false">Online</button>
       <button class="chip" data-region="joy" aria-pressed="false">Joy University</button>
+        </div>
+      </div>
     </div>
   </div>
 

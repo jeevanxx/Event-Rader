@@ -25,6 +25,7 @@
   if (!KIND_GROUP[kind]) kind = "all";
   if (!["date", "deadline", "fit"].includes(sort)) sort = "date";
   const saveFilters = () => store.set("radar-filters", { view, region, layout, kind, openOnly, freeOnly, sort });
+  let filterOpen = store.get("radar-fpanel", false);
   let notes = store.get("radar-notes", {}); // id -> your own note
   // Keep a copy of the marks where the service worker can read them for background reminders.
   const syncMarks = () => { try { if (self.RadarReminders && "indexedDB" in self) RadarReminders.idbSet("statuses", statuses).catch(() => {}); } catch (_) {} };
@@ -94,10 +95,14 @@
     if (!list.length && !e.verifiedAt) return "";
     return `<p class="src">${e.verifiedAt ? `Checked ${esc(e.verifiedAt)}` : ""}${list.length ? ` · Sources: ${list.map((s) => `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join(", ")}` : ""}</p>`;
   }
+  // Short card; everything else sits under "More details" (open state survives re-renders).
+  const openMore = new Set();
   function card(e) {
     const st = statusOf(e);
     const url = safeUrl(e.url);
     const btn = (val, label) => `<button class="act ${st === val ? "on" : ""}" data-id="${esc(e.id)}" data-set="${val}">${label}</button>`;
+    const note = notes[e.id] || "";
+    const cost = e.cost && e.cost.length <= 24 ? e.cost : (/^\s*free/i.test(String(e.cost || "")) ? "Free" : "");
     return `<article class="pass" id="ev-${esc(e.id)}">
       ${stub(e)}
       <div class="body">
@@ -107,30 +112,43 @@
           ${e.isNew && st === "new" ? '<span class="tag new">New</span>' : ""}
           ${e.joy ? '<span class="tag joy">Joy University</span>' : ""}
           ${e.auto ? '<span class="tag auto" title="Found automatically from a listing site; not reviewed by a person">Auto-found</span>' : '<span class="tag checked" title="Checked against the official page">Checked</span>'}
+          ${e.warning ? '<span class="tag warn" title="Something on the listing needs checking: see More details">Check details</span>' : ""}
         </div>
-        <div class="place">
-          <span class="v">${esc(e.venue || e.city || REGION[e.region] || "Venue not announced")}${e.mode ? ` · ${esc(e.mode)}` : ""}</span>
-          ${e.address ? `<span class="o">${esc(e.address)}</span>` : ""}
-          ${e.organizer ? `<span class="o">Run by ${esc(e.organizer)}</span>` : ""}
+        <div class="place"><span class="v">${esc(e.city || e.venue || REGION[e.region] || "Venue not announced")}${e.mode && e.mode !== e.city ? ` · ${esc(e.mode)}` : ""}</span></div>
+        <div class="chips">
+          ${deadlineChip(e)}
+          ${typeof e.fit === "number" ? `<span class="pill fitpill" title="How well this suits you, out of 100">Fit ${e.fit}</span>` : ""}
+          ${cost ? `<span class="pill">${esc(cost)}</span>` : ""}
         </div>
-        ${deadlineChip(e)}
-        ${e.warning ? `<p class="warnbox">${esc(e.warning)}</p>` : ""}
-        ${e.summary ? `<p class="summary">${esc(e.summary)}</p>` : ""}
-        ${facts(e)}
-        ${typeof e.fit === "number" ? `<div class="fit"><span class="score">${e.fit}<small>/100</small></span><span>${esc(e.fitReason || "")}</span></div>` : ""}
-        ${sources(e)}
+        ${e.summary ? `<p class="summary clamp">${esc(e.summary)}</p>` : ""}
+        ${note ? `<p class="notepv"><b>My note:</b> ${esc(note)}</p>` : ""}
         <div class="actions">
           ${btn("interested", "Interested")}
           ${btn("registered", "Registered")}
           ${btn("skipped", "Skip")}
-          ${gcalUrl(e) ? `<a class="act" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">Add to calendar</a>` : ""}
-          ${gcalDeadlineUrl(e) ? `<a class="act" href="${esc(gcalDeadlineUrl(e))}" target="_blank" rel="noopener">Add deadline</a>` : ""}
-          <button class="act" data-share="${esc(e.id)}">Share</button>
           ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">Event page ↗</a>` : ""}
         </div>
-        <details class="note"${notes[e.id] ? " open" : ""}>
-          <summary>${notes[e.id] ? "My note" : "Add a note"}</summary>
-          <textarea data-note="${esc(e.id)}" rows="2" maxlength="2000" placeholder="Team, payment, idea, login used…" aria-label="Note for ${esc(e.title)}">${esc(notes[e.id] || "")}</textarea>
+        <details class="cardmore" data-more="${esc(e.id)}"${openMore.has(e.id) ? " open" : ""}>
+          <summary>More details</summary>
+          <div class="moreb">
+            ${e.warning ? `<p class="warnbox">${esc(e.warning)}</p>` : ""}
+            ${e.venue || e.address || e.organizer ? `<div class="place">
+              ${e.venue && e.venue !== e.city ? `<span class="v">${esc(e.venue)}</span>` : ""}
+              ${e.address ? `<span class="o">${esc(e.address)}</span>` : ""}
+              ${e.organizer ? `<span class="o">Run by ${esc(e.organizer)}</span>` : ""}
+            </div>` : ""}
+            ${facts(e)}
+            ${typeof e.fit === "number" && e.fitReason ? `<div class="fit"><span class="score">${e.fit}<small>/100</small></span><span>${esc(e.fitReason)}</span></div>` : ""}
+            ${sources(e)}
+            <div class="actions">
+              ${gcalUrl(e) ? `<a class="act" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">Add to calendar</a>` : ""}
+              ${gcalDeadlineUrl(e) ? `<a class="act" href="${esc(gcalDeadlineUrl(e))}" target="_blank" rel="noopener">Add deadline</a>` : ""}
+              <button class="act" data-share="${esc(e.id)}">Share</button>
+            </div>
+            <label class="note">My note
+              <textarea data-note="${esc(e.id)}" rows="2" maxlength="2000" placeholder="Team, payment, idea, login used…">${esc(note)}</textarea>
+            </label>
+          </div>
         </details>
       </div>
     </article>`;
@@ -246,11 +264,15 @@
     return events
       .filter((e) => isOpen(e) && statusOf(e) === "new" && !asked[e.id] && typeof e.fit === "number" && e.fit >= askCfg.minFit && safeUrl(e.url))
       .sort((a, b) => dl(a) - dl(b) || b.fit - a.fit)
-      .slice(0, 5);
+      .slice(0, 6);
   }
+  let askAll = false;
   function renderAsk() {
-    const list = askCandidates();
-    $("ask").hidden = !list.length;
+    const all = askCandidates();
+    const list = askAll ? all : all.slice(0, 2);
+    $("ask").hidden = !all.length;
+    $("askMore").hidden = all.length <= 2;
+    $("askMore").textContent = askAll ? "Show fewer" : `Show ${all.length - 2} more`;
     $("askList").innerHTML = list.map((e) => `<li>
       <button class="asktitle" data-jump="${esc(e.id)}"><b>${esc(e.title)}</b><small>${e.start ? fmt(e.start) : e.end ? "ends " + fmt(e.end) : "date TBA"} · ${esc(e.city || REGION[e.region] || "")} · fit ${e.fit}${e.cost ? ` · ${esc(e.cost)}` : ""}</small></button>
       ${deadlineChip(e)}
@@ -349,6 +371,10 @@
     $("openOnly").setAttribute("aria-pressed", openOnly); $("freeOnly").setAttribute("aria-pressed", freeOnly);
     $("sort").value = sort; $("sortWrap").hidden = layout === "cal" || view === "past";
     $("clearFilters").hidden = !filtersOn();
+    const nf = [kind !== "all", openOnly, freeOnly, region !== "all"].filter(Boolean).length;
+    $("filterCount").textContent = nf ? String(nf) : "";
+    $("filterBtn").classList.toggle("active", nf > 0);
+    $("filterBtn").setAttribute("aria-expanded", filterOpen); $("filterPanel").hidden = !filterOpen;
     renderComing();
     document.body.classList.toggle("searching", !!query.trim());
     renderPicks();
@@ -381,6 +407,8 @@
     const v = ev.target.closest("[data-view]"); if (v) { view = v.dataset.view; saveFilters(); render(); return; }
     const r = ev.target.closest("[data-region]"); if (r) { region = r.dataset.region; saveFilters(); render(); return; }
     const k = ev.target.closest("[data-kind]"); if (k) { kind = k.dataset.kind; saveFilters(); render(); return; }
+    if (ev.target.closest("#filterBtn")) { filterOpen = !filterOpen; store.set("radar-fpanel", filterOpen); render(); return; }
+    if (ev.target.closest("#askMore")) { askAll = !askAll; render(); return; }
     if (ev.target.closest("#openOnly")) { openOnly = !openOnly; saveFilters(); render(); return; }
     if (ev.target.closest("#freeOnly")) { freeOnly = !freeOnly; saveFilters(); render(); return; }
     if (ev.target.closest("#clearFilters")) { kind = "all"; openOnly = false; freeOnly = false; region = "all"; query = ""; $("q").value = ""; saveFilters(); render(); return; }
@@ -422,6 +450,8 @@
       const items = (j.items || []).slice(0, 12);
       if (!items.length) return;
       $("joyFeed").hidden = false;
+      $("joyFeed").open = store.get("radar-joy-open", false);
+      $("joyCount").textContent = `${items.length} updates`;
       $("joyList").innerHTML = items.map((x) => {
         const u = safeUrl(x.url);
         return `<li><span class="jd">${x.date ? fmt(x.date) : ""}</span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.title)}</a>` : esc(x.title)}</li>`;
@@ -573,10 +603,18 @@
     const t = ev.target.closest && ev.target.closest("[data-note]"); if (!t) return;
     const id = t.dataset.note, v = t.value;
     if (v.trim()) notes[id] = v; else delete notes[id];
-    const sum = t.closest("details") && t.closest("details").querySelector("summary"); if (sum) sum.textContent = v.trim() ? "My note" : "Add a note";
+    const body = t.closest(".body"); let pv = body && body.querySelector(".notepv");
+    if (body && v.trim()) { if (!pv) { pv = document.createElement("p"); pv.className = "notepv"; body.querySelector(".actions").before(pv); } pv.innerHTML = `<b>My note:</b> ${esc(v)}`; }
+    else if (pv) pv.remove();
     clearTimeout(noteTimer); noteTimer = setTimeout(() => store.set("radar-notes", notes), 300);
   });
   document.addEventListener("focusout", (ev) => { if (ev.target.closest && ev.target.closest("[data-note]")) { clearTimeout(noteTimer); store.set("radar-notes", notes); } });
+
+  document.addEventListener("toggle", (ev) => {
+    const d = ev.target; if (!d.matches) return;
+    if (d.matches("details.cardmore")) { if (d.open) openMore.add(d.dataset.more); else openMore.delete(d.dataset.more); }
+    if (d.id === "joyFeed") store.set("radar-joy-open", d.open);
+  }, true);
 
   // ---- Backup -----------------------------------------------------------------
   function exportBackup() {
