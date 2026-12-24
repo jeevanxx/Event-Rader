@@ -97,10 +97,31 @@
   }
   // Short card; everything else sits under "More details" (open state survives re-renders).
   const openMore = new Set();
+  // Listing sites shout ("5 DAYS CUBESAT WORKSHOP") and decorate with emoji; show them calmly.
+  const KEEP = new Set("AI ML IOT IIT NIT IIIT IEEE ACM GDG GDSC AWS GCP API UI UX AR VR XR NFT SIH TN KTU VIT SRM PSG KPR MIT IISC ISRO NASA DRDO CSE ECE EEE IT MBA BTECH CAD CTF DSA SQL LLM GENAI NLP CV 2D 3D PPT HR B2B SAAS".split(" "));
+  const SMALL = new Set("a an and at by for in of on or the to with vs".split(" "));
+  const EMOJI = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}]/gu;
+  function calmCase(t) {
+    const letters = t.replace(/[^A-Za-z]/g, "");
+    if (letters.length < 6 || (letters.replace(/[^A-Z]/g, "").length / letters.length) < 0.7)
+      return t.replace(/\b[A-Z]{5,}\b/g, (w) => KEEP.has(w) ? w : w.charAt(0) + w.slice(1).toLowerCase());
+    return t.toLowerCase().split(/(\s+|[-/(])/).map((w, i) => {
+      const bare = w.replace(/[^a-z0-9]/g, "").toUpperCase();
+      if (KEEP.has(bare) || /\d/.test(w) && /^[a-z]*\d+[a-z]*$/i.test(w) && w.length <= 4) return w.toUpperCase();
+      if (i > 0 && SMALL.has(w)) return w;
+      return w.charAt(0).toUpperCase() + w.slice(1);
+    }).join("");
+  }
+  function tidy(e) {
+    const clean = (v) => typeof v === "string" ? v.replace(EMOJI, "").replace(/\s{2,}/g, " ").replace(/^[\s\-–—:|•·*]+/, "").trim() : v;
+    const title = clean(e.title), summary = clean(e.summary);
+    return { ...e, title: title ? calmCase(title) : e.title, summary: summary ? summary.charAt(0).toUpperCase() + summary.slice(1) : summary };
+  }
+  const MARK = { interested: "Interested", registered: "Registered", skipped: "Skipped" };
+
   function card(e) {
     const st = statusOf(e);
     const url = safeUrl(e.url);
-    const btn = (val, label) => `<button class="act ${st === val ? "on" : ""}" data-id="${esc(e.id)}" data-set="${val}">${label}</button>`;
     const note = notes[e.id] || "";
     const cost = e.cost && e.cost.length <= 24 ? e.cost : (/^\s*free/i.test(String(e.cost || "")) ? "Free" : "");
     return `<article class="pass k-${kindClass(e)}" id="ev-${esc(e.id)}">${st === "registered" ? '<span class="stamp">Registered</span>' : ""}
@@ -117,16 +138,19 @@
         <div class="place"><span class="v">${esc(e.city || e.venue || REGION[e.region] || "Venue not announced")}${e.mode && e.mode !== e.city ? `, ${esc(e.mode)}` : ""}</span></div>
         <div class="chips">
           ${deadlineChip(e)}
-          ${typeof e.fit === "number" ? `<span class="pill fitpill" title="How well this suits you, out of 100">Fit ${e.fit}</span>` : ""}
+          ${typeof e.fit === "number" && e.fit >= 65 ? `<span class="pill fitpill" title="Fit score ${e.fit} out of 100: see More details for why">Good fit</span>` : ""}
           ${cost ? `<span class="pill">${esc(cost)}</span>` : ""}
         </div>
         ${e.summary ? `<p class="summary clamp">${esc(e.summary)}</p>` : ""}
         ${note ? `<p class="notepv"><b>My note:</b> ${esc(note)}</p>` : ""}
         <div class="actions">
-          ${btn("interested", "Interested")}
-          ${btn("registered", "Registered")}
-          ${btn("skipped", "Skip")}
-          ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">Event page ↗</a>` : ""}
+          <details class="markmenu">
+            <summary class="act${MARK[st] ? " on" : ""}">${MARK[st] || "Mark as…"}</summary>
+            <div class="menu" role="menu">
+              ${["interested", "registered", "skipped"].map((v) => `<button role="menuitemcheckbox" aria-checked="${st === v}" data-id="${esc(e.id)}" data-set="${v}">${MARK[v]}</button>`).join("")}
+            </div>
+          </details>
+          ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">Event page</a>` : ""}
         </div>
         <details class="cardmore" data-more="${esc(e.id)}"${openMore.has(e.id) ? " open" : ""}>
           <summary>More details</summary>
@@ -252,7 +276,7 @@
     // Reviewed events first; auto-found ones only fill empty spots.
     const top = [...open.filter((e) => !e.auto), ...open.filter((e) => e.auto)].slice(0, 3);
     $("picks").hidden = !top.length;
-    $("pickList").innerHTML = top.map((e) => `<li><b>${esc(e.title)}</b>, ${e.start ? fmt(e.start) : e.end ? "ends " + fmt(e.end) : "date TBA"}, ${esc(e.city || "")}<span class="why">${esc(e.fitReason || "")}</span></li>`).join("");
+    $("pickList").innerHTML = top.map((e) => `<li><b>${esc(e.title)}</b>, ${e.start ? fmt(e.start) : e.end ? "Ends " + fmt(e.end) : "date TBA"}, ${esc(e.city || "")}<span class="why">${esc(e.fitReason || "")}</span></li>`).join("");
   }
   // ---- Ask before registering ----------------------------------------------
   const PROFILE_FIELDS = [["name", "Name"], ["email", "Email"], ["phone", "Phone"], ["college", "College"], ["course", "Course and year"], ["city", "City"]];
@@ -274,7 +298,7 @@
     $("askMore").hidden = all.length <= 2;
     $("askMore").textContent = askAll ? "Show fewer" : `Show ${all.length - 2} more`;
     $("askList").innerHTML = list.map((e) => `<li>
-      <button class="asktitle" data-jump="${esc(e.id)}"><b>${esc(e.title)}</b><small>${e.start ? fmt(e.start) : e.end ? "ends " + fmt(e.end) : "date TBA"}, ${esc(e.city || REGION[e.region] || "")}, fit ${e.fit}${e.cost ? `, ${esc(e.cost)}` : ""}</small></button>
+      <button class="asktitle" data-jump="${esc(e.id)}"><b>${esc(e.title)}</b><small>${e.start ? fmt(e.start) : e.end ? "Ends " + fmt(e.end) : "date TBA"}, ${esc(e.city || REGION[e.region] || "")}${e.cost ? `, ${esc(e.cost)}` : ""}</small></button>
       ${deadlineChip(e)}
       <div class="row">
         <button class="btn" data-ask="yes" data-id="${esc(e.id)}">Yes, register</button>
@@ -404,6 +428,7 @@
   }
 
   document.addEventListener("click", (ev) => {
+    document.querySelectorAll("details.markmenu[open]").forEach((d) => { if (!d.contains(ev.target)) d.open = false; });
     const v = ev.target.closest("[data-view]"); if (v) { view = v.dataset.view; saveFilters(); render(); return; }
     const r = ev.target.closest("[data-region]"); if (r) { region = r.dataset.region; saveFilters(); render(); return; }
     const k = ev.target.closest("[data-kind]"); if (k) { kind = k.dataset.kind; saveFilters(); render(); return; }
@@ -465,17 +490,20 @@
       const res = await fetch("data/events.json?t=" + Date.now(), { cache: "no-store" });
       if (!res.ok) throw new Error(res.status);
       const data = await res.json();
-      events = Array.isArray(data.events) ? data.events : [];
+      events = (Array.isArray(data.events) ? data.events : []).map(tidy);
       if (location.search) { const q0 = new URLSearchParams(location.search).get("q"); if (q0 && !query) { query = q0; $("q").value = q0; } }
-      let line = data.lastRun ? `Last checked ${data.lastRun}${typeof data.added === "number" ? `, ${data.added} new` : ""}` : "";
-      if (data.lastAutoRun) line += `, auto-check ${data.lastAutoRun}`;
+      const todayStr = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+      const when = data.lastRun === todayStr || data.lastAutoRun === todayStr ? "Updated this morning" : data.lastRun ? `Updated ${data.lastRun}` : "";
+      let line = when && typeof data.added === "number" && data.added > 0 ? `${when}, ${data.added} new` : when;
+      const detail = [];
+      if (data.lastAutoRun) detail.push(`Automatic check ${data.lastAutoRun}`);
       try {
         const cov = await (await fetch("data/coverage.json?t=" + Date.now(), { cache: "no-store" })).json();
         const secs = Object.values(cov.sections || {});
-        if (secs.length) line += `, ${secs.filter((s) => s.checked).length} of ${secs.length} source groups checked`;
-        if (cov.notes) $("scout").title = cov.notes;
+        if (secs.length) detail.push(`${secs.filter((s) => s.checked).length} of ${secs.length} source groups checked`);
+        if (cov.notes) detail.push(cov.notes);
       } catch (_) {}
-      if (line) $("scout").textContent = line;
+      if (line) { $("scout").textContent = line; $("scout").title = detail.join("\n"); }
       $("status").textContent = navigator.onLine ? "" : "You're offline. Showing the last saved list.";
       render();
       handleHash();

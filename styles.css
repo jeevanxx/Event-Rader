@@ -295,3 +295,26 @@ body.searching #coming,body.searching #ask,body.searching #picks,body.searching 
   .stamp{font-size:15px;bottom:14px;right:12px}
 }
 @media (max-width:359px){.brand span{display:none}}
+
+/* One "Mark as" menu instead of three buttons per card */
+details.markmenu{position:relative}
+details.markmenu>summary{list-style:none;display:inline-flex;align-items:center;gap:8px}
+details.markmenu>summary::-webkit-details-marker{display:none}
+details.markmenu>summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px)}
+details.markmenu .menu{position:absolute;z-index:4;top:calc(100% + 4px);left:0;min-width:170px;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-ctl);box-shadow:0 10px 30px rgba(0,0,0,.14);padding:4px;display:flex;flex-direction:column}
+details.markmenu .menu button{font:inherit;font-size:14.5px;text-align:left;padding:9px 10px 9px 30px;border:none;border-radius:4px;background:none;color:var(--ink);cursor:pointer;position:relative}
+details.markmenu .menu button:hover{background:var(--sunk)}
+details.markmenu .menu button[aria-checked="true"]{font-weight:700}
+details.markmenu .menu button[aria-checked="true"]::before{content:"";position:absolute;left:11px;top:50%;width:9px;height:5px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:translateY(-70%) rotate(-45deg)}
+.pass:has(details.markmenu[open]){overflow:visible;z-index:3}
+.pass:has(details.markmenu[open]) .stub{border-radius:var(--r-card) 0 0 var(--r-card)}
+
+/* Views as tabs, filter options as plain toggles: less "UI kit" */
+#views{gap:0;border-bottom:1px solid var(--line-2)}
+#views .chip{border:none;border-radius:0;background:none;padding:8px 12px 9px;color:var(--muted);font-weight:600;margin-bottom:-1px;border-bottom:2px solid transparent}
+#views .chip:hover{color:var(--ink)}
+#views .chip[aria-pressed="true"]{color:var(--ink);background:none;border-bottom-color:var(--ink)}
+#views .chip[aria-pressed="true"] .n{color:var(--muted)}
+@media (max-width:640px){#views.row.scroll{padding-bottom:0}}
+.fpanel .chip,.tools .chip{border-radius:var(--r-ctl)}
+.pill.fitpill{color:var(--green)}
