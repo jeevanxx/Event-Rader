@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "sources": {
     "Unstop": {
       "ok": true,
-      "found": 334
+      "found": 355
     },
     "Devfolio": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Luma": {
       "ok": true,
-      "found": 17
+      "found": 20
     },
     "Eventopia": {
       "ok": true,
@@ -34,7 +34,7 @@
       "found": 440
     }
   },
-  "added": 10,
+  "added": 8,
   "refreshed": 90,
-  "removed": 7
+  "removed": 8
 }
