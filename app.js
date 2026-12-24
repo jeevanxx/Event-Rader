@@ -103,7 +103,7 @@
     const btn = (val, label) => `<button class="act ${st === val ? "on" : ""}" data-id="${esc(e.id)}" data-set="${val}">${label}</button>`;
     const note = notes[e.id] || "";
     const cost = e.cost && e.cost.length <= 24 ? e.cost : (/^\s*free/i.test(String(e.cost || "")) ? "Free" : "");
-    return `<article class="pass" id="ev-${esc(e.id)}">
+    return `<article class="pass k-${kindClass(e)}" id="ev-${esc(e.id)}">
       ${stub(e)}
       <div class="body">
         <div class="top">
