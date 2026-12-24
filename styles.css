@@ -168,3 +168,9 @@ dialog.sheet .hint{margin:0;font-size:13px;color:var(--muted)}
 dialog.sheet label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700}
 dialog.sheet label.check{flex-direction:row;align-items:center;gap:8px;font-weight:400}
 dialog.sheet input:not([type=checkbox]){font:inherit;font-weight:400;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+
+/* Search */
+.search{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.search input{flex:1 1 260px;font:inherit;font-size:16px;padding:10px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink)}
+.search input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.qcount{font-size:13px;color:var(--muted);font-family:var(--f-mono)}

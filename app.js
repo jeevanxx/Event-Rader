@@ -269,6 +269,19 @@
     else confirmRegister(e);
   }
 
+  // ---- Search ---------------------------------------------------------------
+  let query = "";
+  const norm = (s) => String(s ?? "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+  const haystack = (e) => e._hay || (e._hay = norm([e.title, KIND[e.kind], e.kind, e.theme, e.city, REGION[e.region], e.venue, e.address, e.mode,
+    e.organizer, e.summary, e.cost, e.eligibility, e.prizes, e.perks, e.team, e.joy ? "joy university" : "", e.url].join(" ")));
+  // Every word must start a word somewhere in the event (e.g. "ai chennai free"), so "ai" doesn't match "Chennai".
+  let qWords = [], qKey = null;
+  const matches = (e) => {
+    if (qKey !== query) { qKey = query; qWords = norm(query).split(/\s+/).filter(Boolean).map((w) => new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))); }
+    if (!qWords.length) return true;
+    const h = haystack(e); return qWords.every((r) => r.test(h));
+  };
+
   const sortKey = (e) => { const d = parse(e.start); return d ? d.getTime() : 8.64e15; };
 
   function render() {
@@ -277,7 +290,8 @@
     renderPicks();
     renderAsk();
     document.querySelectorAll("#layouts button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.layout === layout));
-    const inRegion = events.filter((e) => region === "all" || (region === "joy" ? e.joy : e.region === region));
+    const inRegion = events.filter((e) => (region === "all" || (region === "joy" ? e.joy : e.region === region)) && matches(e));
+    $("qCount").textContent = query.trim() ? `${inRegion.filter((e) => !isPast(e)).length} upcoming match${inRegion.filter((e) => !isPast(e)).length === 1 ? "" : "es"}` : "";
     $("cal").hidden = layout !== "cal"; $("list").hidden = layout === "cal"; $("views").hidden = layout === "cal";
     if (layout === "cal") renderCal(inRegion);
     const counts = { upcoming: 0, interested: 0, registered: 0, skipped: 0, past: 0 };
@@ -285,7 +299,9 @@
     Object.keys(counts).forEach((k) => { $("n-" + k).textContent = counts[k] || ""; });
     const list = inRegion.filter(inView).sort((a, b) => view === "past" ? sortKey(b) - sortKey(a) : sortKey(a) - sortKey(b));
     if (!list.length) {
-      const msg = region === "joy" && view === "upcoming"
+      const msg = query.trim()
+        ? `<strong>No events match “${esc(query.trim())}” here.</strong>Try fewer words, or check All places and the other tabs (Past, Skipped).`
+        : region === "joy" && view === "upcoming"
         ? "<strong>No Joy University events open for registration right now.</strong>Campus updates are listed above; new Joy events appear here as soon as they're posted."
         : `<strong>${events.length ? "Nothing here for this filter yet." : "No events yet."}</strong>The daily check adds new hackathons, workshops and meetups as it finds them.`;
       $("list").innerHTML = `<div class="empty">${msg}</div>`;
@@ -347,6 +363,7 @@
       if (!res.ok) throw new Error(res.status);
       const data = await res.json();
       events = Array.isArray(data.events) ? data.events : [];
+      if (location.search) { const q0 = new URLSearchParams(location.search).get("q"); if (q0 && !query) { query = q0; $("q").value = q0; } }
       let line = data.lastRun ? `Last checked ${data.lastRun}${typeof data.added === "number" ? ` · ${data.added} new` : ""}` : "";
       if (data.lastAutoRun) line += ` · auto-check ${data.lastAutoRun}`;
       try {
@@ -475,6 +492,8 @@
     }
   });
 
+  $("q").addEventListener("input", (ev) => { query = ev.target.value; render(); });
+  $("q").addEventListener("keydown", (ev) => { if (ev.key === "Escape") { ev.target.value = ""; query = ""; render(); } });
   $("profileDlg").addEventListener("cancel", () => { pendingRegister = null; });
   $("profileForm").addEventListener("submit", (ev) => {
     const save = ev.submitter && ev.submitter.value === "save";
