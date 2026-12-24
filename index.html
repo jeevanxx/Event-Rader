@@ -8,8 +8,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1c1f24" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icons/favicon-64.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/favicon-64-v2.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon-v2.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Event Radar">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,7 +20,7 @@
 <body>
 <div class="appbar">
   <div class="in">
-    <div class="brand"><img src="icons/icon-192.png" alt=""><span>Event Radar</span></div>
+    <div class="brand"><img src="icons/icon-192-v2.png" alt=""><span>Event Radar</span></div>
     <button class="barbtn" id="installBtn" hidden>Install app</button>
     <button class="barbtn" id="profileBtn">My details</button>
     <button class="barbtn solid" id="notifyBtn" hidden>Turn on alerts</button>
@@ -177,6 +177,16 @@
       <button class="btn" value="yes">Yes, register</button>
       <button class="btn ghost" value="later">Not now</button>
       <button class="btn ghost" value="no">No, skip it</button>
+    </div>
+  </form>
+</dialog>
+<dialog class="sheet" id="backDlg" aria-labelledby="backTitle">
+  <form method="dialog">
+    <h2 id="backTitle">Did you register?</h2>
+    <p id="backText"></p>
+    <div class="row">
+      <button class="btn" value="yes">Yes, mark it Registered</button>
+      <button class="btn ghost" value="no">Not yet</button>
     </div>
   </form>
 </dialog>

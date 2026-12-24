@@ -1,5 +1,5 @@
 // Event Radar service worker: offline shell, fresh event data, push notifications.
-const VERSION = "v11";
+const VERSION = "v12";
 importScripts("reminders.js");
 const SHELL = `radar-shell-${VERSION}`;
 const DATA = "radar-data";
@@ -10,10 +10,10 @@ const SHELL_FILES = [
   "reminders.js",
   "styles.css",
   "manifest.webmanifest",
-  "icons/icon-192.png",
-  "icons/icon-512.png",
+  "icons/icon-192-v2.png",
+  "icons/icon-512-v2.png",
   "icons/badge-96.png",
-  "icons/favicon-64.png"
+  "icons/favicon-64-v2.png"
 ];
 
 self.addEventListener("install", (e) => {
@@ -69,7 +69,7 @@ self.addEventListener("push", (e) => {
   e.waitUntil(
     self.registration.showNotification(title, {
       body: data.body || "Your events were updated.",
-      icon: "icons/icon-192.png",
+      icon: "icons/icon-192-v2.png",
       badge: "icons/badge-96.png",
       tag: data.tag || "radar-update",
       renotify: true,
@@ -108,7 +108,7 @@ async function remind() {
   if (!data || !Array.isArray(data.events)) return;
   const note = R.notification(R.compute(data.events, statuses, new Date()));
   if (!note) return;
-  await self.registration.showNotification(note.title, { body: note.body, icon: "icons/icon-192.png", badge: "icons/badge-96.png", tag: "radar-reminder", data: { url: "./#coming" } });
+  await self.registration.showNotification(note.title, { body: note.body, icon: "icons/icon-192-v2.png", badge: "icons/badge-96.png", tag: "radar-reminder", data: { url: "./#coming" } });
   await R.idbSet("remindedOn", today);
 }
 self.addEventListener("periodicsync", (e) => { if (e.tag === "radar-reminders") e.waitUntil(remind()); });

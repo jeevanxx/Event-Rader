@@ -117,6 +117,22 @@
     const title = clean(e.title), summary = clean(e.summary);
     return { ...e, title: title ? calmCase(title) : e.title, summary: summary ? summary.charAt(0).toUpperCase() + summary.slice(1) : summary };
   }
+  let freshStamp = null; // the pass whose stamp should land with a thump on next render
+  // Coming back from an event page: ask whether you registered, so the app stays in step with Unstop and the rest.
+  function askIfRegistered() {
+    const p = store.get("radar-pending", null);
+    if (!p || document.visibilityState !== "visible") return;
+    const age = Date.now() - p.t;
+    if (age < 15000) return;
+    store.set("radar-pending", null);
+    const e = events.find((x) => x.id === p.id);
+    if (!e || age > 6 * 3600e3 || statuses[e.id] === "registered" || statuses[e.id] === "skipped") return;
+    $("backText").innerHTML = `You opened the page for <b>${esc(e.title)}</b>. If you signed up, mark it here so it shows in Registered and you get its reminders.`;
+    const dlg = $("backDlg");
+    dlg.onclose = () => { if (dlg.returnValue === "yes") { statuses[e.id] = "registered"; freshStamp = e.id; saveStatuses(); render(); toast("Marked Registered"); } };
+    if (!dlg.open) dlg.showModal();
+  }
+  document.addEventListener("visibilitychange", () => { if (events.length) askIfRegistered(); });
   const MARK = { interested: "Interested", registered: "Registered", skipped: "Skipped" };
 
   function card(e) {
@@ -124,7 +140,7 @@
     const url = safeUrl(e.url);
     const note = notes[e.id] || "";
     const cost = e.cost && e.cost.length <= 24 ? e.cost : (/^\s*free/i.test(String(e.cost || "")) ? "Free" : "");
-    return `<article class="pass k-${kindClass(e)}" id="ev-${esc(e.id)}">${st === "registered" ? '<span class="stamp">Registered</span>' : ""}
+    return `<article class="pass k-${kindClass(e)}" id="ev-${esc(e.id)}">${st === "registered" ? `<span class="stamp${freshStamp === e.id ? " fresh" : ""}">Registered</span>` : ""}
       ${stub(e)}
       <div class="body">
         <div class="top">
@@ -461,10 +477,13 @@
       return;
     }
     if (ev.target.closest("#profileBtn")) { openProfile(); return; }
+    const ext = ev.target.closest("a.link");
+    if (ext) { const pass = ext.closest(".pass"); if (pass) store.set("radar-pending", { id: pass.id.slice(3), t: Date.now() }); }
     const a = ev.target.closest("[data-set]");
     if (a) {
       const id = a.dataset.id, next = statuses[id] === a.dataset.set ? "new" : a.dataset.set;
       if (next === "new") delete statuses[id]; else statuses[id] = next;
+      if (next === "registered") freshStamp = id;
       saveStatuses(); render();
     }
   });
@@ -505,7 +524,7 @@
       } catch (_) {}
       if (line) { $("scout").textContent = line; $("scout").title = detail.join("\n"); }
       $("status").textContent = navigator.onLine ? "" : "You're offline. Showing the last saved list.";
-      render();
+      render(); askIfRegistered();
       handleHash();
     } catch (err) {
       $("list").innerHTML = '<div class="empty"><strong>Couldn\'t load events.</strong>Check your connection and pull to refresh.</div>';
@@ -602,7 +621,7 @@
       const code = await encryptSubscription(sub.toJSON());
       const url = issueUrl(code, deviceName());
       store.set("radar-push-registered", { endpoint: sub.endpoint, issueUrl: url, code, confirmed: false });
-      reg.showNotification("Event Radar", { body: "Notifications allowed. One last step on GitHub.", icon: "icons/icon-192.png", badge: "icons/badge-96.png", tag: "radar-local" });
+      reg.showNotification("Event Radar", { body: "Notifications allowed. One last step on GitHub.", icon: "icons/icon-192-v2.png", badge: "icons/badge-96.png", tag: "radar-local" });
       window.open(url, "_blank", "noopener");
       refreshPushUi();
       setupBackgroundReminders();
