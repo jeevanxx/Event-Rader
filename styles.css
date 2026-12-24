@@ -330,3 +330,4 @@ details.markmenu .menu button[aria-checked="true"]::before{content:"";position:a
 .emailrow{display:flex;gap:8px;flex-wrap:wrap}
 .emailrow input{flex:1 1 180px;min-width:0}
 .barbtn.signedin::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-left:6px;vertical-align:1px}
+.account .btn.google[hidden],.emailrow[hidden]{display:none}

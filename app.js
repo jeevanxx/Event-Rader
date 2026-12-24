@@ -836,6 +836,16 @@
     if (u && changed) setTimeout(async () => { await pull(); if (await linkPush(false)) refreshPushUi(); }, 0);
     if (changed) refreshPushUi();
   }
+  // Only offer sign-in methods that are switched on in the Supabase project (Google needs extra setup there).
+  async function showProviders() {
+    try {
+      const res = await fetch(`${CLOUD.url.replace(/\/+$/, "")}/auth/v1/settings`, { headers: { apikey: CLOUD.publishableKey } });
+      if (!res.ok) return;
+      const ext = (await res.json()).external || {};
+      $("googleBtn").hidden = !ext.google;
+      $("emailRow").hidden = ext.email === false;
+    } catch (_) {}
+  }
   async function initCloud() {
     if (!cloud.on) return;
     renderAccount();
@@ -848,6 +858,7 @@
     if (!self.supabase) { setSync("Couldn't load sign-in. Check your connection and reopen the app."); return; }
     // "implicit" so the emailed link works even when it opens in a different browser than the one you asked from.
     cloud.sb = self.supabase.createClient(CLOUD.url, CLOUD.publishableKey, { auth: { flowType: "implicit", persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storageKey: "radar-auth" } });
+    showProviders();
     cloud.sb.auth.onAuthStateChange((event, session) => {
       if (event === "SIGNED_IN" && !cloud.user) setTimeout(() => toast("Signed in. Your marks and notes now sync."), 300);
       onAuth(session);
