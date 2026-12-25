@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-24",
-  "sections": {
-    "A": {
-      "checked": true,
-      "partial": true,
-      "found": 0
-    },
-    "B": {
-      "checked": true,
-      "partial": true,
-      "found": 0,
-      "reviewed": 1
-    },
-    "C": {
-      "checked": true,
-      "partial": true,
-      "found": 0
-    },
-    "D": {
-      "checked": true,
-      "partial": true,
-      "found": 0
-    },
-    "E": {
-      "checked": true,
-      "partial": true,
-      "found": 0
-    },
-    "F": {
-      "checked": true,
-      "partial": true,
-      "found": 0
-    },
-    "G": {
-      "checked": true,
-      "partial": true,
-      "found": 0
-    }
+ "date": "2026-12-25",
+ "sections": {
+  "A": {
+   "checked": true,
+   "partial": true,
+   "found": 0
   },
-  "notes": "Reviewed VERTEX INNOVATE 2027 (SNMV Coimbatore). DAY ZERO 2027 (Kerala, Devfolio) wasn't in today's open list, so it stays unreviewed. Light day: no new wide searches."
+  "B": {
+   "checked": true,
+   "partial": true,
+   "found": 0,
+   "reviewed": 3
+  },
+  "C": {
+   "checked": true,
+   "partial": true,
+   "found": 0
+  },
+  "D": {
+   "checked": true,
+   "partial": true,
+   "found": 0
+  },
+  "E": {
+   "checked": true,
+   "partial": true,
+   "found": 0
+  },
+  "F": {
+   "checked": true,
+   "partial": true,
+   "found": 0
+  },
+  "G": {
+   "checked": true,
+   "partial": true,
+   "found": 1
+  }
+ },
+ "notes": "Reviewed ZECKATHON, Evolve 2027 and UEC BuildFest. Three wide searches (Tamil Nadu hackathons, Kerala hackathons, Kanyakumari symposiums): added Mailam Builds'27; TIM Ideathon is for Kerala colleges only and Code Kalari's page is still the Jan 2026 edition, so both skipped. Light day."
 }

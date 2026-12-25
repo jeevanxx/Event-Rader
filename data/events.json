@@ -1,6 +1,6 @@
 {
-  "lastRun": "24 Dec 2026",
-  "added": 8,
+  "lastRun": "25 Dec 2026",
+  "added": 1,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7191,7 +7191,7 @@
       "fitReason": "Auto-scored: a long trip to Bhagalpur, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21",
       "prizes": "₹55,000 in cash prizes (total listed)"
     },
@@ -7223,7 +7223,7 @@
       "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests, registration closes very soon. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7252,7 +7252,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, beginner-friendly. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7283,7 +7283,7 @@
       "fitReason": "Auto-scored: a long trip to South Delhi, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7309,7 +7309,7 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7335,7 +7335,7 @@
       "fitReason": "Auto-scored: a long trip to Gurugram, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "22 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7362,7 +7362,7 @@
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7391,7 +7391,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7421,7 +7421,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7450,7 +7450,7 @@
       "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7479,7 +7479,7 @@
       "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests, a talk or webinar, not hands-on. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -7506,7 +7506,7 @@
       "fitReason": "Auto-scored: a long trip to Pune, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "24 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-21"
     },
     {
@@ -8043,7 +8043,7 @@
     },
     {
       "id": "auto-unstop-1877958",
-      "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+      "title": "ZECKATHON 2027: hackathon and ideathon for internships (Zetheta Algorithms)",
       "kind": "hackathon",
       "end": "2027-02-17",
       "deadline": "2027-02-14",
@@ -8055,25 +8055,27 @@
       "cost": "Free",
       "team": "1–3",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹5,00,000 in cash prizes (total listed)",
-      "summary": "presents ZECKATHON 2027, a national-level hackathon and ideathon bringing together aspiring developers, innovators, finance enthusiasts, business strategists and creative thinkers.",
+      "prizes": "₹2.5 lakh, ₹1.5 lakh and ₹1 lakh listed on Unstop; the headline ₹30 lakh is internship stipends, not cash",
+      "summary": "National online hackathon and ideathon with six technical and non-technical tracks and five rounds. 36 teams reach the finals and 18 win; the main reward is a three-month summer internship at Zetheta's Mumbai office.",
       "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Unstop listing and API",
           "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "24 Dec 2026",
+      "fit": 55,
+      "fitReason": "Free, online, teams of 1–3 and a long window (register by 14 Feb). But it's run by a fintech company mainly to hire interns, several tracks are non-technical, and the 'win to get hired' internship is in Mumbai.",
+      "auto": false,
+      "verifiedAt": "25 Dec 2026",
       "isNew": true,
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "theme": "Six tracks, technical and non-technical (finance, business and tech)",
+      "warning": "The ₹30 lakh in the title is internship stipends spread across winners, not prize money. Unstop lists ₹5 lakh in cash prizes."
     },
     {
       "id": "auto-unstop-1857225",
-      "title": "UEC BuildFest Hackathon 2027",
+      "title": "UEC BuildFest 2027: 24-hour hackathon (GDG on Campus, Ujjain Engineering College)",
       "kind": "hackathon",
       "end": "2027-01-07",
       "deadline": "2026-12-30",
@@ -8086,7 +8088,7 @@
       "cost": "Free",
       "team": "2–4",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-      "summary": "UEC BuildFest is the flagship 24-Hour Offline Hackathon organized by Google Developer Group (GDG) on Campus – Ujjain Engineering College (UEC), Ujjain.",
+      "summary": "Online screening on an open-innovation theme until 3 Jan 2027, then a 24-hour offline hackathon at Ujjain Engineering College. Teams of 2–4.",
       "url": "https://unstop.com/hackathons/uec-buildfest-hackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225",
       "sources": [
         {
@@ -8094,18 +8096,18 @@
           "url": "https://unstop.com/hackathons/uec-buildfest-hackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225"
         }
       ],
-      "fit": 43,
-      "fitReason": "Auto-scored: a long trip to Ujjain, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "24 Dec 2026",
+      "fit": 30,
+      "fitReason": "Free and run by a GDG, but the final is a 24-hour in-person hackathon in Ujjain, Madhya Pradesh, about 2,000 km away.",
+      "auto": false,
+      "verifiedAt": "25 Dec 2026",
       "isNew": true,
       "added": "2026-12-24"
     },
     {
       "id": "auto-unstop-1884496",
-      "title": "Evolve 2027: Campus-to-Production Accelerator (Free 3-Hour Live Tech & AI Workshop)",
+      "title": "Evolve 2027: free 3-hour live workshop on how software runs in production (GeneEvolve Tech)",
       "kind": "workshop",
-      "end": "2026-12-30",
+      "end": "2027-01-02",
       "deadline": "2026-12-30",
       "city": "Online",
       "region": "online",
@@ -8113,22 +8115,24 @@
       "venue": "Online",
       "organizer": "GeneEvolve Tech",
       "cost": "Free",
-      "team": "1",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher, Arts, Commerce, Sciences & Others",
-      "summary": "Most college students learn syntax in class and build local mini-projects, but struggle in technical interviews because they have never seen how software runs in production.",
+      "team": "Individual",
+      "eligibility": "B.Tech, B.E., BCA, MCA, B.Sc and M.Sc (CS/IT) students across India, all years, plus recent graduates",
+      "summary": "Free 3-hour live online session for CS and IT students on taking college projects to production. Pick one slot: 12–3 PM or 7–10 PM IST. Individual, with a certificate.",
       "url": "https://unstop.com/workshops-webinars/evolve-2027-campus-to-production-accelerator-free-3-hour-live-tech-ai-workshop-geneevolve-tech-1884496",
       "sources": [
         {
-          "title": "Unstop",
+          "title": "Unstop listing and API",
           "url": "https://unstop.com/workshops-webinars/evolve-2027-campus-to-production-accelerator-free-3-hour-live-tech-ai-workshop-geneevolve-tech-1884496"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "24 Dec 2026",
+      "fit": 50,
+      "fitReason": "Free, online and short, on a useful topic. But it's a company's training session, likely a lead-in to their paid course, not a hackathon or a hands-on build.",
+      "auto": false,
+      "verifiedAt": "25 Dec 2026",
       "isNew": true,
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "start": "2027-01-02",
+      "warning": "The listing says the session is on '2 January 2026', which is in the past; it's almost certainly 2 January 2027 (registration closes 30 Dec 2026). Check on the page."
     },
     {
       "id": "auto-unstop-1880062",
@@ -8240,6 +8244,39 @@
       "verifiedAt": "24 Dec 2026",
       "isNew": true,
       "added": "2026-12-24"
+    },
+    {
+      "id": "mailam-builds-27",
+      "title": "Mailam Builds'27: 24-hour hackathon (HackIndia, Mailam Engineering College)",
+      "kind": "hackathon",
+      "start": "2027-03-12",
+      "end": "2027-03-13",
+      "deadline": "2027-03-05",
+      "city": "Mailam, Villupuram",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "Mailam Engineering College",
+      "address": "Mailam, Villupuram district, Tamil Nadu",
+      "organizer": "HackIndia Originals with Mailam Engineering College",
+      "cost": "Free",
+      "team": "2–4",
+      "eligibility": "Students, developers and builders; must attend in person",
+      "prizes": "40,000 'Sharp Tokens' listed; no cash prize breakdown given",
+      "theme": "AI/ML, Web3 and blockchain, generative AI, cybersecurity, cloud, open innovation",
+      "summary": "HackIndia's in-person hackathon at Mailam Engineering College, 8:30 AM on 12 March to 1:30 PM on 13 March 2027. Register by 5 March.",
+      "url": "https://internshala.com/competitions/mailam-builds-hackathon/",
+      "sources": [
+        {
+          "title": "Internshala listing",
+          "url": "https://internshala.com/competitions/mailam-builds-hackathon/"
+        }
+      ],
+      "warning": "Prizes are listed only as HackIndia 'Sharp Tokens', not cash. Only one listing found so far.",
+      "verifiedAt": "25 Dec 2026",
+      "fit": 48,
+      "fitReason": "Free, AI tracks, and Tamil Nadu, but Mailam is about 650 km from Nagercoil and the prizes are tokens, not cash.",
+      "isNew": true,
+      "added": "2026-12-25"
     }
   ],
   "lastAutoRun": "24 Dec 2026",
