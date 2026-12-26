@@ -3,7 +3,7 @@
   "sources": {
     "Unstop": {
       "ok": true,
-      "found": 353
+      "found": 352
     },
     "Devfolio": {
       "ok": true,
@@ -27,14 +27,14 @@
     },
     "India Hackathons": {
       "ok": true,
-      "found": 0
+      "found": 43
     },
     "Joy University": {
       "ok": true,
       "found": 440
     }
   },
-  "added": 14,
-  "refreshed": 108,
+  "added": 10,
+  "refreshed": 113,
   "removed": 0
 }

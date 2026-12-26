@@ -1,6 +1,6 @@
 {
   "lastRun": "26 Dec 2026",
-  "added": 14,
+  "added": 10,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -7430,36 +7430,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "auto-unstop-1883949",
-      "title": "LNMHacks 9.0: Hackathon",
-      "kind": "hackathon",
-      "end": "2027-01-21",
-      "deadline": "2027-01-21",
-      "city": "Jaipur",
-      "region": "india",
-      "mode": "In person",
-      "venue": "LNMIIT",
-      "address": "Jaipur, Rajasthan",
-      "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "LNMHacks is the flagship event of Cipher, the Cybersecurity and Blockchain Club of LNMIIT. Now in its 9th edition, it has grown into one of the largest student-run hackathons in India, with 700+ hackers competing and a prize pool of over $9,000 in the last edition.",
-      "url": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, solo allowed. Against: a long trip to Jaipur. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
       "id": "auto-unstop-1872968",
       "title": "eDC's Startup Clinic 5.0",
       "kind": "workshop",
@@ -7575,67 +7545,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "auto-unstop-1747444",
-      "title": "National Level Hackathon 2027",
-      "kind": "hackathon",
-      "end": "2027-01-15",
-      "deadline": "2027-01-15",
-      "city": "Mumbai Suburban",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Thakur Institute of Management Studies, Career Development & Research (TIMSCDR)",
-      "address": "Mumbai Suburban, Maharashtra",
-      "organizer": "Thakur Institute of Management Studies, Career Development and Research (TIMSCDR), Mumbai",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, School Students, Fresher, Management, Arts, Commerce, Sciences & Others",
-      "summary": "Hackathon Rules and Regulations. Participants: open to all eligible students in undergraduate and postgraduate colleges across India. All participants must be at least 18 years old (or provide a signed parental consent form if minors are permitted).",
-      "url": "https://unstop.com/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, solo allowed. Against: a long trip to Mumbai Suburban. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1879265",
-      "title": "INNERVE 11",
-      "kind": "hackathon",
-      "end": "2027-01-30",
-      "deadline": "2026-12-31",
-      "city": "Pune",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Army Institute of Technology, Pune",
-      "address": "Pune, Maharashtra",
-      "organizer": "Army Institute of Technology (AIT), Pune",
-      "cost": "Free",
-      "team": "2–4",
-      "eligibility": "Engineering Students, Undergraduate",
-      "prizes": "₹2,90,000 in cash prizes (total listed)",
-      "summary": "INNERVE 11 is the 11th edition of India's largest student-driven hackathon, organised by the Open Source Software Club (OSS Club), Army Institute of Technology (AIT), Pune.",
-      "url": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes. Against: a long trip to Pune. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
       "id": "auto-unstop-1866684",
       "title": "DEAD NOCTIS CTF",
       "kind": "hackathon",
@@ -7661,36 +7570,6 @@
       ],
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes, solo allowed. Against: a long trip to Guntur. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1858148",
-      "title": "Evolvers Hyderabad Season 2",
-      "kind": "hackathon",
-      "end": "2027-01-26",
-      "deadline": "2027-01-26",
-      "city": "Hyderabad",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Hyderabad ",
-      "address": "Hyderabad, Telangana",
-      "organizer": "Evolvers Hyderabad",
-      "cost": "Free",
-      "team": "1–6",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "Evolvers Hyderabad Season 2 is an innovation-driven hackathon designed to bring together students, developers, designers, creators and aspiring entrepreneurs to identify real-world challenges and develop innovative solutions.",
-      "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, solo allowed. Against: a long trip to Hyderabad. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": true,
@@ -8729,6 +8608,285 @@
       "fit": 55,
       "big": "an IIT",
       "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Gandhinagar. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-build-live-build-together-serverpod-hackathon-2027-01-02",
+      "title": "Build Live, Build Together: Serverpod Hackathon",
+      "kind": "hackathon",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "city": "Noida",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Microsoft India (R&D) Pvt. Ltd.,",
+      "address": "1, 1A Slip Road, Noida, UP 201301, Noida, UP",
+      "organizer": "Naitik",
+      "cost": "Free",
+      "summary": "A one-day, in-person hackathon at the Microsoft office in Noida on 2 January 2027 where builders create real-time, multi-user applications with backend logic and deploy them live on Serverpod Cloud.",
+      "url": "https://indiahackathons.com/events/build-live-build-together-serverpod-hackathon",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/build-live-build-together-serverpod-hackathon"
+        }
+      ],
+      "fit": 46,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Noida. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-startup-sengal-2027-2027-01-06",
+      "title": "Startup Sengal 2027",
+      "kind": "competition",
+      "start": "2027-01-06",
+      "end": "2027-01-07",
+      "city": "Chennai",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
+      "address": "Bharathi Salai, Ramapuram, Chennai, Tamil Nadu",
+      "organizer": "SRM Chennai Ramapuram e-Cell",
+      "cost": "Free",
+      "summary": "A 24-hour design and innovation hackathon by SRM Ramapuram e-Cell for SRM SEAD students, held 6–7 January 2027 in Chennai. Teams of four build a PoC or MVP after a bootcamp and workshop, with cash prizes and incubation for the top 20 teams.",
+      "url": "https://indiahackathons.com/events/startup-sengal-2027",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/startup-sengal-2027"
+        }
+      ],
+      "fit": 65,
+      "fitReason": "Auto-scored. Good: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-bruno-product-hackathon-2027-2027-01-09",
+      "title": "Bruno Product Hackathon - 2027",
+      "kind": "hackathon",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "venue": "Bruno office",
+      "address": "1st Floor, 453/17/4B, KAS Officers Colony, Roopena Agrahara, Begur Hobli, Bengaluru, Karnataka 560068, India, Bengaluru, Karnataka",
+      "organizer": "Bruno",
+      "cost": "Free",
+      "summary": "One-day in-person hackathon at Bruno's Bengaluru office on 9 January 2027, where builders create working prototypes around Bruno using AI. The top 10 finalists present to a panel of judges for a share of a ₹1,35,000 prize pool.",
+      "url": "https://indiahackathons.com/events/bruno-product-hackathon-2027",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/bruno-product-hackathon-2027"
+        }
+      ],
+      "fit": 61,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-face-off-automation-create-youtube-channel-hackathon-2027-01-09",
+      "title": "Face Off Automation: Create Youtube Channel Hackathon",
+      "kind": "hackathon",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "venue": "Bengaluru, India",
+      "address": "Bengaluru, Karnataka",
+      "organizer": "Vaibhav Maheshwari",
+      "cost": "Free",
+      "summary": "A one-day in-person hackathon in Bengaluru on 9 January 2027 for creating faceless YouTube channels focused on long-form content. Participants are judged on engagement, originality, repeatability and whether an audience can tell it is AI.",
+      "url": "https://indiahackathons.com/events/face-off-automation-create-youtube-channel-hackathon",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/face-off-automation-create-youtube-channel-hackathon"
+        }
+      ],
+      "fit": 61,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-merry-hacks-2027-01-09",
+      "title": "Merry Hacks🎄",
+      "kind": "hackathon",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "city": "Delhi Division",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Delhi Division, India",
+      "address": "Delhi Division, Delhi",
+      "organizer": "Nerds Room",
+      "cost": "Free",
+      "summary": "Merry Hacks is a one-day in-person AI building event by Nerds Room in Delhi, with hands-on AI sessions, mentors, networking and prizes. It runs 11:00 AM to 3:00 PM and registration is subject to host approval.",
+      "url": "https://indiahackathons.com/events/merry-hacks",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/merry-hacks"
+        }
+      ],
+      "fit": 46,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Delhi Division. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-world-models-overnight-hackathon-2027-01-09",
+      "title": "World Models Overnight Hackathon",
+      "kind": "hackathon",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "venue": "Sherlock.sh India HQ",
+      "address": "2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102, India, Bengaluru, Karnataka",
+      "organizer": "Sherlock.sh",
+      "cost": "Free",
+      "summary": "An overnight in-person hackathon at Sherlock.sh India HQ in Bengaluru's HSR Layout where AI researchers and ML engineers train, fine-tune and experiment with V-JEPA. Food, snacks and nap rooms are provided for participants staying overnight.",
+      "url": "https://indiahackathons.com/events/world-models-overnight-hackathon",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/world-models-overnight-hackathon"
+        }
+      ],
+      "fit": 61,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-hackfusion-ai-hackathon-2027-01-10",
+      "title": "HackFusion - Ai Hackathon",
+      "kind": "hackathon",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Gurugram",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Nagarro Corporate Office",
+      "address": "Maruti Udyog, Sector 18, Gurugram, Haryana 122015, India, Gurugram, Haryana",
+      "organizer": "Aditya Bansal",
+      "cost": "Free",
+      "summary": "HackFusion is an in-person AI hackathon on 10 January 2027 at the Nagarro Corporate Office in Gurugram, Haryana. Developers, innovators and tech enthusiasts build innovative projects from scratch and showcase their development skills.",
+      "url": "https://indiahackathons.com/events/hackfusion-ai-hackathon",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/hackfusion-ai-hackathon"
+        }
+      ],
+      "fit": 46,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Gurugram. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-hackverse-27-2027-01-31",
+      "title": "Hackverse\"27",
+      "kind": "hackathon",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "city": "Chennai",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "Chennai, Tamil Nadu, India",
+      "address": "Chennai, Tamil Nadu",
+      "organizer": "Department of Computer Science and Engineering, SRM Institute of Science and Technology, Ramapuram, Chennai",
+      "summary": "Hackverse\"27 is a national-level 24-hour hackathon run by the CSE department of SRM Institute of Science and Technology, Ramapuram, Chennai. Student teams of 2–4 work on domain-specific problem statements and demo working prototypes to expert judges.",
+      "url": "https://indiahackathons.com/events/hackverse-27",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/hackverse-27"
+        }
+      ],
+      "fit": 52,
+      "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-fishpossible-the-tinyfish-hackathon-2027-02-27",
+      "title": "FISHPOSSIBLE - The TinyFish Hackathon",
+      "kind": "hackathon",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "city": "Gurugram",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Gurugram, India",
+      "address": "Gurugram, Haryana",
+      "organizer": "Krish Gaur",
+      "cost": "Free",
+      "summary": "A one-day in-person hackathon in Gurugram hosted by Krish Gaur and Vagisha Garg, where participants build with TinyFish. The event focuses on AI-powered web automation, intelligent agents and creative problem-solving, ending with teams showcasing their solutions.",
+      "url": "https://indiahackathons.com/events/fishpossible-the-tinyfish-hackathon",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/fishpossible-the-tinyfish-hackathon"
+        }
+      ],
+      "fit": 46,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Gurugram. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-india-hackathons-agents-apis-hackathon-bangalore-postman-x-claude-2027-03-13",
+      "title": "Agents & APIs Hackathon Bangalore - Postman x Claude",
+      "kind": "hackathon",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "venue": "Bengaluru, India",
+      "address": "Bengaluru, Karnataka",
+      "organizer": "Postman Developer Events",
+      "cost": "Free",
+      "summary": "A one-day in-person hackathon in Bengaluru with Postman and Anthropic, where teams build real-world AI applications and agents using Postman's AI stack and Claude Code. The day ends with demos, finalist pitches and awards.",
+      "url": "https://indiahackathons.com/events/agents-apis-hackathon-bangalore-postman-x-claude",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/agents-apis-hackathon-bangalore-postman-x-claude"
+        }
+      ],
+      "fit": 61,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": true,
