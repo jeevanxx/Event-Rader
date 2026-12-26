@@ -136,6 +136,38 @@
   document.addEventListener("visibilitychange", () => { if (events.length) askIfRegistered(); });
   const MARK = { interested: "Interested", registered: "Registered", skipped: "Skipped" };
 
+  // Fit shown as a plain label; tap it to see what pushed it up and what pulled it down.
+  const band = (n) => n >= 70 ? { k: "great", label: "Great fit" } : n >= 60 ? { k: "good", label: "Good fit" } : n >= 45 ? { k: "maybe", label: "Maybe" } : { k: "low", label: "Probably skip" };
+  const DOWNWORDS = /needs|long trip|paid|fee|talk|webinar|closes|limited|another branch|tokens|quiz|course|travel|far|but|however|only|small|modest|isn't|not |no cash|unclear|selective/i;
+  function whyParts(e) {
+    const r = (e.fitReason || "").trim();
+    let up = [], down = [], m;
+    if ((m = r.match(/^Auto-scored\.\s*(?:Good: (.*?)\.)?\s*(?:Against: (.*?)\.)?\s*Details/))) {
+      up = (m[1] || "").split(/,\s*/).filter(Boolean); down = (m[2] || "").split(/,\s*/).filter(Boolean);
+    } else if ((m = r.match(/^Auto-scored:\s*(.*?)\.\s*Details/))) {
+      for (const x of m[1].split(/,\s*/).filter(Boolean)) (DOWNWORDS.test(x) ? down : up).push(x);
+    } else if (r) {
+      // Hand-written reasons: sort each sentence into for or against.
+      const AGAINST = /^(but|however|though|downside|still)\b|isn't|aren't|wasn't|not |no cash|no prize|\bneeds?\b|\bonly\b|small|modest|far|long trip|hours away|km away|selective|check |closed|paid|\bfee\b|unclear|unknown|tba|risk|lead-in|course|webinar|talk|quiz/i;
+      for (const x of r.split(/(?<=[.!?])\s+/).map((t) => t.trim()).filter(Boolean)) {
+        const t = x.replace(/^(But|However|Though|Still),?\s+/i, "");
+        (AGAINST.test(x) && !/^(free|online|solo)|only (a |one |takes|need)|you only need|no (fee|travel|coding)/i.test(x) ? down : up).push(t.charAt(0).toUpperCase() + t.slice(1));
+      }
+    }
+    const y = forYou(e);
+    return { up, down, y };
+  }
+  function whyBox(e) {
+    const { up, down, y } = whyParts(e);
+    const li = (a) => a.map((x) => `<li>${esc(x.charAt(0).toUpperCase() + x.slice(1))}</li>`).join("");
+    return `<div class="whybox" id="why-${esc(e.id)}" hidden>
+      ${up.length ? `<p class="wh">For it</p><ul class="up">${li(up)}</ul>` : ""}
+      ${down.length ? `<p class="wh">Against it</p><ul class="down">${li(down)}</ul>` : ""}
+      ${y.adj ? `<p class="you">${y.adj > 0 ? "Moved up" : "Moved down"} ${Math.abs(y.adj)} for you: ${esc(y.why.join("; "))}.</p>` : ""}
+      <p class="sc">Score ${e.fit + y.adj} out of 100${e.auto ? ", worked out automatically from the listing, so treat it as a rough guess" : ", from checking the event page"}.</p>
+    </div>`;
+  }
+
   function card(e) {
     const st = statusOf(e);
     const url = safeUrl(e.url);
@@ -155,9 +187,10 @@
         <div class="place"><span class="v">${esc(e.city || e.venue || REGION[e.region] || "Venue not announced")}${e.mode && e.mode !== e.city ? `, ${esc(e.mode)}` : ""}</span></div>
         <div class="chips">
           ${deadlineChip(e)}
-          ${typeof e.fit === "number" && pfit(e) >= 65 ? `<span class="pill fitpill" title="Fit score ${e.fit} out of 100: see More details for why">Good fit</span>` : ""}
+          ${typeof e.fit === "number" && !(e.deadline && days(e.deadline) < 0) && !isPast(e) ? `<button class="pill fitpill b-${band(pfit(e)).k}" data-why="${esc(e.id)}" aria-expanded="false" aria-controls="why-${esc(e.id)}">${band(pfit(e)).label}</button>` : ""}
           ${cost ? `<span class="pill">${esc(cost)}</span>` : ""}
         </div>
+        ${typeof e.fit === "number" ? whyBox(e) : ""}
         ${e.summary ? `<p class="summary clamp">${esc(e.summary)}</p>` : ""}
         ${note ? `<p class="notepv"><b>My note:</b> ${esc(note)}</p>` : ""}
         <div class="actions">
@@ -523,6 +556,8 @@
       return;
     }
     if (ev.target.closest("#profileBtn")) { openProfile(); return; }
+    const w = ev.target.closest("[data-why]");
+    if (w) { const box = document.getElementById("why-" + w.dataset.why); if (box) { box.hidden = !box.hidden; w.setAttribute("aria-expanded", String(!box.hidden)); } return; }
     const ext = ev.target.closest("a.link");
     if (ext) { const pass = ext.closest(".pass"); if (pass) store.set("radar-pending", { id: pass.id.slice(3), t: Date.now() }); }
     const a = ev.target.closest("[data-set]");
