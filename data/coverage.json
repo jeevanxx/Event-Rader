@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "sections": {
   "A": {
    "checked": true,
@@ -10,7 +10,7 @@
    "checked": true,
    "partial": true,
    "found": 0,
-   "reviewed": 3
+   "reviewed": 5
   },
   "C": {
    "checked": true,
@@ -35,8 +35,8 @@
   "G": {
    "checked": true,
    "partial": true,
-   "found": 1
+   "found": 0
   }
  },
- "notes": "Reviewed ZECKATHON, Evolve 2027 and UEC BuildFest. Three wide searches (Tamil Nadu hackathons, Kerala hackathons, Kanyakumari symposiums): added Mailam Builds'27; TIM Ideathon is for Kerala colleges only and Code Kalari's page is still the Jan 2026 edition, so both skipped. Light day."
+ "notes": "Reviewed 5 auto-found cards (TN Police Hackathon, Ti Forge 2.0, 0xTi 2.0, CodeOrCope) and removed 4 (a chemical-engineering-only hackathon, an offline \u20b9200 CTF in Navi Mumbai listed as online, two career talks). TN Police Hackathon has no official page yet; Eventopia couldn't be opened directly. One wide search. Light day."
 }
