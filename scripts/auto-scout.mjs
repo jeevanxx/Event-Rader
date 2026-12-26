@@ -420,7 +420,7 @@ const found = [
   ...(await trySource("Luma", fromLuma)),
   ...(await trySource("Eventopia", () => fromLdPages(["tamil-nadu", "kerala", "karnataka", "telangana", "andhra-pradesh", "maharashtra", "delhi"].map((s) => `https://eventopia.in/events/state/${s}`), "https://eventopia.in/event/", "Eventopia", 140))),
   ...(await trySource("Knowafest", () => fromLdPages(["categories/hackathons", "categories/workshops", "categories/symposiums", "categories/technical-events", "cities/chennai", "cities/coimbatore", "cities/madurai", "cities/nagercoil", "cities/tirunelveli", "cities/trivandrum", "cities/kochi", "cities/bangalore"].map((s) => `https://www.knowafest.com/${s}`), "https://www.knowafest.com/event/", "Knowafest", 90, /href="https:\/\/www\.knowafest\.com(\/event\/[a-z0-9-]+)"/g))),
-  ...(await trySource("India Hackathons", () => fromLdPages(["bengaluru", "chennai", "hyderabad", "pune", "mumbai"].map((c) => `https://indiahackathons.com/hackathons/${c}`), "https://indiahackathons.com/", "India Hackathons", MAX_DETAIL_FETCHES)))
+  ...(await trySource("India Hackathons", () => fromLdPages(["https://indiahackathons.com/"], "https://indiahackathons.com/", "India Hackathons", MAX_DETAIL_FETCHES) /* city pages were removed in Dec 2026; the home page lists every event */))
 ];
 const joyItems = await trySource("Joy University", joyFeed);
 {

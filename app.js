@@ -115,7 +115,11 @@
   }
   function tidy(e) {
     const clean = (v) => typeof v === "string" ? v.replace(EMOJI, "").replace(/\s{2,}/g, " ").replace(/^[\s\-–—:|•·*]+/, "").trim() : v;
-    const title = clean(e.title), summary = clean(e.summary);
+    let title = clean(e.title); const summary = clean(e.summary);
+    if (title && title.includes(" | ")) {
+      const segs = title.split(/\s+\|\s+/), keep = segs.filter((x, i) => i === 0 || !/₹|\$|prize|lakh|win\b|stipend|register|free|hurry|limited|seats/i.test(x));
+      title = keep.join(": ");
+    }
     return { ...e, title: title ? calmCase(title) : e.title, summary: summary ? summary.charAt(0).toUpperCase() + summary.slice(1) : summary };
   }
   let freshStamp = null; // the pass whose stamp should land with a thump on next render
@@ -299,7 +303,7 @@
     const first = s || en; if (!first) return [];
     let last = en && en >= first ? en : first;
     const span = Math.round((last - first) / 86400000);
-    if (span > 21) return [iso(first), iso(last)];
+    if (span > 4) return [iso(first), iso(last)]; // long windows (month-long online events) would fill every day
     const out = []; for (let d = new Date(first); d <= last; d.setDate(d.getDate() + 1)) out.push(iso(d));
     return out;
   }
@@ -308,7 +312,7 @@
     const map = {};
     const add = (k, e, type) => { (map[k] = map[k] || []).push({ e, type }); };
     list.forEach((e) => {
-      eventDays(e).forEach((k) => add(k, e, "on"));
+      eventDays(e).forEach((k) => { if (k !== e.deadline) add(k, e, "on"); }); // on its deadline day, show it once, as the deadline
       if (e.deadline && parse(e.deadline)) add(e.deadline, e, "deadline");
     });
     return map;
@@ -324,7 +328,7 @@
     let html = WEEKDAYS.map((w) => `<div class="wd" role="columnheader">${w}</div>`).join("");
     for (let i = 0; i < 42; i++) {
       const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
-      if (i >= 35 && d.getMonth() !== calMonth.getMonth()) break;
+      if (i >= 35 && i % 7 === 0 && d.getMonth() !== calMonth.getMonth()) break; // only drop a whole empty last week
       const k = iso(d), items = map[k] || [];
       const on = items.filter((x) => x.type === "on").sort((p, q) => (q.e.fit || 0) - (p.e.fit || 0)), dl = items.filter((x) => x.type === "deadline");
       const dots = on.slice(0, 4).map((x) => `<i class="dot ${kindClass(x.e)}"></i>`).join("") + (on.length > 4 ? `<b class="more">+${on.length - 4}</b>` : "");
@@ -344,7 +348,7 @@
     const row = (x) => {
       const e = x.e;
       const when = x.type === "deadline" ? "Registration closes" : (e.start && e.end && e.start !== e.end ? `${fmt(e.start)} – ${fmt(e.end)}` : e.start ? fmt(e.start) : `Ends ${fmt(e.end)}`);
-      return `<li class="${x.type}"><button class="agrow" data-jump="${esc(e.id)}"><i class="${x.type === "deadline" ? "dl-mark" : "dot " + kindClass(e)}"></i><span><b>${esc(e.title)}</b><small>${esc(when)}, ${esc(e.city || REGION[e.region] || "")}${typeof e.fit === "number" ? `, fit ${e.fit}` : ""}</small></span></button></li>`;
+      return `<li class="${x.type}"><button class="agrow" data-jump="${esc(e.id)}"><i class="${x.type === "deadline" ? "dl-mark" : "dot " + kindClass(e)}"></i><span><b>${esc(e.title)}</b><small>${esc(when)}, ${esc(e.city || REGION[e.region] || "")}${typeof e.fit === "number" ? `, ${band(pfit(e)).label}` : ""}</small></span></button></li>`;
     };
     const ord = [...items.filter((x) => x.type === "deadline"), ...items.filter((x) => x.type === "on").sort((a, b) => (b.e.fit || 0) - (a.e.fit || 0))];
     $("agenda").innerHTML = head + `<ul>${ord.map(row).join("")}</ul>`;
@@ -410,7 +414,7 @@
     if (!askCfg.askOn) return [];
     const dl = (e) => { const n = e.deadline ? days(e.deadline) : null; return n === null ? 1e6 : n; };
     return events
-      .filter((e) => isOpen(e) && statusOf(e) === "new" && !asked[e.id] && typeof e.fit === "number" && e.fit >= askCfg.minFit && safeUrl(e.url))
+      .filter((e) => isOpen(e) && !e.auto && statusOf(e) === "new" && !asked[e.id] && typeof e.fit === "number" && pfit(e) >= askCfg.minFit && safeUrl(e.url)) // only events checked against their real page
       .sort((a, b) => dl(a) - dl(b) || pfit(b) - pfit(a))
       .slice(0, 6);
   }
@@ -824,6 +828,11 @@
   });
 
   $("q").addEventListener("input", (ev) => { query = ev.target.value; render(); });
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key !== "Escape") return;
+    const open = document.querySelector("details.markmenu[open]");
+    if (open) { open.open = false; open.querySelector("summary").focus(); }
+  });
   $("q").addEventListener("keydown", (ev) => {
     if (ev.key === "Escape") { ev.target.value = ""; query = ""; render(); }
     if (ev.key === "Enter") { ev.preventDefault(); ev.target.blur(); const el = $(layout === "cal" ? "cal" : "list"); el.scrollIntoView({ block: "start", behavior: "smooth" }); }

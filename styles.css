@@ -3,7 +3,7 @@
    highlighter yellow for closing deadlines, an ink stamp on events you registered for.
    One family (Archivo): condensed for dates and titles like a poster, normal width for reading. */
 :root{
-  --bg:#e9ebee; --surface:#ffffff; --sunk:#f4f5f7; --ink:#15171a; --muted:#5a616b; --faint:#8a919b; --line:#d5d9df; --line-2:#c3c8d0;
+  --bg:#e9ebee; --surface:#ffffff; --sunk:#f4f5f7; --ink:#15171a; --muted:#5a616b; --faint:#646b75; --line:#d5d9df; --line-2:#c3c8d0;
   --blue:#2343d1; --blue-ink:#ffffff; --blue-soft:#e6eafb;
   --green:#0f7a55; --green-soft:#e1f2ea;
   --hl:#ffe34d; --hl-soft:#fff4b0; --red:#c8202f; --red-soft:#fbe3e5;
@@ -14,7 +14,7 @@
   color-scheme:light;
 }
 @media (prefers-color-scheme: dark){:root{
-  --bg:#121417; --surface:#1c1f24; --sunk:#16191d; --ink:#eceef1; --muted:#a3aab4; --faint:#717883; --line:#2b3037; --line-2:#3a4049;
+  --bg:#121417; --surface:#1c1f24; --sunk:#16191d; --ink:#eceef1; --muted:#a3aab4; --faint:#8f96a1; --line:#2b3037; --line-2:#3a4049;
   --blue:#8ea0ff; --blue-ink:#0f1430; --blue-soft:#232a4a;
   --green:#5fd3a3; --green-soft:#183328;
   --hl:#e8cc3f; --hl-soft:#3b3415; --red:#ff7b86; --red-soft:#3a1d21;
@@ -44,7 +44,7 @@ a{color:var(--blue)}
 /* Header */
 header{display:flex;flex-direction:column;gap:8px}
 .eyebrow{display:none}
-h1{font-weight:800;font-stretch:72%;font-size:clamp(34px,8.5vw,56px);line-height:.98;letter-spacing:-.015em;margin:0;text-wrap:balance;max-width:16ch}
+h1{font-weight:800;font-stretch:72%;font-size:clamp(28px,7vw,46px);line-height:.98;letter-spacing:-.015em;margin:0;text-wrap:balance;max-width:16ch}
 .sub{color:var(--muted);margin:0;max-width:56ch;font-size:15.5px}
 .scout{font-size:13px;color:var(--faint)}
 
@@ -352,3 +352,9 @@ button.pill.fitpill[aria-expanded="true"]::after{transform:rotate(-135deg);margi
 .whybox .sc{margin:4px 0 0;font-size:12.5px;color:var(--faint)}
 .tag.big{color:var(--ink);border:1.5px solid var(--ink);padding:0 5px;border-radius:3px;font-weight:700}
 .whybox .big{margin:4px 0 0}
+
+/* QA fixes */
+#views .chip .n,#views .chip[aria-pressed="true"] .n{opacity:1;color:var(--muted)}
+.joyfeed a{display:inline-block;padding:3px 0;min-height:24px}
+#profileTitle:focus{outline:none}
+.src a{display:inline-block;padding:5px 0}

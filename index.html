@@ -31,12 +31,12 @@
   <header>
     <span class="eyebrow">Hackathons · Workshops · Meetups · Challenges</span>
     <h1>Hackathons and workshops from Kanyakumari to the rest of India</h1>
-    <p class="sub">Plus online events. Checked every morning, and you get a notification when something new appears, a date changes or registration is about to close.</p>
+    <p class="sub">Plus online events. Checked every morning, with an alert when something new appears or registration is about to close.</p>
     <span class="scout" id="scout"></span>
   </header>
 
   <div class="search" role="search">
-    <input type="search" id="q" placeholder="Search events, places or your notes" aria-label="Search events" autocomplete="off" enterkeyhint="search">
+    <input type="search" id="q" placeholder="Search events or places" aria-label="Search events" autocomplete="off" enterkeyhint="search">
     <span class="qcount" id="qCount" aria-live="polite"></span>
   </div>
 
@@ -146,7 +146,7 @@
 </div>
 <dialog class="sheet" id="profileDlg" aria-labelledby="profileTitle">
   <form method="dialog" id="profileForm">
-    <h2 id="profileTitle">My details</h2>
+    <h2 id="profileTitle" tabindex="-1" autofocus>My details</h2>
     <section class="account" id="account" hidden aria-label="Account">
       <div id="acctOut">
         <p class="hint">Sign in to keep your marks, notes and details on all your devices, and to get reminders for events you registered for. Without signing in, everything stays on this device.</p>
