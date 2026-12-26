@@ -331,3 +331,5 @@ details.markmenu .menu button[aria-checked="true"]::before{content:"";position:a
 .emailrow input{flex:1 1 180px;min-width:0}
 .barbtn.signedin::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-left:6px;vertical-align:1px}
 .account .btn.google[hidden],.emailrow[hidden]{display:none}
+.picks li.wild{list-style:none;margin-left:-24px;padding:8px 10px;background:var(--sunk);border-radius:4px}
+.picks li.wild .wildtag{display:block;font-size:12.5px;font-weight:600;color:var(--green)}

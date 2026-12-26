@@ -95,29 +95,65 @@ const placeText = (loc) => {
 };
 
 // ---------- Fit score: simple, explainable rules (no AI) ----------
+// Reads the full listing text too (when the source sends it), because fees, college-only entry,
+// strict team sizes and token "prizes" usually hide there rather than in the title.
+const days = (iso) => (Date.parse(iso) - Date.parse(TODAY)) / 86400000;
 function score(e) {
-  let s = 50; const why = [];
-  const text = `${e.title} ${e.theme || ""} ${e.summary || ""}`;
+  let s = 50; const why = [], against = [];
+  const head = `${e.title} ${e.theme || ""} ${e.summary || ""}`;
+  const all = `${head} ${e._details || ""}`;
   if (e.joy) { s += 20; why.push("at your own campus"); }
   else if (e.region === "online") { s += 4; why.push("online, no travel"); }
   else if (e.region === "kanyakumari") { s += 15; why.push("close to home"); }
   else if (e.region === "kerala" && /trivandrum|thiruvananthapuram|kovalam/i.test(`${e.city} ${e.address}`)) { s += 8; why.push("Trivandrum is a short trip"); }
-  else if (e.region === "bangalore") { s -= 8; why.push("needs a Bengaluru trip"); }
-  else if (e.region === "india") { s -= 18; why.push(`a long trip${e.city ? ` to ${e.city}` : ""}`); }
+  else if (e.region === "bangalore") { s -= 8; against.push("needs a Bengaluru trip"); }
+  else if (e.region === "india") { s -= 18; against.push(`a long trip${e.city ? ` to ${e.city}` : ""}`); }
   else if (e.region === "tamilnadu" || e.region === "kerala") { s -= 1; why.push("in your state or next door"); }
-  else { s -= 4; why.push("needs travel"); }
-  if (/^free/i.test(e.cost || "")) { s += 8; why.push("free"); }
-  else if (e.cost && /₹|paid/i.test(e.cost)) { s -= 4; why.push("paid"); }
-  if (/\bai\b|genai|generative|llm|agent|machine learning|web|app|full.?stack|startup|saas|cloud/i.test(text)) { s += 8; why.push("matches your AI/web/startup interests"); }
-  if (/beginner|no prior|no coding|first.?time|all levels|freshers/i.test(text)) { s += 5; why.push("beginner-friendly"); }
+  else { s -= 4; against.push("needs travel"); }
+
+  // Cost: the listing's flag, then fees written in the text ("no registration fee" doesn't count).
+  const feeText = all.replace(/no (registration |entry |participation )?fee|free of cost|without any fee|zero fee|fee:? (nil|none|free|₹ ?0\b)/gi, "");
+  const fee = feeText.match(/(?:registration|entry|participation|team)\s*fee[^₹0-9]{0,25}(?:rs\.?|inr|₹)\s*([0-9][0-9,]*)|(?:rs\.?|inr|₹)\s*([0-9][0-9,]*)\s*(?:\/-)?\s*(?:per (?:team|head|person|participant)|registration fee)/i);
+  if (fee && Number((fee[1] || fee[2]).replace(/,/g, "")) > 0) { s -= 8; against.push(`₹${(fee[1] || fee[2])} fee in the details`); }
+  else if (/^free/i.test(e.cost || "")) { s += 8; why.push("free"); }
+  else if (e.cost && /₹|paid/i.test(e.cost)) { s -= 4; against.push("paid"); }
+
+  if (/\bai\b|genai|generative|llm|agent|machine learning|web|app|full.?stack|startup|saas|cloud/i.test(head)) { s += 8; why.push("matches your AI/web/startup interests"); }
+  if (/beginner|no prior|no coding experience|first.?time|all levels|freshers|first.?year/i.test(all)) { s += 4; why.push("beginner-friendly"); }
   if (e.kind === "hackathon") s += 3;
-  if (/webinar|live session|career talk|building your career|still in demand|beyond the (ai )?hype|what should .* learn|inside today|future role|changing landscape|your future in|what is left for/i.test(e.title) || /techbairn|quality thought/i.test(e.organizer || "")) { s -= 25; why.push("a talk or webinar, not hands-on"); }
-  if (e.deadline) { const d = (Date.parse(e.deadline) - Date.parse(TODAY)) / 86400000; if (d <= 2) { s -= 8; why.push("registration closes very soon"); } }
-  if (e.region === "online") s = Math.min(s, 65); // online events are easy to join but plentiful; keep them below nearby ones
-  if (e.region === "india") s = Math.min(s, 48); // far away: only big or very relevant ones are worth the trip
-  s = Math.max(5, Math.min(75, Math.round(s))); // auto scores stay at or below 75 so reviewed picks rank above them
-  return { fit: s, fitReason: `Auto-scored: ${why.join(", ")}. Details come straight from the listing and haven't been reviewed.` };
+
+  // Real prizes help; tokens, goodies and "certificates for all" don't count as prizes.
+  const cash = e._cash || 0;
+  if (cash >= 100000) { s += 5; why.push("₹1 lakh+ in prizes"); }
+  else if (cash >= 25000) { s += 2; why.push("decent cash prizes"); }
+  if (!cash && /tokens|swags? only|goodies only/i.test(all)) { s -= 3; against.push("prizes are tokens or goodies, not cash"); }
+
+  // Who can enter, and how big a team you need.
+  if (/(only|exclusively) (for|open to) (the )?(students|members|faculty) of|open only to .{0,40}(students|members) of|internal (hackathon|event)|intra.?college|for (our|in.?house) students/i.test(all) && !e.joy) { s -= 20; against.push("seems limited to one college's students"); }
+  if (/(chemical|civil|mechanical|biotech|pharma(cy)?|agricultur(e|al)|textile)\s+(engineering\s+)?(students|departments?)\s+only|only (for )?(chemical|civil|mechanical|biotech|pharmacy) /i.test(all)) { s -= 15; against.push("for another branch"); }
+  if (/faculty (mentor|coordinator|guide) (is )?(mandatory|required|compulsory)|principal'?s? (endorsement|letter|nomination)|college nomination/i.test(all)) { s -= 4; against.push("needs a faculty mentor or college letter"); }
+  if ((e._teamMin || 0) >= 4) { s -= 5; against.push(`needs a team of at least ${e._teamMin}`); }
+  else if ((e._teamMin || 0) === 3) { s -= 2; against.push("needs a team of 3+"); }
+  else if (e._teamMin === 1) { s += 2; why.push("solo allowed"); }
+
+  // Not hands-on: talks, webinars, sales sessions, quizzes.
+  if (/webinar|live session|career talk|masterclass|building your career|still in demand|beyond the (ai )?hype|what should .* learn|inside today|future role|changing landscape|hiring landscape|your future in|what is left for|meant to code|breaking into/i.test(e.title) || /techbairn|quality thought/i.test(e.organizer || "")) { s -= 25; against.push("a talk or webinar, not hands-on"); }
+  else if (/\bquiz\b|mcq|aptitude test/i.test(e.title)) { s -= 15; against.push("a quiz, not a build"); }
+  else if (/enrol(l)? in our|paid (course|program)|course fee|placement (program|guarantee)|scholarship test|bootcamp fee/i.test(all)) { s -= 10; against.push("looks like a lead-in to a paid course"); }
+
+  if (e.deadline) {
+    const d = days(e.deadline);
+    if (d <= 2) { s -= 8; against.push("registration closes very soon"); }
+    else if (d >= 7 && d <= 45) s += 1; // enough time to prepare
+  }
+  // Soft ceilings instead of a flat cut-off, so events below them keep their order.
+  if (e.region === "online" && s > 58) s = 58 + (s - 58) * 0.35; // easy to join but plentiful: keep them under nearby picks
+  if (e.region === "india" && s > 44) s = 44 + (s - 44) * 0.35; // far away: only big or very relevant ones are worth the trip
+  s = Math.max(5, Math.min(75, Math.round(s))); // auto scores stay at or below 75 so checked picks rank above them
+  const parts = [why.length ? `Good: ${why.join(", ")}` : "", against.length ? `Against: ${against.join(", ")}` : ""].filter(Boolean);
+  return { fit: s, fitReason: `Auto-scored. ${parts.join(". ")}. Details come straight from the listing and haven't been checked.` };
 }
+
 const regionFor = ({ online, state, city, text, country }) => {
   if (KANYAKUMARI.test(text || "") || KANYAKUMARI.test(city || "")) return "kanyakumari";
   if (online) return "online";
@@ -175,7 +211,8 @@ async function fromUnstop() {
           theme: i.festival && i.festival.title ? `Part of ${clean(i.festival.title, 80)}` : undefined,
           url: i.seo_url || `https://unstop.com/${i.public_url}`,
           sources: [{ title: "Unstop", url: i.seo_url || `https://unstop.com/${i.public_url}` }],
-          joy: isJoy || undefined, _src: "Unstop"
+          joy: isJoy || undefined, _src: "Unstop",
+          _details: clean(i.details, 6000), _cash: cash, _teamMin: r.min_team_size || undefined
         });
       }
       page++;
@@ -253,7 +290,7 @@ async function fromDevfolio() {
         team: x.team_min ? (tmax && tmax !== x.team_min ? `${x.team_min}–${tmax}` : tmax ? `${tmax}` : `${x.team_min} or more`) : undefined,
         theme: (x.themes || []).map((t) => t.theme && t.theme.name).filter((n) => n && !/no restrictions/i.test(n)).join(", ") || undefined,
         summary: clean(x.tagline, 200) || summarize(x.desc),
-        url, sources: [{ title: "Devfolio", url }], _src: "Devfolio"
+        url, sources: [{ title: "Devfolio", url }], _src: "Devfolio", _details: clean(x.desc, 6000)
       });
     }
   }
@@ -397,7 +434,7 @@ const humanEvents = d.events.filter((e) => !e.auto);
 found.sort((a, b) => (byId.has(b.id) ? 1 : 0) - (byId.has(a.id) ? 1 : 0));
 const existingAuto = d.events.filter((e) => e.auto);
 for (const raw of found) {
-  const { _src, ...e } = raw;
+  const { _src, _details, _cash, _teamMin, ...e } = raw;
   for (const k of Object.keys(e)) if (e[k] === undefined || e[k] === "") delete e[k];
   if (!e.title) continue;
   if ((d.removed || []).includes(e.id)) continue; // removed by a reviewer: don't bring it back
@@ -410,7 +447,7 @@ for (const raw of found) {
   perOrg[orgKey] = (perOrg[orgKey] || 0) + 1;
   if (e.organizer && perOrg[orgKey] > (e.region === "online" ? 2 : e.region === "india" ? 3 : 6)) continue; // one organizer can't flood the list
   keptThisRun.push(e);
-  Object.assign(e, score(e), { auto: true, verifiedAt: NICE });
+  Object.assign(e, score({ ...e, _details, _cash, _teamMin }), { auto: true, verifiedAt: NICE });
   const prev = byId.get(e.id);
   if (prev) { Object.assign(prev, e, { isNew: prev.isNew, added: prev.added }); refreshed++; }
   else { e.isNew = true; e.added = TODAY; d.events.push(e); byId.set(e.id, e); added++; }

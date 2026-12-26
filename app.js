@@ -155,7 +155,7 @@
         <div class="place"><span class="v">${esc(e.city || e.venue || REGION[e.region] || "Venue not announced")}${e.mode && e.mode !== e.city ? `, ${esc(e.mode)}` : ""}</span></div>
         <div class="chips">
           ${deadlineChip(e)}
-          ${typeof e.fit === "number" && e.fit >= 65 ? `<span class="pill fitpill" title="Fit score ${e.fit} out of 100: see More details for why">Good fit</span>` : ""}
+          ${typeof e.fit === "number" && pfit(e) >= 65 ? `<span class="pill fitpill" title="Fit score ${e.fit} out of 100: see More details for why">Good fit</span>` : ""}
           ${cost ? `<span class="pill">${esc(cost)}</span>` : ""}
         </div>
         ${e.summary ? `<p class="summary clamp">${esc(e.summary)}</p>` : ""}
@@ -179,7 +179,7 @@
               ${e.organizer ? `<span class="o">Run by ${esc(e.organizer)}</span>` : ""}
             </div>` : ""}
             ${facts(e)}
-            ${typeof e.fit === "number" && e.fitReason ? `<div class="fit"><span class="score">${e.fit}<small>/100</small></span><span>${esc(e.fitReason)}</span></div>` : ""}
+            ${typeof e.fit === "number" && e.fitReason ? (() => { const y = forYou(e); return `<div class="fit"><span class="score">${e.fit + y.adj}<small>/100</small></span><span>${esc(e.fitReason)}${y.adj ? `<br><b>${y.adj > 0 ? "+" : ""}${y.adj} for you</b>: ${esc(y.why.join("; "))}.` : ""}</span></div>`; })() : ""}
             ${sources(e)}
             <div class="actions">
               ${gcalUrl(e) ? `<a class="act" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">Add to calendar</a>` : ""}
@@ -287,13 +287,57 @@
     $("agenda").innerHTML = head + `<ul>${ord.map(row).join("")}</ul>`;
   }
 
+  // ---- Learns from your marks ----------------------------------------------
+  // Events like the ones you mark Interested or Registered move up; ones like your Skipped move down.
+  // Starts after 3 marks, never moves a score more than 12 points, and only reorders: nothing is hidden.
+  const TOPICS = [["AI", /\bai\b|genai|generative|llm|agent|machine learning|\bml\b|gemini|gpt/i], ["web and apps", /\bweb\b|app\b|full.?stack|frontend|react/i],
+    ["security", /cyber|security|\bctf\b|capture the flag/i], ["data", /\bdata\b|analytics/i], ["cloud", /cloud|devops|aws|gcp|azure/i],
+    ["Web3", /web3|blockchain|crypto/i], ["hardware", /iot|hardware|embedded|robot|drone|satellite|cubesat/i], ["design", /design|ui\b|ux\b|figma|3d/i],
+    ["startups", /startup|ideathon|entrepreneur|business|pitch/i], ["games", /game|gaming/i]];
+  const KINDS = { hackathon: "hackathons", workshop: "workshops", meetup: "meetups", competition: "competitions" };
+  function featuresOf(e) {
+    const t = `${e.title} ${e.theme || ""} ${e.summary || ""}`;
+    const f = [[`kind:${e.kind}`, KINDS[e.kind] || "this kind of event"], [`region:${e.region}`, (REGION[e.region] || e.region) === "Online" ? "online events" : `events in ${REGION[e.region] || e.region}`]];
+    if (e.organizer) f.push([`org:${e.organizer.toLowerCase()}`, e.organizer]);
+    for (const [name, re] of TOPICS) if (re.test(t)) f.push([`topic:${name}`, name]);
+    return f;
+  }
+  let taste = null; // { weights: Map, marks: n }
+  function learnTaste() {
+    const w = new Map(); let marks = 0;
+    for (const e of events) {
+      const st = statuses[e.id]; const v = st === "registered" ? 1.5 : st === "interested" ? 1 : st === "skipped" ? -1 : 0;
+      if (!v) continue; marks++;
+      for (const [k] of featuresOf(e)) { const x = w.get(k) || { sum: 0, n: 0 }; x.sum += v; x.n++; w.set(k, x); }
+    }
+    taste = marks >= 3 ? { w, marks } : { w: new Map(), marks };
+  }
+  function forYou(e) {
+    if (!taste || taste.marks < 3 || typeof e.fit !== "number") return { adj: 0, why: [] };
+    let adj = 0; const ups = [], downs = [];
+    for (const [k, label] of featuresOf(e)) {
+      const x = taste.w.get(k); if (!x) continue;
+      const pull = (x.sum / (x.n + 2)) * 5; // shrinks toward 0 when there are few marks
+      adj += pull; if (pull >= 1.5) ups.push(label); else if (pull <= -1.5) downs.push(label);
+    }
+    adj = Math.max(-12, Math.min(12, Math.round(adj)));
+    return { adj, why: adj ? [ups.length ? `you like ${ups.join(", ")}` : "", downs.length ? `you often skip ${downs.join(", ")}` : ""].filter(Boolean) : [] };
+  }
+  const pfit = (e) => typeof e.fit === "number" ? e.fit + forYou(e).adj : -1;
+
   function renderPicks() {
     const open = events.filter((e) => !isPast(e) && statusOf(e) !== "skipped" && typeof e.fit === "number" && !(e.deadline && days(e.deadline) < 0));
-    open.sort((a, b) => b.fit - a.fit);
-    // Reviewed events first; auto-found ones only fill empty spots.
+    open.sort((a, b) => pfit(b) - pfit(a));
+    // Checked events first; auto-found ones only fill empty spots.
     const top = [...open.filter((e) => !e.auto), ...open.filter((e) => e.auto)].slice(0, 3);
+    // One "something different" pick, so learning from your marks doesn't trap you in one kind of event.
+    if (taste && taste.marks >= 3) {
+      const seen = new Set(top.flatMap((e) => featuresOf(e).filter(([k]) => k.startsWith("kind:") || k.startsWith("topic:")).map(([k]) => k)));
+      const odd = open.find((e) => !top.includes(e) && !e.auto && e.fit >= 55 && featuresOf(e).filter(([k]) => k.startsWith("kind:") || k.startsWith("topic:")).some(([k]) => !seen.has(k) && !((taste.w.get(k) || {}).sum < 0)));
+      if (odd) { odd._wild = true; top.push(odd); }
+    }
     $("picks").hidden = !top.length;
-    $("pickList").innerHTML = top.map((e) => `<li><b>${esc(e.title)}</b>, ${e.start ? fmt(e.start) : e.end ? "Ends " + fmt(e.end) : "date TBA"}, ${esc(e.city || "")}<span class="why">${esc(e.fitReason || "")}</span></li>`).join("");
+    $("pickList").innerHTML = top.map((e) => `<li${e._wild ? ' class="wild"' : ""}>${e._wild ? '<small class="wildtag">Something different</small>' : ""}<b>${esc(e.title)}</b>, ${e.start ? fmt(e.start) : e.end ? "Ends " + fmt(e.end) : "date TBA"}, ${esc(e.city || "")}<span class="why">${esc(e.fitReason || "")}</span></li>`).join("");
   }
   // ---- Ask before registering ----------------------------------------------
   const PROFILE_FIELDS = [["name", "Name"], ["email", "Email"], ["phone", "Phone"], ["college", "College"], ["course", "Course and year"], ["city", "City"]];
@@ -304,7 +348,7 @@
     const dl = (e) => { const n = e.deadline ? days(e.deadline) : null; return n === null ? 1e6 : n; };
     return events
       .filter((e) => isOpen(e) && statusOf(e) === "new" && !asked[e.id] && typeof e.fit === "number" && e.fit >= askCfg.minFit && safeUrl(e.url))
-      .sort((a, b) => dl(a) - dl(b) || b.fit - a.fit)
+      .sort((a, b) => dl(a) - dl(b) || pfit(b) - pfit(a))
       .slice(0, 6);
   }
   let askAll = false;
@@ -386,7 +430,7 @@
   const filtersOn = () => kind !== "all" || openOnly || freeOnly || region !== "all" || !!query.trim();
   function sorter() {
     if (view === "past") return (a, b) => sortKey(b) - sortKey(a);
-    if (sort === "fit") return (a, b) => (b.fit ?? -1) - (a.fit ?? -1) || sortKey(a) - sortKey(b);
+    if (sort === "fit") return (a, b) => pfit(b) - pfit(a) || sortKey(a) - sortKey(b);
     if (sort === "deadline") {
       const k = (e) => { const n = e.deadline ? days(e.deadline) : null; return n === null || n < 0 ? 1e9 + (n === null ? 0 : 1) : n; };
       return (a, b) => k(a) - k(b) || sortKey(a) - sortKey(b);
@@ -406,6 +450,7 @@
   }
 
   function render() {
+    learnTaste();
     document.querySelectorAll("#views .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
     document.querySelectorAll("#regions .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.region === region));
     document.querySelectorAll("#kinds .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.kind === kind));
