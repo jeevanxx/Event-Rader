@@ -1,6 +1,6 @@
 {
   "lastRun": "26 Dec 2026",
-  "added": 33,
+  "added": 14,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -394,13 +394,14 @@
           "url": "https://unstop.com/workshops-webinars/ai-voice-agents-workshop-iit-madras-1764968"
         }
       ],
-      "fit": 60,
-      "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "fit": 70,
+      "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
-      "summary": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with their stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants."
+      "summary": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with their stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants.",
+      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1773657",
@@ -454,13 +455,14 @@
           "url": "https://unstop.com/workshops-webinars/iot-demonstration-using-raspberry-pi-iit-madras-1764985"
         }
       ],
-      "fit": 52,
-      "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "fit": 62,
+      "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
       "added": "2026-11-05",
-      "summary": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants."
+      "summary": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants.",
+      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1764953",
@@ -717,12 +719,13 @@
           "url": "https://unstop.com/workshops-webinars/cyber-security-iit-madras-1773652"
         }
       ],
-      "fit": 52,
-      "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "fit": 62,
+      "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
-      "added": "2026-11-06"
+      "added": "2026-11-06",
+      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1764957",
@@ -3067,12 +3070,13 @@
           "url": "https://unstop.com/workshops-webinars/robotics-iit-madras-1834123"
         }
       ],
-      "fit": 52,
-      "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "fit": 62,
+      "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1845102",
@@ -3184,12 +3188,13 @@
           "url": "https://unstop.com/workshops-webinars/essential-skills-for-career-success-in-the-ai-era-get-hired-for-how-you-think-shaastra-2027-iit-madra-1836034"
         }
       ],
-      "fit": 60,
-      "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "fit": 70,
+      "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1836493",
@@ -3214,12 +3219,13 @@
           "url": "https://unstop.com/workshops-webinars/cloud-computing-workshop-shaastra-2027-iit-madras-1836493"
         }
       ],
-      "fit": 59,
-      "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "fit": 69,
+      "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "big": "an IIT"
     },
     {
       "id": "auto-luma-evt-J7fogbjmtfTnghm",
@@ -3727,13 +3733,14 @@
           "url": "https://unstop.com/competitions/prompt-engineering-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852427"
         }
       ],
-      "fit": 46,
-      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
+      "fit": 57,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
       "added": "2026-12-10",
-      "prizes": "₹5,000 in cash prizes (total listed)"
+      "prizes": "₹5,000 in cash prizes (total listed)",
+      "big": "an IIT"
     },
     {
       "id": "auto-luma-evt-84bNqiQo26X8F3B",
@@ -3838,13 +3845,14 @@
           "url": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166"
         }
       ],
-      "fit": 48,
-      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
+      "fit": 59,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
       "added": "2026-12-10",
-      "prizes": "₹15,000 in cash prizes (total listed)"
+      "prizes": "₹15,000 in cash prizes (total listed)",
+      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1855031",
@@ -3869,13 +3877,14 @@
           "url": "https://unstop.com/hackathons/hackaday-prometeo-70-indian-institute-of-technology-iit-jodhpur-1855031"
         }
       ],
-      "fit": 46,
-      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
+      "fit": 58,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
       "added": "2026-12-11",
-      "prizes": "₹10,000 in cash prizes (total listed)"
+      "prizes": "₹10,000 in cash prizes (total listed)",
+      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1854634",
@@ -4424,12 +4433,13 @@
           "url": "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368"
         }
       ],
-      "fit": 50,
-      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, beginner-friendly, ₹1 lakh+ in prizes, solo allowed. Against: a long trip to Guwahati. Details come straight from the listing and haven't been checked.",
+      "fit": 62,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, beginner-friendly, big name: an IIT, worth having on your CV, ₹1 lakh+ in prizes, solo allowed. Against: a long trip to Guwahati. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
-      "added": "2026-12-12"
+      "added": "2026-12-12",
+      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1856637",
@@ -4729,13 +4739,14 @@
           "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976"
         }
       ],
-      "fit": 46,
-      "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes, solo allowed. Against: a long trip to Rourkela. Details come straight from the listing and haven't been checked.",
+      "fit": 58,
+      "fitReason": "Auto-scored. Good: free, big name: an NIT, worth having on your CV, ₹1 lakh+ in prizes, solo allowed. Against: a long trip to Rourkela. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
       "added": "2026-12-13",
-      "prizes": "₹6,00,000 in cash prizes (total listed)"
+      "prizes": "₹6,00,000 in cash prizes (total listed)",
+      "big": "an NIT"
     },
     {
       "id": "auto-unstop-1843907",
@@ -6204,12 +6215,13 @@
           "url": "https://unstop.com/competitions/startup-conclave-2027-vnit-nagpur-1873445"
         }
       ],
-      "fit": 46,
-      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to Nagpur. Details come straight from the listing and haven't been checked.",
+      "fit": 57,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an NIT, worth having on your CV, solo allowed. Against: a long trip to Nagpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "big": "an NIT"
     },
     {
       "id": "auto-luma-evt-LHiI4IzKlx3qVYy",
@@ -6288,13 +6300,14 @@
           "url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965"
         }
       ],
-      "fit": 48,
-      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, decent cash prizes, solo allowed. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
+      "fit": 60,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIIT, worth having on your CV, decent cash prizes, solo allowed. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
       "added": "2026-12-21",
-      "prizes": "₹55,000 in cash prizes (total listed)"
+      "prizes": "₹55,000 in cash prizes (total listed)",
+      "big": "an IIIT"
     },
     {
       "id": "auto-unstop-1875580",
@@ -6464,35 +6477,6 @@
       "added": "2026-12-21"
     },
     {
-      "id": "auto-unstop-1871073",
-      "title": "Inner Circle Hack '26",
-      "kind": "hackathon",
-      "end": "2027-01-01",
-      "deadline": "2027-01-01",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "Jaypee Institute of Information Technology (JIIT), Noida",
-      "cost": "Free",
-      "team": "1–3",
-      "eligibility": "All",
-      "summary": "Organised by JODC, with partner communities CICE & GDG 128. Inner Circle Hack '26 is an online, invite-only hackathon organised by the JIIT Open-Source Developers' Circle (JODC). Build anything over the winter break, ship it as real open source, and get it reviewed by the club.",
-      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "25 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-21"
-    },
-    {
       "id": "auto-luma-evt-4Tw0tnblzRJ0GGN",
       "title": "The QA Sprint: Automating AI Agent Tests with Google ADK",
       "kind": "meetup",
@@ -6518,35 +6502,6 @@
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
       "added": "2026-12-21"
-    },
-    {
-      "id": "auto-unstop-1879273",
-      "title": "OpenGrid 1.0",
-      "kind": "hackathon",
-      "end": "2027-01-21",
-      "deadline": "2027-01-06",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "HackHire",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "All That You Need to Know About OpenGrid 1.0. About the Opportunity: OpenGrid 1.0. OpenGrid 1.0 is the inaugural online hackathon hosted by HackHire , a tech community dedicated to bridging the gap between academic learning and real-world industry demands through daily hands-on…",
-      "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-22"
     },
     {
       "id": "auto-unstop-1874015",
@@ -6603,12 +6558,13 @@
           "url": "https://unstop.com/competitions/ideathon-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-ii-1874232"
         }
       ],
-      "fit": 61,
-      "fitReason": "Auto-scored. Good: in your state or next door, free. Details come straight from the listing and haven't been checked.",
+      "fit": 71,
+      "fitReason": "Auto-scored. Good: in your state or next door, free, big name: an IIIT, worth having on your CV. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": false,
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "big": "an IIIT"
     },
     {
       "id": "auto-unstop-1873273",
@@ -7223,12 +7179,13 @@
           "url": "https://unstop.com/hackathons/bit-by-bit-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1884563"
         }
       ],
-      "fit": 47,
-      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, decent cash prizes. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
+      "fit": 58,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIIT, worth having on your CV, decent cash prizes. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": true,
-      "added": "2026-12-25"
+      "added": "2026-12-25",
+      "big": "an IIIT"
     },
     {
       "id": "auto-unstop-1882198",
@@ -7473,35 +7430,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "auto-unstop-1883172",
-      "title": "DV Python Debugging Test",
-      "kind": "hackathon",
-      "end": "2026-12-30",
-      "deadline": "2026-12-30",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "ABES Engineering College",
-      "cost": "Free",
-      "team": "1",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "Data Visualization Using Python. Each question provides a buggy Python program. Participants must fix the bugs so that the programs pass all test cases. Input will be read from standard input, and output must be printed to standard output.",
-      "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
       "id": "auto-unstop-1883949",
       "title": "LNMHacks 9.0: Hackathon",
       "kind": "hackathon",
@@ -7532,64 +7460,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "auto-unstop-1872189",
-      "title": "CodeDreamer Hackathon",
-      "kind": "hackathon",
-      "end": "2027-01-20",
-      "deadline": "2027-01-14",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "JustCode",
-      "cost": "Free",
-      "team": "1–6",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
-      "summary": "All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship opportunities and ₹30,000 prize pool .",
-      "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1869009",
-      "title": "HackForTomorrow Hackathon",
-      "kind": "hackathon",
-      "end": "2027-01-23",
-      "deadline": "2027-01-17",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "JustCode",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others",
-      "summary": "A completely online hackathon. You can participate in teams of 1–4 members . All participants receive a free domain , $500 in Adaption platform credits and a verifiable digital participation certificate .",
-      "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
       "id": "auto-unstop-1872968",
       "title": "eDC's Startup Clinic 5.0",
       "kind": "workshop",
@@ -7611,12 +7481,13 @@
           "url": "https://unstop.com/workshops-webinars/edcs-startup-clinic-50-iit-delhi-1872968"
         }
       ],
-      "fit": 63,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Details come straight from the listing and haven't been checked.",
+      "fit": 71,
+      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": true,
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1865414",
@@ -7698,36 +7569,6 @@
       ],
       "fit": 45,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Mumbai. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1883353",
-      "title": "SOZO",
-      "kind": "hackathon",
-      "end": "2027-01-09",
-      "deadline": "2027-01-03",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "Honda Digital Innovation India Private Ltd",
-      "cost": "Free",
-      "team": "3",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-      "prizes": "₹3,00,000 in cash prizes (total listed)",
-      "summary": "Build a mobile app in 8 hours. Honda Digital Innovation India (HDII) is a wholly owned subsidiary of Honda Motor Co., Ltd., established to drive digital innovation and create new mobility experiences for customers in India.",
-      "url": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, ₹1 lakh+ in prizes. Against: needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": true,
@@ -7879,135 +7720,13 @@
           "url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969"
         }
       ],
-      "fit": 47,
-      "fitReason": "Auto-scored. Good: free, beginner-friendly, decent cash prizes, solo allowed. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
+      "fit": 58,
+      "fitReason": "Auto-scored. Good: free, beginner-friendly, big name: an IIIT, worth having on your CV, decent cash prizes, solo allowed. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1862838",
-      "title": "Maharashtra Student Innovation Hackathon 2027",
-      "kind": "hackathon",
-      "end": "2027-01-20",
-      "deadline": "2027-01-20",
-      "city": "Pipri",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Acharya Shrimannarayan Polytechnic Pipri(m)- Wardha",
-      "address": "Pipri, Maharashtra",
-      "organizer": "Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "A 24-Hour Team Challenge for Diploma Students Across Maharashtra. Organised By: Acharya Shrimannarayan Polytechnic, Pipri, Wardha, Maharashtra, under Shiksha Mandal, Wardha.",
-      "url": "https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, solo allowed. Against: a long trip to Pipri. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1871933",
-      "title": "HACKWARTS – The Wizarding Hackathon",
-      "kind": "hackathon",
-      "end": "2027-01-20",
-      "deadline": "2027-01-11",
-      "city": "Vaghodia INA",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Parul University ",
-      "address": "Vaghodia INA, Gujarat",
-      "organizer": "Tech Fusion Club",
-      "cost": "Free",
-      "team": "2–4",
-      "eligibility": "All",
-      "prizes": "₹35,000 in cash prizes (total listed)",
-      "summary": "ELIGIBILITY: EXCLUSIVELY FOR PARUL UNIVERSITY, VADODARA STUDENTS. Welcome to HACKWARTS – The Wizarding Hackathon , where the magical world of wizardry meets the limitless possibilities of technology.",
-      "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, decent cash prizes. Against: a long trip to Vaghodia INA. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1856859",
-      "title": "LOOP 2.0 - National Level Hackathon",
-      "kind": "hackathon",
-      "end": "2027-03-12",
-      "deadline": "2027-01-15",
-      "city": "Navi Mumbai",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Bharati Vidyapeeth College of Engineering, Navi Mumbai",
-      "address": "Navi Mumbai, Maharashtra",
-      "organizer": "Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai",
-      "cost": "Free",
-      "team": "3–5",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹1,00,000 in cash prizes (total listed)",
-      "summary": "LOOP 2.0 is a national-level hackathon organised by Bharati Vidyapeeth College of Engineering, Navi Mumbai, bringing together passionate innovators, developers, designers and problem-solvers to develop innovative solutions for real-world challenges.",
-      "url": "https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes. Against: a long trip to Navi Mumbai, needs a team of 3+. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1849632",
-      "title": "We4Tech 6.5",
-      "kind": "hackathon",
-      "end": "2027-02-11",
-      "deadline": "2027-01-10",
-      "city": "Mumbai",
-      "region": "india",
-      "mode": "In person",
-      "venue": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
-      "address": "Mumbai, Maharashtra",
-      "organizer": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
-      "cost": "Free",
-      "team": "3–6",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹1,60,000 in cash prizes (total listed)",
-      "summary": "We4Tech 6.5 – From Ideas to Impact. Are you ready to turn your ideas into impactful technological solutions? We4Tech 6.5 is a problem-solving hackathon that brings together creative minds, aspiring innovators and technology enthusiasts to tackle real-world challenges through…",
-      "url": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes. Against: a long trip to Mumbai, needs a team of 3+. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "big": "an IIIT"
     },
     {
       "id": "auto-unstop-1850452",
@@ -8039,36 +7758,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "auto-unstop-1842626",
-      "title": "Bitathon 2027",
-      "kind": "hackathon",
-      "end": "2027-02-13",
-      "deadline": "2027-01-22",
-      "city": "Sanquelim",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Goa Institute Of Management",
-      "address": "Sanquelim, Goa",
-      "organizer": "Goa Institute of Management (GIM), Goa",
-      "cost": "Free",
-      "team": "1–3",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "summary": "Bitathon is a data analytics and mining championship hosted by Cognition-The Data Science and Analytics Club, Goa Institute of Management in association with SAS.",
-      "url": "https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, solo allowed. Against: a long trip to Sanquelim. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
       "id": "auto-unstop-1844080",
       "title": "Beyond Limits 2027",
       "kind": "hackathon",
@@ -8093,68 +7782,6 @@
       ],
       "fit": 66,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, ₹1 lakh+ in prizes, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1839990",
-      "title": "HackGround INDIA 2.0",
-      "kind": "hackathon",
-      "end": "2027-02-13",
-      "deadline": "2027-01-15",
-      "city": "Delhi",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Delhi NCR",
-      "address": "Delhi, Delhi",
-      "organizer": "TechHybr",
-      "cost": "Free",
-      "team": "2–4",
-      "eligibility": "All",
-      "prizes": "₹50,000 in cash prizes (total listed)",
-      "summary": "Get ready for one of the most exciting and intellectually stimulating hackathons of the year — HackGrounds India 2.0. This national-level coding competition is designed to unite India's brightest student innovators to solve real-world challenges using technology, creativity, and…",
-      "url": "https://unstop.com/hackathons/hackground-india-20-techhybr-1839990",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/hackground-india-20-techhybr-1839990"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, decent cash prizes. Against: a long trip to Delhi. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1839159",
-      "title": "SKYVEX'27",
-      "kind": "hackathon",
-      "end": "2027-01-24",
-      "deadline": "2027-01-10",
-      "city": "Bhopal",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Technocrats Institute Of Technology, Bhopal",
-      "address": "Bhopal, Madhya Pradesh",
-      "organizer": "Technocrats Institute of Technology",
-      "cost": "Free",
-      "team": "3–4",
-      "eligibility": "All",
-      "prizes": "₹1,00,000 in cash prizes (total listed)",
-      "summary": "SKYVEX'26 is an online hackathon organized by student council TIT (Technocrats Institute of Technology). It brings teams together for an online coding challenge. As a team participant, you can put your coding and problem-solving skills into action.",
-      "url": "https://unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes. Against: a long trip to Bhopal, needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": true,
@@ -8216,37 +7843,6 @@
       ],
       "fit": 47,
       "fitReason": "Auto-scored. Good: free, beginner-friendly, decent cash prizes, solo allowed. Against: a long trip to Pune Division. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1817243",
-      "title": "The Algo of Delhi 2026 – National Hackathon by AlGloryThm",
-      "kind": "hackathon",
-      "end": "2027-02-06",
-      "deadline": "2027-01-20",
-      "city": "New Delhi",
-      "region": "india",
-      "mode": "In person",
-      "venue": "TO BE ANNOUNCED",
-      "address": "New Delhi, Delhi",
-      "organizer": "AlGloryThm",
-      "cost": "Free",
-      "team": "2–4",
-      "eligibility": "All",
-      "prizes": "₹35,000 in cash prizes (total listed)",
-      "summary": "Theme: Decode the Future – Think. THE ALGO OF DELHI is a flagship innovation and hackathon initiative by AlGloryThM , bringing together talented students, developers, innovators and aspiring entrepreneurs from across India.",
-      "url": "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243"
-        }
-      ],
-      "fit": 45,
-      "fitReason": "Auto-scored. Good: free, decent cash prizes. Against: a long trip to New Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
       "isNew": true,
@@ -8699,6 +8295,442 @@
       "fit": 38,
       "big": "IIT Kanpur's Techkriti",
       "fitReason": "A big IIT fest that looks good on a CV. But it's paid, about 2,500 km away, and this year's events aren't announced yet.",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1883713",
+      "title": "DataQuest 2027",
+      "kind": "hackathon",
+      "end": "2027-01-24",
+      "deadline": "2027-01-02",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Indian Institute of Technology (IIT), Kharagpur",
+      "cost": "Free",
+      "team": "1–3",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "summary": "Step into the future, data warriors! Megalith 2027, IIT Kharagpur presents DataQuest 2027, an online data science and AI hackathon that challenges participants to design and build intelligent systems capable of reasoning over information and generating meaningful outputs.",
+      "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713"
+        }
+      ],
+      "fit": 72,
+      "big": "an IIT",
+      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1845929",
+      "title": "Pulse Quest",
+      "kind": "hackathon",
+      "end": "2027-01-06",
+      "deadline": "2026-12-29",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Indian Institute of Technology (IIT), Hyderabad",
+      "cost": "Paid (amount on the listing)",
+      "team": "1–3",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "prizes": "₹30,000 in cash prizes (total listed)",
+      "summary": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges, demonstrating their proficiency in data analysis, model building, and deployment.",
+      "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929"
+        }
+      ],
+      "fit": 68,
+      "big": "an IIT",
+      "fitReason": "Auto-scored. Good: online, no travel, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, decent cash prizes, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1861730",
+      "title": "Innov-AI-thon",
+      "kind": "hackathon",
+      "end": "2027-01-10",
+      "deadline": "2026-12-29",
+      "city": "Sangareddi",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Indian Institute of Technology, Hyderabad",
+      "address": "Sangareddi, Telangana",
+      "organizer": "Indian Institute of Technology (IIT), Hyderabad",
+      "cost": "Paid (amount on the listing)",
+      "team": "1–3",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+      "prizes": "₹50,000 in cash prizes (total listed)",
+      "summary": "Ignite your skills at Innov-AI-thon in collaboration with KLA, presented by Elan & nVision, IIT Hyderabad! Join this online challenge to collaborate on real-world problems and showcase your coding prowess.",
+      "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730"
+        }
+      ],
+      "fit": 53,
+      "big": "an IIT",
+      "fitReason": "Auto-scored. Good: matches your AI/web/startup interests, big name: an IIT, worth having on your CV, decent cash prizes, solo allowed. Against: a long trip to Sangareddi, paid. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1865347",
+      "title": "Showdownn",
+      "kind": "hackathon",
+      "end": "2027-01-15",
+      "deadline": "2027-01-05",
+      "city": "Durgapur",
+      "region": "india",
+      "mode": "In person",
+      "venue": "GLUG, NIT Durgapur, Mahatma Gandhi Rd, A-Zone, Durgapur, West Bengal, 713209 Durgapur, West Bengal, India",
+      "address": "Durgapur, West Bengal",
+      "organizer": "National Institute of Technology (NIT), Durgapur",
+      "cost": "Free",
+      "team": "2–4",
+      "eligibility": "All",
+      "prizes": "₹20,000 in cash prizes (total listed)",
+      "summary": "Showdownn 2027 is NIT Durgapur's premier hackathon, bringing together innovative minds to solve real-world challenges across two exciting domains: FinTech and Logistics & Supply Chain .",
+      "url": "https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347"
+        }
+      ],
+      "fit": 54,
+      "big": "an NIT",
+      "fitReason": "Auto-scored. Good: free, big name: an NIT, worth having on your CV. Against: a long trip to Durgapur. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1845922",
+      "title": "Blockchain Hackathon",
+      "kind": "hackathon",
+      "end": "2027-01-09",
+      "deadline": "2027-01-03",
+      "city": "Hyderabad",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Indian Institute Of Technology, Hyderabad",
+      "address": "Hyderabad, Telangana",
+      "organizer": "Indian Institute of Technology (IIT), Hyderabad",
+      "cost": "Paid (amount on the listing)",
+      "team": "1–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "prizes": "₹20,000 in cash prizes (total listed)",
+      "summary": "Blockchain hackathon is designed for developers, innovators, and creators to explore the decentralized landscape. Participants will build functional decentralized applications (dApps) on specified blockchain protocols, contributing to the evolution of Web3 technologies.",
+      "url": "https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922"
+        }
+      ],
+      "fit": 52,
+      "big": "an IIT",
+      "fitReason": "Auto-scored. Good: matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Hyderabad, paid. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1845850",
+      "title": "Code Clash",
+      "kind": "hackathon",
+      "end": "2027-01-10",
+      "deadline": "2027-01-03",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Indian Institute of Technology (IIT), Hyderabad",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+      "prizes": "₹15,000 in cash prizes (total listed)",
+      "summary": "Code Clash is a premier competitive programming competition hosted at Elan & nVision, designed to challenge participants' analytical thinking and technical expertise.",
+      "url": "https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderabad-1845850",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderabad-1845850"
+        }
+      ],
+      "fit": 69,
+      "big": "an IIT",
+      "fitReason": "Auto-scored. Good: online, no travel, free, big name: an IIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1865172",
+      "title": "Data Blitz 2026",
+      "kind": "hackathon",
+      "end": "2027-01-11",
+      "deadline": "2027-01-10",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "cost": "Free",
+      "team": "1–3",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "prizes": "₹10,000 in cash prizes (total listed)",
+      "summary": "GeekHaven AI/ML Wing | IIIT Allahabad. DATA BLITZ is a 7-day Machine Learning challenge organized by the GeekHaven AI/ML Wing, IIIT Allahabad, as part of OpenCode 2026. Participants will work with a semi-synthetic dataset created specifically for this competition.",
+      "url": "https://unstop.com/hackathons/data-blitz-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1865172",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/data-blitz-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1865172"
+        }
+      ],
+      "fit": 72,
+      "big": "an IIIT",
+      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, big name: an IIIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1863695",
+      "title": "Code Guerra 2026",
+      "kind": "hackathon",
+      "end": "2027-01-08",
+      "deadline": "2027-01-08",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "cost": "Free",
+      "team": "1",
+      "eligibility": "All",
+      "prizes": "₹5,000 in cash prizes (total listed)",
+      "summary": "Code Guerra is an online competitive programming contest organised by the CC Wing under OpenCode 2026. Get ready to test your problem-solving skills, challenge your algorithmic knowledge, and compete against fellow programmers in an intense 3-hour coding competition!",
+      "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695"
+        }
+      ],
+      "fit": 69,
+      "big": "an IIIT",
+      "fitReason": "Auto-scored. Good: online, no travel, free, big name: an IIIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1844967",
+      "title": "Hackwise: The Hackathon Event | IRIS'27",
+      "kind": "hackathon",
+      "end": "2027-01-24",
+      "deadline": "2026-12-27",
+      "city": "Indore",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Indian Institute of Management, Indore",
+      "address": "Indore, Madhya Pradesh",
+      "organizer": "Indian Institute of Management (IIM), Indore",
+      "cost": "Free",
+      "team": "2–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "prizes": "₹60,000 in cash prizes (total listed)",
+      "summary": "The IEEE Technology and Engineering Management Society (TEMS) Chapter at IIM Indore is proud to present its Hackathon as part of the annual fest IRIS at IIM Indore.",
+      "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967"
+        }
+      ],
+      "fit": 47,
+      "big": "an IIM",
+      "fitReason": "Auto-scored. Good: free, big name: an IIM, worth having on your CV, decent cash prizes. Against: a long trip to Indore, registration closes very soon. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1764468",
+      "title": "IARC | TECHKRITI | IIT KANPUR",
+      "kind": "hackathon",
+      "end": "2026-12-31",
+      "deadline": "2026-12-31",
+      "city": "Kalyanpur",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Kanpur",
+      "address": "Kalyanpur, Uttar Pradesh",
+      "organizer": "Techkriti",
+      "cost": "Free",
+      "team": "2–6",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "summary": "This event is about an autonomous robot built by the participants from scratch. The robot is judged based on its ability to perform usual tasks. The event considers the precision level in the design and fabrication of the bot and the intelligent use of sensors and coding.",
+      "url": "https://unstop.com/hackathons/iarc-techkriti27-techkriti-1764468",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/iarc-techkriti27-techkriti-1764468"
+        }
+      ],
+      "fit": 53,
+      "big": "IIT Kanpur's Techkriti",
+      "fitReason": "Auto-scored. Good: free, big name: IIT Kanpur's Techkriti, worth having on your CV. Against: a long trip to Kalyanpur. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1764469",
+      "title": "Manoeuvre | TECHKRITI | IIT KANPUR",
+      "kind": "hackathon",
+      "end": "2026-12-31",
+      "deadline": "2026-12-31",
+      "city": "Kalyanpur",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Kanpur",
+      "address": "Kalyanpur, Uttar Pradesh",
+      "organizer": "Techkriti",
+      "cost": "Free",
+      "team": "2–6",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "summary": "The bot must be manually controlled and capable of gripping various blocks or shapes. It should be able to insert them into corresponding grooves carved into a cubic block. The gripping mechanism should be precise and able to handle various shapes securely.",
+      "url": "https://unstop.com/hackathons/manoeuvre-techkriti27-techkriti-1764469",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/manoeuvre-techkriti27-techkriti-1764469"
+        }
+      ],
+      "fit": 53,
+      "big": "IIT Kanpur's Techkriti",
+      "fitReason": "Auto-scored. Good: free, big name: IIT Kanpur's Techkriti, worth having on your CV. Against: a long trip to Kalyanpur. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1764472",
+      "title": "Capture The Flag | TECHKRITI | IIT KANPUR",
+      "kind": "hackathon",
+      "end": "2026-12-31",
+      "deadline": "2026-12-31",
+      "city": "Kalyanpur",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Kanpur",
+      "address": "Kalyanpur, Uttar Pradesh",
+      "organizer": "Techkriti",
+      "cost": "Free",
+      "team": "1–2",
+      "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "summary": "Techkriti'27, IIT Kanpur, presents Capture the Flag (CTF) — a cybersecurity competition where participants solve practical security challenges in a simulated real-world environment.",
+      "url": "https://unstop.com/hackathons/capture-the-flag-techkriti27-techkriti-1764472",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/capture-the-flag-techkriti27-techkriti-1764472"
+        }
+      ],
+      "fit": 55,
+      "big": "IIT Kanpur's Techkriti",
+      "fitReason": "Auto-scored. Good: free, big name: IIT Kanpur's Techkriti, worth having on your CV, solo allowed. Against: a long trip to Kalyanpur. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1849206",
+      "title": "Road Safety Hackathon 2027",
+      "kind": "hackathon",
+      "end": "2026-12-26",
+      "deadline": "2026-12-26",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Indian Institute of Technology (IIT), Madras",
+      "cost": "Free",
+      "team": "1–4",
+      "eligibility": "All",
+      "summary": "Build a solution that makes Indian roads safer. The Road Safety Innovation Challenge and Hackathon 2027 is open to students, startups, companies, professionals and researchers. Winners will be felicitated at the PanIIT Odisha Summit 2027, Mayfair Sanctuary, Bhubaneswar.",
+      "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206"
+        }
+      ],
+      "fit": 69,
+      "big": "an IIT",
+      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: registration closes very soon. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "auto-unstop-1871146",
+      "title": "Energy Ideathon 2027 | Total Energies",
+      "kind": "hackathon",
+      "end": "2026-12-30",
+      "deadline": "2026-12-30",
+      "city": "Gandhinagar",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Gandhinagar, Gujarat ",
+      "address": "Gandhinagar, Gujarat",
+      "organizer": "Indian Institute of Technology (IIT), Gandhinagar",
+      "cost": "Free",
+      "team": "1–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, School Students, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "summary": "About Energy Ideathon 2027 | TotalEnergies. TotalEnergies, in collaboration with Blithchron '27, IIT Gandhinagar, presents Energy Ideathon 2027 , a nationwide innovation challenge designed to inspire and empower India's next generation of energy leaders.",
+      "url": "https://unstop.com/competitions/energy-ideathon-2027-totalenergies-iit-gandhinagar-1871146",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/competitions/energy-ideathon-2027-totalenergies-iit-gandhinagar-1871146"
+        }
+      ],
+      "fit": 55,
+      "big": "an IIT",
+      "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Gandhinagar. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "26 Dec 2026",
       "isNew": true,
       "added": "2026-12-26"
     }
