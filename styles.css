@@ -350,3 +350,5 @@ button.pill.fitpill[aria-expanded="true"]::after{transform:rotate(-135deg);margi
 .whybox ul.down li::marker{content:"−  ";color:var(--red);font-weight:800}
 .whybox .you{margin:4px 0 0;color:var(--blue);font-weight:600}
 .whybox .sc{margin:4px 0 0;font-size:12.5px;color:var(--faint)}
+.tag.big{color:var(--ink);border:1.5px solid var(--ink);padding:0 5px;border-radius:3px;font-weight:700}
+.whybox .big{margin:4px 0 0}

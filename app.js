@@ -8,8 +8,8 @@
   const SUB_PUBLIC_SPKI = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlov9fRBCD2BZVZxHcxoumwia0ubxjAk0hg3m/ovIZ/A7ZnrhrCmVQgZHNr5cMoEIaaNcg9HFD58LedfArRP8ce5/7t2z0lAOt8QydgRC6azfcphy2HnBXvf5R6tRPaUZjLYs/9gkm/P6uBLu7IEdE4POSwNTCCKCG9p2co9Kud9F81OxVzJ3v9vbAnScULVZl5Jz4r1MeTCjr0teAQ9AC3ZHMmjaT+i8qAkATi4MzJRmqWj4UNsNP/EdoN4C4XhlVDwTmjYK6sbL5xKfNWdgzk1jkEUs+luqsvTLSQEaAWaxWQPT9lie2ivYK6pEfR0TLFSwe+CMu/mImYQISKs/YwIDAQAB";
 
   const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-  const KIND = { hackathon:"Hackathon", workshop:"Workshop", conference:"Conference", meetup:"Meetup", competition:"Challenge", challenge:"Challenge" };
-  const KIND_GROUP = { hackathon: ["hackathon"], workshop: ["workshop"], meetup: ["meetup", "conference"], challenge: ["competition", "challenge"] };
+  const KIND = { hackathon:"Hackathon", workshop:"Workshop", conference:"Conference", meetup:"Meetup", competition:"Challenge", challenge:"Challenge", program:"Programme", fest:"Tech fest" };
+  const KIND_GROUP = { hackathon: ["hackathon"], workshop: ["workshop"], meetup: ["meetup", "conference", "fest"], challenge: ["competition", "challenge", "program"] };
   const REGION = { kanyakumari:"Kanyakumari", tamilnadu:"Tamil Nadu", kerala:"Kerala", bangalore:"Bengaluru", india:"Rest of India", online:"Online" };
   const WEEKDAYS = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
   const MONTHS_LONG = ["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -22,10 +22,10 @@
   };
   const SYNCED = new Set(["radar-status", "radar-notes", "radar-profile", "radar-ask-cfg", "radar-asked"]); // these follow your account
   let statuses = store.get("radar-status", {});
-  let { view = "upcoming", region = "all", layout = "list", kind = "all", openOnly = false, freeOnly = false, sort = "date" } = store.get("radar-filters", {});
+  let { view = "upcoming", region = "all", layout = "list", kind = "all", openOnly = false, freeOnly = false, bigOnly = false, sort = "date" } = store.get("radar-filters", {});
   if (!KIND_GROUP[kind]) kind = "all";
   if (!["date", "deadline", "fit"].includes(sort)) sort = "date";
-  const saveFilters = () => store.set("radar-filters", { view, region, layout, kind, openOnly, freeOnly, sort });
+  const saveFilters = () => store.set("radar-filters", { view, region, layout, kind, openOnly, freeOnly, bigOnly, sort });
   let filterOpen = store.get("radar-fpanel", false);
   let notes = store.get("radar-notes", {}); // id -> your own note
   // Keep a copy of the marks where the service worker can read them for background reminders.
@@ -136,6 +136,34 @@
   document.addEventListener("visibilitychange", () => { if (events.length) askIfRegistered(); });
   const MARK = { interested: "Interested", registered: "Registered", skipped: "Skipped" };
 
+// Big names: events whose certificate or result carries weight on a CV.
+  // Institutions and companies are matched on the organizer (so "listed under IIT Bombay" by someone else doesn't count);
+  // national programmes and the big institute fests are matched on the title too.
+  const BIG_PROGRAMMES = [
+    [/smart india hackathon|\bsih ?20\d\d/i, "Smart India Hackathon"], [/summer of code|\bgsoc\b/i, "Google Summer of Code"],
+    [/imagine cup/i, "Microsoft Imagine Cup"], [/solution challenge/i, "Google Solution Challenge"], [/codevita/i, "TCS CodeVita"],
+    [/flipkart grid/i, "Flipkart GRiD"], [/space apps/i, "NASA Space Apps"], [/major league hacking|\bmlh\b/i, "Major League Hacking"],
+    [/ethindia/i, "ETHIndia"], [/amazon ml (summer )?school/i, "Amazon ML School"], [/google cloud arcade|gen ?ai study jams?|cloud study jams?/i, "a Google programme"],
+    [/\bshaastra\b/i, "IIT Madras's Shaastra"], [/\btechfest\b.*(iit|bombay)|(iit|bombay).*\btechfest\b/i, "IIT Bombay's Techfest"], [/\bkshitij\b/i, "IIT Kharagpur's Kshitij"],
+    [/\btechkriti\b/i, "IIT Kanpur's Techkriti"], [/\bpragyan\b/i, "NIT Trichy's Pragyan"], [/\btathva\b/i, "NIT Calicut's Tathva"], [/\bcognizance\b/i, "IIT Roorkee's Cognizance"], [/\bapogee\b/i, "BITS Pilani's APOGEE"]
+  ];
+  const BIG_ORGS = [
+    [/\biit\b|indian institute of technology/i, "an IIT"], [/\bnit\b|national institute of technology/i, "an NIT"], [/\biiit\b|indian institute of information technology/i, "an IIIT"],
+    [/\biisc\b|indian institute of science/i, "IISc"], [/\bbits\b.*(pilani|goa|hyderabad)/i, "BITS"], [/\biim\b|indian institute of management/i, "an IIM"],
+    [/\b(google|microsoft|amazon|aws|meta|nvidia|intel|ibm|qualcomm|samsung|adobe|flipkart|infosys|tcs|tata consultancy|wipro|zoho|github|openai)\b/i, "a big tech company"],
+    [/\b(isro|drdo|meity|aicte|niti aayog|c-?dac|startup ?india|startup ?tn|kerala startup mission|ksum|ministry of|government of|govt\.? of|district administration|district collector|police)\b/i, "a government body"]
+  ];
+  function bigOf(e) {
+    const t = `${e.title || ""} ${e.theme || ""}`;
+    for (const [re, label] of BIG_PROGRAMMES) if (re.test(t) || re.test(e.organizer || "")) return label;
+    if (/developer groups?|\bgdg\b|user group|listed (on|under)|sponsor|innovation council|\biic\b|communit|club\b|alumni/i.test(e.organizer || "")) return null; // a group linked to a big name, not the big name itself
+    for (const [re, label] of BIG_ORGS) if (re.test(e.organizer || "")) return label;
+    return null;
+  }
+  const isBig = (e) => e.big || bigOf(e);
+  // Checked cards get a small lift for big names; automatic scores already include one.
+  const bigLift = (e) => (!e.auto && isBig(e) ? 5 : 0);
+
   // Fit shown as a plain label; tap it to see what pushed it up and what pulled it down.
   const band = (n) => n >= 70 ? { k: "great", label: "Great fit" } : n >= 60 ? { k: "good", label: "Good fit" } : n >= 45 ? { k: "maybe", label: "Maybe" } : { k: "low", label: "Probably skip" };
   const DOWNWORDS = /needs|long trip|paid|fee|talk|webinar|closes|limited|another branch|tokens|quiz|course|travel|far|but|however|only|small|modest|isn't|not |no cash|unclear|selective/i;
@@ -164,7 +192,8 @@
       ${up.length ? `<p class="wh">For it</p><ul class="up">${li(up)}</ul>` : ""}
       ${down.length ? `<p class="wh">Against it</p><ul class="down">${li(down)}</ul>` : ""}
       ${y.adj ? `<p class="you">${y.adj > 0 ? "Moved up" : "Moved down"} ${Math.abs(y.adj)} for you: ${esc(y.why.join("; "))}.</p>` : ""}
-      <p class="sc">Score ${e.fit + y.adj} out of 100${e.auto ? ", worked out automatically from the listing, so treat it as a rough guess" : ", from checking the event page"}.</p>
+      ${isBig(e) ? `<p class="big">Big name: ${esc(isBig(e))}. A result or certificate from it counts on your CV${bigLift(e) ? ", so it's moved up 5" : ""}.</p>` : ""}
+      <p class="sc">Score ${pfit(e)} out of 100${e.auto ? ", worked out automatically from the listing, so treat it as a rough guess" : ", from checking the event page"}.</p>
     </div>`;
   }
 
@@ -181,6 +210,7 @@
           <span class="tag">${esc(KIND[e.kind] || e.kind || "Event")}</span>
           ${e.isNew && st === "new" ? '<span class="tag new">New</span>' : ""}
           ${e.joy ? '<span class="tag joy">Joy University</span>' : ""}
+          ${isBig(e) ? `<span class="tag big" title="${esc(isBig(e))}: worth having on your CV">Big name</span>` : ""}
           ${e.auto ? '<span class="tag auto" title="Found automatically from a listing site; not reviewed by a person">Auto-found</span>' : '<span class="tag checked" title="Checked against the official page">Checked</span>'}
           ${e.warning ? '<span class="tag warn" title="Something on the listing needs checking: see More details">Check details</span>' : ""}
         </div>
@@ -356,7 +386,7 @@
     adj = Math.max(-12, Math.min(12, Math.round(adj)));
     return { adj, why: adj ? [ups.length ? `you like ${ups.join(", ")}` : "", downs.length ? `you often skip ${downs.join(", ")}` : ""].filter(Boolean) : [] };
   }
-  const pfit = (e) => typeof e.fit === "number" ? e.fit + forYou(e).adj : -1;
+  const pfit = (e) => typeof e.fit === "number" ? e.fit + bigLift(e) + forYou(e).adj : -1;
 
   function renderPicks() {
     const open = events.filter((e) => !isPast(e) && statusOf(e) !== "skipped" && typeof e.fit === "number" && !(e.deadline && days(e.deadline) < 0));
@@ -459,8 +489,8 @@
   const sortKey = (e) => { const d = parse(e.start); return d ? d.getTime() : 8.64e15; };
   const isFree = (e) => /^\s*free/i.test(String(e.cost || ""));
   // "Can still register" hides upcoming events whose registration closed; past events stay in Past.
-  const passesFilters = (e) => (kind === "all" || KIND_GROUP[kind].includes(e.kind)) && (!freeOnly || isFree(e)) && (!openOnly || isPast(e) || !(e.deadline && days(e.deadline) < 0));
-  const filtersOn = () => kind !== "all" || openOnly || freeOnly || region !== "all" || !!query.trim();
+  const passesFilters = (e) => (kind === "all" || KIND_GROUP[kind].includes(e.kind)) && (!freeOnly || isFree(e)) && (!bigOnly || !!isBig(e)) && (!openOnly || isPast(e) || !(e.deadline && days(e.deadline) < 0));
+  const filtersOn = () => kind !== "all" || openOnly || freeOnly || bigOnly || region !== "all" || !!query.trim();
   function sorter() {
     if (view === "past") return (a, b) => sortKey(b) - sortKey(a);
     if (sort === "fit") return (a, b) => pfit(b) - pfit(a) || sortKey(a) - sortKey(b);
@@ -487,10 +517,10 @@
     document.querySelectorAll("#views .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
     document.querySelectorAll("#regions .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.region === region));
     document.querySelectorAll("#kinds .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.kind === kind));
-    $("openOnly").setAttribute("aria-pressed", openOnly); $("freeOnly").setAttribute("aria-pressed", freeOnly);
+    $("openOnly").setAttribute("aria-pressed", openOnly); $("freeOnly").setAttribute("aria-pressed", freeOnly); $("bigOnly").setAttribute("aria-pressed", bigOnly);
     $("sort").value = sort; $("sortWrap").hidden = layout === "cal" || view === "past";
     $("clearFilters").hidden = !filtersOn();
-    const nf = [kind !== "all", openOnly, freeOnly, region !== "all"].filter(Boolean).length;
+    const nf = [kind !== "all", openOnly, freeOnly, bigOnly, region !== "all"].filter(Boolean).length;
     $("filterCount").textContent = nf ? String(nf) : "";
     $("filterBtn").classList.toggle("active", nf > 0);
     $("filterBtn").setAttribute("aria-expanded", filterOpen); $("filterPanel").hidden = !filterOpen;
@@ -531,7 +561,8 @@
     if (ev.target.closest("#askMore")) { askAll = !askAll; render(); return; }
     if (ev.target.closest("#openOnly")) { openOnly = !openOnly; saveFilters(); render(); return; }
     if (ev.target.closest("#freeOnly")) { freeOnly = !freeOnly; saveFilters(); render(); return; }
-    if (ev.target.closest("#clearFilters")) { kind = "all"; openOnly = false; freeOnly = false; region = "all"; query = ""; $("q").value = ""; saveFilters(); render(); return; }
+    if (ev.target.closest("#bigOnly")) { bigOnly = !bigOnly; saveFilters(); render(); return; }
+    if (ev.target.closest("#clearFilters")) { kind = "all"; openOnly = false; freeOnly = false; bigOnly = false; region = "all"; query = ""; $("q").value = ""; saveFilters(); render(); return; }
     const sh = ev.target.closest("[data-share]"); if (sh) { const e = events.find((x) => x.id === sh.dataset.share); if (e) shareEvent(e); return; }
     if (ev.target.closest("#exportBtn")) { exportBackup(); return; }
     if (ev.target.closest("#importBtn")) { $("importFile").click(); return; }

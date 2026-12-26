@@ -94,6 +94,31 @@ const placeText = (loc) => {
   return { venue: L.name, address: addr || undefined, city: typeof a === "object" ? a.addressLocality : undefined, state: typeof a === "object" ? a.addressRegion : undefined, country: typeof a === "object" ? (typeof a.addressCountry === "object" ? a.addressCountry.name : a.addressCountry) : undefined };
 };
 
+// Big names: events whose certificate or result carries weight on a CV.
+// Institutions and companies are matched on the organizer (so "listed under IIT Bombay" by someone else doesn't count);
+// national programmes and the big institute fests are matched on the title too.
+const BIG_PROGRAMMES = [
+  [/smart india hackathon|\bsih ?20\d\d/i, "Smart India Hackathon"], [/summer of code|\bgsoc\b/i, "Google Summer of Code"],
+  [/imagine cup/i, "Microsoft Imagine Cup"], [/solution challenge/i, "Google Solution Challenge"], [/codevita/i, "TCS CodeVita"],
+  [/flipkart grid/i, "Flipkart GRiD"], [/space apps/i, "NASA Space Apps"], [/major league hacking|\bmlh\b/i, "Major League Hacking"],
+  [/ethindia/i, "ETHIndia"], [/amazon ml (summer )?school/i, "Amazon ML School"], [/google cloud arcade|gen ?ai study jams?|cloud study jams?/i, "a Google programme"],
+  [/\bshaastra\b/i, "IIT Madras's Shaastra"], [/\btechfest\b.*(iit|bombay)|(iit|bombay).*\btechfest\b/i, "IIT Bombay's Techfest"], [/\bkshitij\b/i, "IIT Kharagpur's Kshitij"],
+  [/\btechkriti\b/i, "IIT Kanpur's Techkriti"], [/\bpragyan\b/i, "NIT Trichy's Pragyan"], [/\btathva\b/i, "NIT Calicut's Tathva"], [/\bcognizance\b/i, "IIT Roorkee's Cognizance"], [/\bapogee\b/i, "BITS Pilani's APOGEE"]
+];
+const BIG_ORGS = [
+  [/\biit\b|indian institute of technology/i, "an IIT"], [/\bnit\b|national institute of technology/i, "an NIT"], [/\biiit\b|indian institute of information technology/i, "an IIIT"],
+  [/\biisc\b|indian institute of science/i, "IISc"], [/\bbits\b.*(pilani|goa|hyderabad)/i, "BITS"], [/\biim\b|indian institute of management/i, "an IIM"],
+  [/\b(google|microsoft|amazon|aws|meta|nvidia|intel|ibm|qualcomm|samsung|adobe|flipkart|infosys|tcs|tata consultancy|wipro|zoho|github|openai)\b/i, "a big tech company"],
+  [/\b(isro|drdo|meity|aicte|niti aayog|c-?dac|startup ?india|startup ?tn|kerala startup mission|ksum|ministry of|government of|govt\.? of|district administration|district collector|police)\b/i, "a government body"]
+];
+function bigOf(e) {
+  const t = `${e.title || ""} ${e.theme || ""}`;
+  for (const [re, label] of BIG_PROGRAMMES) if (re.test(t) || re.test(e.organizer || "")) return label;
+  if (/developer groups?|\bgdg\b|user group|listed (on|under)|sponsor|innovation council|\biic\b|communit|club\b|alumni/i.test(e.organizer || "")) return null; // a group linked to a big name, not the big name itself
+  for (const [re, label] of BIG_ORGS) if (re.test(e.organizer || "")) return label;
+  return null;
+}
+
 // ---------- Fit score: simple, explainable rules (no AI) ----------
 // Reads the full listing text too (when the source sends it), because fees, college-only entry,
 // strict team sizes and token "prizes" usually hide there rather than in the title.
@@ -121,6 +146,8 @@ function score(e) {
   if (/\bai\b|genai|generative|llm|agent|machine learning|web|app|full.?stack|startup|saas|cloud/i.test(head)) { s += 8; why.push("matches your AI/web/startup interests"); }
   if (/beginner|no prior|no coding experience|first.?time|all levels|freshers|first.?year/i.test(all)) { s += 4; why.push("beginner-friendly"); }
   if (e.kind === "hackathon") s += 3;
+  const big = bigOf(e);
+  if (big) { s += 10; why.push(`big name: ${big}, worth having on your CV`); }
 
   // Real prizes help; tokens, goodies and "certificates for all" don't count as prizes.
   const cash = e._cash || 0;
@@ -147,11 +174,12 @@ function score(e) {
     else if (d >= 7 && d <= 45) s += 1; // enough time to prepare
   }
   // Soft ceilings instead of a flat cut-off, so events below them keep their order.
-  if (e.region === "online" && s > 58) s = 58 + (s - 58) * 0.35; // easy to join but plentiful: keep them under nearby picks
-  if (e.region === "india" && s > 44) s = 44 + (s - 44) * 0.35; // far away: only big or very relevant ones are worth the trip
+  const onCap = big ? 64 : 58, farCap = big ? 56 : 44;
+  if (e.region === "online" && s > onCap) s = onCap + (s - onCap) * 0.35; // easy to join but plentiful: keep them under nearby picks
+  if (e.region === "india" && s > farCap) s = farCap + (s - farCap) * 0.35; // far away: only big or very relevant ones are worth the trip
   s = Math.max(5, Math.min(75, Math.round(s))); // auto scores stay at or below 75 so checked picks rank above them
   const parts = [why.length ? `Good: ${why.join(", ")}` : "", against.length ? `Against: ${against.join(", ")}` : ""].filter(Boolean);
-  return { fit: s, fitReason: `Auto-scored. ${parts.join(". ")}. Details come straight from the listing and haven't been checked.` };
+  return { fit: s, big: big || undefined, fitReason: `Auto-scored. ${parts.join(". ")}. Details come straight from the listing and haven't been checked.` };
 }
 
 const regionFor = ({ online, state, city, text, country }) => {

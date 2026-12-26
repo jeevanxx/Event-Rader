@@ -1,6 +1,6 @@
 {
   "lastRun": "26 Dec 2026",
-  "added": 30,
+  "added": 33,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -8594,6 +8594,111 @@
       "fitReason": "Auto-scored. Good: in your state or next door. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "gsoc-2027",
+      "title": "Google Summer of Code 2027: paid open-source work with a mentor",
+      "kind": "program",
+      "start": "2027-03-15",
+      "end": "2027-03-30",
+      "deadline": "2027-03-30",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Google (Open Source Programs Office)",
+      "cost": "Free",
+      "team": "Individual",
+      "eligibility": "Beginners to open source can apply; check the GSoC programme rules and FAQ for age and other requirements",
+      "prizes": "A stipend from Google for completed projects (amount depends on country; see the official site)",
+      "theme": "Open-source software, any area",
+      "summary": "You spend about three months from May coding on a real open-source project with a mentor. Contributor applications run 15–30 March 2027; organisations are chosen 18 Jan–2 Feb, and the accepted list comes out before March.",
+      "bring": "Start now: pick 2–3 organisations once the list is out, make small contributions to their code, then write your proposal in March.",
+      "url": "https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html",
+      "sources": [
+        {
+          "title": "Google Open Source Blog: GSoC 2027 is here",
+          "url": "https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html"
+        },
+        {
+          "title": "GSoC timeline",
+          "url": "https://developers.google.com/open-source/gsoc/timeline"
+        }
+      ],
+      "warning": "The stipend amount and exact accepted-organisation date weren't on the page I checked; see the official timeline.",
+      "verifiedAt": "26 Dec 2026",
+      "fit": 76,
+      "big": "Google Summer of Code",
+      "fitReason": "One of the best things a CS student can put on a CV, it's paid, online and free to apply, and first-years do get selected. But it's competitive, and you need to start contributing to a project well before March.",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "imagine-cup-2027",
+      "title": "Microsoft Imagine Cup 2027: global student startup competition",
+      "kind": "competition",
+      "deadline": "2027-02-28",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online, final in person",
+      "venue": "Online",
+      "organizer": "Microsoft",
+      "cost": "No entry fee stated",
+      "team": "Up to 4",
+      "eligibility": "Students with a software startup idea; every team member registers on the Imagine Cup site",
+      "prizes": "Up to $250,000 and Azure credits; a Student prize of $25,000 and $250,000 in Azure credits",
+      "perks": "Up to $5,000 in Azure credits after registering, plus mentoring",
+      "theme": "Software startups using Microsoft AI",
+      "summary": "Submit a software startup idea by 28 February 2027. Expert review is 1–12 March, recorded interviews 16–31 March, final judging in April and the World Championship in May–June.",
+      "url": "https://imaginecup.microsoft.com/en-us/category/34",
+      "sources": [
+        {
+          "title": "Imagine Cup 2027",
+          "url": "https://imaginecup.microsoft.com/en-us/category/34"
+        },
+        {
+          "title": "Opportunities for Africans (dates and prizes)",
+          "url": "https://www.opportunitiesforafricans.com/the-microsoft-imagine-cup-student-startup-competition-2027/"
+        }
+      ],
+      "warning": "One listing says entrants must be a registered startup founded on or after 2 Nov 2024 and aged 18+. Check the official rules for the Student category before you start.",
+      "verifiedAt": "26 Dec 2026",
+      "fit": 58,
+      "big": "Microsoft Imagine Cup",
+      "fitReason": "Microsoft's flagship student competition, online and free, and fits your startup goals. But it's global and very competitive, and the rules may need a registered company.",
+      "isNew": true,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "techkriti-27",
+      "title": "Techkriti '27: IIT Kanpur's tech fest",
+      "kind": "fest",
+      "start": "2027-01-28",
+      "end": "2027-01-31",
+      "city": "Kanpur",
+      "region": "india",
+      "mode": "In person",
+      "venue": "IIT Kanpur",
+      "address": "IIT Kanpur, Kanpur, Uttar Pradesh",
+      "organizer": "IIT Kanpur",
+      "cost": "Paid (amount on the fest's payment portal)",
+      "eligibility": "Students from India and abroad",
+      "theme": "Competitions, hackathons and workshops; the 2027 list isn't out yet",
+      "summary": "Four-day tech fest at IIT Kanpur, 28–31 January 2027. Past editions had robotics, coding, fintech and hackathon events plus AI, ethical-hacking and IoT workshops.",
+      "url": "https://techkriti.org",
+      "sources": [
+        {
+          "title": "IIT Kanpur: registrations open for Techkriti '27",
+          "url": "https://www.iitk.ac.in/registrations-open-for-techkriti-27"
+        }
+      ],
+      "warning": "Fees and the 2027 event list aren't published yet. Kanpur is about 2,500 km away.",
+      "verifiedAt": "26 Dec 2026",
+      "fit": 38,
+      "big": "IIT Kanpur's Techkriti",
+      "fitReason": "A big IIT fest that looks good on a CV. But it's paid, about 2,500 km away, and this year's events aren't announced yet.",
       "isNew": true,
       "added": "2026-12-26"
     }
