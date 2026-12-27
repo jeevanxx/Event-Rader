@@ -6345,7 +6345,7 @@
     },
     {
       "id": "auto-unstop-1889873",
-      "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
+      "title": "SSOJet Hackathon India 2027: build a B2B SaaS app",
       "kind": "hackathon",
       "end": "2027-02-28",
       "deadline": "2027-02-21",
@@ -6353,12 +6353,12 @@
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "SSOJET",
+      "organizer": "SSOJet",
       "cost": "Free",
       "team": "1–4",
       "eligibility": "All",
-      "prizes": "₹1,05,000 in cash prizes (total listed)",
-      "summary": "SSOJet Hackathon India 2027 is an online, free-to-enter hackathon for students, recent graduates and developers across India. Build a B2B SaaS application with secure enterprise sign-in using the official SSOJet SDK, and compete for cash prizes, certificates and a career…",
+      "prizes": "₹50,000, ₹25,000, ₹15,000, ₹10,000 and ₹5,000; top 50 get an interview call",
+      "summary": "Online, free hackathon for students and developers in India: build a B2B SaaS app that uses SSOJet's sign-in SDK. Register by 21 Feb; submissions until 28 Feb.",
       "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873",
       "sources": [
         {
@@ -6366,12 +6366,13 @@
           "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873"
         }
       ],
-      "fit": 67,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, ₹1 lakh+ in prizes, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
+      "fit": 64,
+      "fitReason": "Online, free, solo allowed, real cash prizes and a long window, and it fits your SaaS interest. But you must build on the company's own SDK, and the internship is in Jaipur.",
+      "auto": false,
       "verifiedAt": "27 Dec 2026",
       "isNew": true,
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "theme": "B2B SaaS apps with enterprise sign-in using the SSOJet SDK"
     },
     {
       "id": "auto-unstop-1872968",
@@ -7064,7 +7065,7 @@
     },
     {
       "id": "auto-unstop-1883713",
-      "title": "DataQuest 2027",
+      "title": "DataQuest 2027: online data science and AI hackathon (Megalith 2027, IIT Kharagpur)",
       "kind": "hackathon",
       "end": "2027-01-24",
       "deadline": "2027-01-02",
@@ -7072,11 +7073,11 @@
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Indian Institute of Technology (IIT), Kharagpur",
+      "organizer": "IIT Kharagpur, Megalith 2027",
       "cost": "Free",
       "team": "1–3",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-      "summary": "Step into the future, data warriors! Megalith 2027, IIT Kharagpur presents DataQuest 2027, an online data science and AI hackathon that challenges participants to design and build intelligent systems capable of reasoning over information and generating meaningful outputs.",
+      "summary": "Fully online data science and AI hackathon from IIT Kharagpur's Megalith fest. Register by 2 Jan; the contest runs until 24 Jan.",
       "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
       "sources": [
         {
@@ -7084,13 +7085,15 @@
           "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713"
         }
       ],
-      "fit": 71,
+      "fit": 64,
       "big": "an IIT",
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
+      "fitReason": "Online, free, solo allowed, and an IIT Kharagpur certificate on an AI theme. The prize amounts aren't listed.",
+      "auto": false,
       "verifiedAt": "27 Dec 2026",
       "isNew": true,
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "theme": "Applied AI, system design and machine learning: systems that reason over information",
+      "warning": "No prize amounts on the listing."
     },
     {
       "id": "auto-unstop-1845929",
@@ -7189,20 +7192,20 @@
     },
     {
       "id": "auto-unstop-1845850",
-      "title": "Code Clash",
-      "kind": "hackathon",
+      "title": "Code Clash: competitive programming contest (Elan & nVision, IIT Hyderabad)",
+      "kind": "competition",
       "end": "2027-01-10",
       "deadline": "2027-01-03",
       "city": "Online",
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Indian Institute of Technology (IIT), Hyderabad",
+      "organizer": "IIT Hyderabad, Elan & nVision fest",
       "cost": "Free",
-      "team": "1",
+      "team": "Individual",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹15,000 in cash prizes (total listed)",
-      "summary": "Code Clash is a premier competitive programming competition hosted at Elan & nVision, designed to challenge participants' analytical thinking and technical expertise.",
+      "prizes": "₹7,500, ₹5,000 and ₹2,500, plus fest passes",
+      "summary": "Solo competitive programming contest from IIT Hyderabad's Elan & nVision fest. Register by 3 Jan.",
       "url": "https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderabad-1845850",
       "sources": [
         {
@@ -7210,30 +7213,31 @@
           "url": "https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderabad-1845850"
         }
       ],
-      "fit": 69,
+      "fit": 52,
       "big": "an IIT",
-      "fitReason": "Auto-scored. Good: online, no travel, free, big name: an IIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
+      "fitReason": "Free, solo and an IIT certificate. But it's pure competitive programming (algorithm puzzles under time pressure), not building, and the prizes are small.",
+      "auto": false,
       "verifiedAt": "27 Dec 2026",
       "isNew": true,
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "theme": "Competitive programming (algorithms)"
     },
     {
       "id": "auto-unstop-1865172",
-      "title": "Data Blitz 2026",
-      "kind": "hackathon",
+      "title": "Data Blitz 2026: 7-day machine-learning challenge (GeekHaven, IIIT Allahabad)",
+      "kind": "competition",
       "end": "2027-01-11",
       "deadline": "2027-01-10",
       "city": "Online",
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "organizer": "GeekHaven AI/ML Wing, IIIT Allahabad (OpenCode 2026)",
       "cost": "Free",
       "team": "1–3",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹10,000 in cash prizes (total listed)",
-      "summary": "GeekHaven AI/ML Wing | IIIT Allahabad. DATA BLITZ is a 7-day Machine Learning challenge organized by the GeekHaven AI/ML Wing, IIIT Allahabad, as part of OpenCode 2026. Participants will work with a semi-synthetic dataset created specifically for this competition.",
+      "prizes": "₹5,000, ₹3,000 and ₹2,000",
+      "summary": "Online 7-day ML challenge on a dataset made for the contest, so it can't be looked up online. Propose an approach, build the model, then defend it. Register by 10 Jan.",
       "url": "https://unstop.com/hackathons/data-blitz-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1865172",
       "sources": [
         {
@@ -7241,13 +7245,14 @@
           "url": "https://unstop.com/hackathons/data-blitz-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1865172"
         }
       ],
-      "fit": 72,
+      "fit": 60,
       "big": "an IIIT",
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, big name: an IIIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
+      "fitReason": "Online, free, solo allowed, and an IIIT certificate. Small prizes, and it needs real machine-learning skills, not just app building.",
+      "auto": false,
       "verifiedAt": "27 Dec 2026",
       "isNew": true,
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "theme": "Machine learning on a semi-synthetic dataset"
     },
     {
       "id": "auto-unstop-1863695",
