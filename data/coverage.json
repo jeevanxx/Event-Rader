@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "sections": {
   "A": {
    "checked": true,
@@ -38,5 +38,5 @@
    "found": 0
   }
  },
- "notes": "Light day: reviewed the 4 highest-scoring new auto-found events (Data Blitz, DataQuest, SSOJet, Code Clash). The automatic check added 52 events overnight, including India Hackathons again after its fix. No wide searches today."
+ "notes": "Light day: reviewed 4 auto-found events; kept Clone Hackathon and First Orbit, removed Zenithon 2.0 (Panimalar students only) and AI Beyond the Obvious (a career talk series). No wide searches."
 }

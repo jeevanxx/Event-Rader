@@ -1,6 +1,6 @@
 {
-  "lastRun": "27 Dec 2026",
-  "added": 9,
+  "lastRun": "28 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -3587,7 +3587,7 @@
     },
     {
       "id": "auto-unstop-1856637",
-      "title": "First Orbit — Build using Kepler",
+      "title": "First Orbit: build any app with Kepler and your own AI coding tool (AiChargeLabs, online)",
       "kind": "hackathon",
       "end": "2026-12-29",
       "deadline": "2026-12-29",
@@ -3595,12 +3595,12 @@
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "AI Charge labs",
+      "organizer": "AiChargeLabs (makers of Kepler)",
       "cost": "Free",
       "team": "1–4",
       "eligibility": "All",
-      "prizes": "₹30,000 in cash prizes (total listed)",
-      "summary": "First Orbit — Build Using Kepler. First Orbit is a national online hackathon by AiChargeLabs, the team behind Kepler. Build any app with Kepler, bring your own AI model, share what you made, and compete for the prizes.",
+      "prizes": "₹20,000 and ₹10,000",
+      "summary": "National online hackathon: install Kepler on your laptop, use it with the AI coding tool you already have, build any app and share it. No model credits are given. Closes 29 Dec.",
       "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
       "sources": [
         {
@@ -3608,12 +3608,13 @@
           "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, decent cash prizes, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "26 Dec 2026",
+      "fit": 60,
+      "fitReason": "Online, free, any app, and it works with Claude Code, which you already use. But it closes tomorrow, the prizes are modest, and it's partly a promotion for their tool.",
+      "auto": false,
+      "verifiedAt": "28 Dec 2026",
       "isNew": false,
-      "added": "2026-12-12"
+      "added": "2026-12-12",
+      "theme": "Any app, built with Kepler driving your AI coding tool (Claude Code, Codex, Gemini CLI and others)"
     },
     {
       "id": "auto-luma-evt-YXl6iZL1Vq6pub5",
@@ -5828,7 +5829,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to Navi Mumbai. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "27 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-24"
     },
     {
@@ -5858,7 +5859,7 @@
       "fitReason": "Free, online, teams of 1–3 and a long window (register by 14 Feb). But it's run by a fintech company mainly to hire interns, several tracks are non-technical, and the 'win to get hired' internship is in Mumbai.",
       "auto": false,
       "verifiedAt": "25 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-24",
       "theme": "Six tracks, technical and non-technical (finance, business and tech)",
       "warning": "The ₹30 lakh in the title is internship stipends spread across winners, not prize money. Unstop lists ₹5 lakh in cash prizes."
@@ -5890,7 +5891,7 @@
       "fitReason": "Free and run by a GDG, but the final is a 24-hour in-person hackathon in Ujjain, Madhya Pradesh, about 2,000 km away.",
       "auto": false,
       "verifiedAt": "25 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-24"
     },
     {
@@ -5919,7 +5920,7 @@
       "fitReason": "Free, online and short, on a useful topic. But it's a company's training session, likely a lead-in to their paid course, not a hackathon or a hands-on build.",
       "auto": false,
       "verifiedAt": "25 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-24",
       "start": "2027-01-02",
       "warning": "The listing says the session is on '2 January 2026', which is in the past; it's almost certainly 2 January 2027 (registration closes 30 Dec 2026). Check on the page."
@@ -5952,7 +5953,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to Navi Mumbai. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "27 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-24"
     },
     {
@@ -5978,7 +5979,7 @@
       "fitReason": "Auto-scored. Good: in your state or next door, free. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "27 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-24"
     },
     {
@@ -6005,7 +6006,7 @@
       "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "27 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-24"
     },
     {
@@ -6032,7 +6033,7 @@
       "fitReason": "Auto-scored: in your state or next door. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "26 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-24"
     },
     {
@@ -6584,7 +6585,7 @@
     },
     {
       "id": "auto-unstop-1838869",
-      "title": "Clone Hackathon",
+      "title": "Clone Hackathon: rebuild a real app from scratch (haX.baby, online)",
       "kind": "hackathon",
       "end": "2027-01-06",
       "deadline": "2026-12-30",
@@ -6592,12 +6593,12 @@
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "haX baby",
+      "organizer": "haX.baby",
       "cost": "Free",
       "team": "1–3",
       "eligibility": "All",
-      "prizes": "₹1,80,000 in cash prizes (total listed)",
-      "summary": "Build the Exact Software Replica - Official Website. Hosted by haX.baby | Online, Worldwide | Solo or Teams (1–3 Builders). Most hackathons ask you to invent a pitch deck.",
+      "prizes": "₹80,000, ₹50,000, ₹30,000, ₹15,000 and ₹5,000",
+      "summary": "Online, worldwide. You're given one existing app and rebuild it cleanly: matching UI, working workflows, saved state and keyboard shortcuts. Two rounds; register by 30 Dec, building runs until 6 Jan.",
       "url": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
       "sources": [
         {
@@ -6606,11 +6607,12 @@
         }
       ],
       "fit": 66,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, ₹1 lakh+ in prizes, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "27 Dec 2026",
+      "fitReason": "Online, free, solo allowed, big cash prizes, and it rewards exactly the building skills you use with Claude Code. But registration closes in 2 days and you need to join their WhatsApp and Discord.",
+      "auto": false,
+      "verifiedAt": "28 Dec 2026",
       "isNew": true,
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "theme": "Product engineering: rebuild one real software app, pixel-accurate with working features"
     },
     {
       "id": "auto-unstop-1836681",
@@ -7752,37 +7754,6 @@
       "added": "2026-12-27"
     },
     {
-      "id": "auto-unstop-1891302",
-      "title": "Zenithon 2.0 – Zenith of Hacks Burst of Ideas",
-      "kind": "hackathon",
-      "end": "2027-02-05",
-      "deadline": "2027-01-08",
-      "city": "Chennai",
-      "region": "tamilnadu",
-      "mode": "In person",
-      "venue": "Panimalar Engineering College ",
-      "address": "Chennai, Tamil Nadu",
-      "organizer": "Panimalar Engineering College (PEC), Chennai",
-      "cost": "Free",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Undergraduate",
-      "prizes": "₹18,000 in cash prizes (total listed)",
-      "summary": "Organised by the Department of Information Technology, Panimalar Engineering College, Chennai, in collaboration with Neotech Medical Systems Pvt Ltd.",
-      "url": "https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302"
-        }
-      ],
-      "fit": 63,
-      "fitReason": "Auto-scored. Good: in your state or next door, free, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "27 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-27"
-    },
-    {
       "id": "auto-unstop-1833609",
       "title": "Genisys - World's Largest Agentic AI Hackathon",
       "kind": "hackathon",
@@ -7838,35 +7809,6 @@
       ],
       "fit": 63,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "27 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-27"
-    },
-    {
-      "id": "auto-unstop-1892461",
-      "title": "AI Beyond the Obvious | Track 02 - Healthcare and Cybersecurity",
-      "kind": "workshop",
-      "end": "2027-01-09",
-      "deadline": "2027-01-09",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "v18hub",
-      "cost": "Free",
-      "team": "1",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "summary": "AI is much more than chatbots, content generation and coding assistants. Some of its most impactful applications are in healthcare and cybersecurity, where accuracy, reliability and security have real-world consequences.",
-      "url": "https://unstop.com/workshops-webinars/ai-beyond-the-obvious-track-02-healthcare-and-cybersecurity-v18hub-1892461",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/workshops-webinars/ai-beyond-the-obvious-track-02-healthcare-and-cybersecurity-v18hub-1892461"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "27 Dec 2026",
       "isNew": true,
@@ -8002,6 +7944,8 @@
     "auto-unstop-1888478",
     "auto-unstop-1888814",
     "auto-unstop-1840003",
-    "auto-unstop-1886159"
+    "auto-unstop-1886159",
+    "auto-unstop-1891302",
+    "auto-unstop-1892461"
   ]
 }
