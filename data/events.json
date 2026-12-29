@@ -1,6 +1,6 @@
 {
-  "lastRun": "28 Dec 2026",
-  "added": 23,
+  "lastRun": "29 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -2717,7 +2717,7 @@
     },
     {
       "id": "auto-unstop-1836493",
-      "title": "Cloud Computing Workshop",
+      "title": "Cloud Computing Workshop (Shaastra 2027, IIT Madras)",
       "kind": "workshop",
       "end": "2027-01-02",
       "deadline": "2027-01-01",
@@ -2725,12 +2725,12 @@
       "region": "tamilnadu",
       "mode": "In person",
       "venue": "IIT Madras",
-      "address": "Chennai, Tamil Nadu",
-      "organizer": "Indian Institute of Technology (IIT), Madras",
+      "address": "IIT Madras, Chennai",
+      "organizer": "IIT Madras, Shaastra 2027",
       "cost": "Paid (amount on the listing)",
-      "team": "1",
+      "team": "Individual",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "Welcome to Shaastra.The annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants.",
+      "summary": "In-person Shaastra workshop at IIT Madras with a certificate, around 2 Jan. Register by 1 Jan.",
       "url": "https://unstop.com/workshops-webinars/cloud-computing-workshop-shaastra-2027-iit-madras-1836493",
       "sources": [
         {
@@ -2738,13 +2738,15 @@
           "url": "https://unstop.com/workshops-webinars/cloud-computing-workshop-shaastra-2027-iit-madras-1836493"
         }
       ],
-      "fit": 69,
-      "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "28 Dec 2026",
+      "fit": 50,
+      "fitReason": "An IIT Madras certificate and beginner-friendly. But it's in Chennai (about 700 km), and the fee isn't shown.",
+      "auto": false,
+      "verifiedAt": "29 Dec 2026",
       "isNew": false,
       "added": "2026-12-07",
-      "big": "an IIT"
+      "big": "IIT Madras's Shaastra",
+      "theme": "Cloud computing for beginners and experienced participants",
+      "warning": "The fee isn't shown on Unstop; Shaastra workshops are often paid. Check before registering."
     },
     {
       "id": "hackindia-chennai-overdrive-2027",
@@ -5063,7 +5065,7 @@
     },
     {
       "id": "auto-unstop-1870928",
-      "title": "JoyStix DTU Winter 2026 Game Jam",
+      "title": "JoyStix Winter Game Jam 2026 (DTU, online)",
       "kind": "hackathon",
       "end": "2027-01-05",
       "deadline": "2026-12-31",
@@ -5071,12 +5073,12 @@
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Delhi Technological University (DTU), New Delhi",
+      "organizer": "JoyStix, Delhi Technological University's game development society",
       "cost": "Free",
       "team": "1–5",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹5,000 in cash prizes (total listed)",
-      "summary": "Presented by JoyStix (DTU's Video Game Development Society) - a week-long online game development challenge open to students and indie developers across India.",
+      "prizes": "₹5,000 top prize",
+      "summary": "Week-long online game jam open to students and indie developers across India. Build a complete game on the theme announced at the start. Runs until 5 Jan.",
       "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
       "sources": [
         {
@@ -5084,12 +5086,13 @@
           "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "25 Dec 2026",
+      "fit": 55,
+      "fitReason": "Free, online, solo allowed, and a fun fit with your Unreal Engine game. Small prize, and a week of game-making during college.",
+      "auto": false,
+      "verifiedAt": "29 Dec 2026",
       "isNew": false,
-      "added": "2026-12-21"
+      "added": "2026-12-21",
+      "theme": "Game development; the theme is revealed when the jam starts"
     },
     {
       "id": "auto-luma-evt-4Tw0tnblzRJ0GGN",
@@ -5675,7 +5678,7 @@
       "verifiedAt": "25 Dec 2026",
       "fit": 48,
       "fitReason": "Free, AI tracks, and Tamil Nadu, but Mailam is about 650 km from Nagercoil and the prizes are tokens, not cash.",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25"
     },
     {
@@ -5704,7 +5707,7 @@
       "fitReason": "Free, online, solo allowed, and an easy idea-first round 1. Small prize, run by a company.",
       "auto": false,
       "verifiedAt": "26 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25",
       "prizes": "₹20,000 prize pool and paid internships for the top three; everyone gets a free domain and $500 of Adaption credits"
     },
@@ -5735,7 +5738,7 @@
       "fitReason": "Online first round, big prizes. Only worth it if you or teammates do cybersecurity, and the final means travelling to Chennai.",
       "auto": false,
       "verifiedAt": "26 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25",
       "theme": "Cybersecurity: web exploitation, reverse engineering, forensics, binary exploitation"
     },
@@ -5767,7 +5770,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIIT, worth having on your CV, decent cash prizes. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "28 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25",
       "big": "an IIIT"
     },
@@ -5799,7 +5802,7 @@
       "fitReason": "Auto-scored. Good: in your state or next door, decent cash prizes. Against: ₹150 fee in the details. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "28 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25"
     },
     {
@@ -5830,7 +5833,7 @@
       "fitReason": "Big prizes and an AI track, in Tamil Nadu. But Chennai is about 700 km away and you need a team of at least 3.",
       "auto": false,
       "verifiedAt": "26 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25",
       "theme": "Tracks include AI and intelligent systems, and healthcare and medtech",
       "warning": "Registration only counts if you also register on the Titanium 2027 website (titaniumfest.com), not just Unstop. The hackathon's exact date isn't on the listing."
@@ -5861,7 +5864,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: a talk or webinar, not hands-on. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "28 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25"
     },
     {
@@ -5890,7 +5893,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "28 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25"
     },
     {
@@ -5917,7 +5920,7 @@
       "fitReason": "Auto-scored. Good: free. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "28 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25"
     },
     {
@@ -5948,7 +5951,7 @@
       "fitReason": "Free, in Tamil Nadu, on agentic AI for cybercrime, and the last edition paid ₹1 lakh to the winner. But it's only listed on Eventopia so far, with no venue or registration deadline.",
       "auto": false,
       "verifiedAt": "26 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-25",
       "organizer": "Cyber Crime Wing, Tamil Nadu Police",
       "warning": "Only on Eventopia so far; no official page or deadline found. The previous edition (Feb 2025) took abstracts first and was held at the DGP office, Chennai, with ₹1 lakh, ₹75,000 and ₹50,000 prizes. Check before planning travel."
@@ -7606,7 +7609,7 @@
     },
     {
       "id": "auto-unstop-1891199",
-      "title": "Bengaluru Hacks 2027",
+      "title": "Bengaluru Hacks 2027: online hackathon (DotRepo)",
       "kind": "hackathon",
       "end": "2027-02-28",
       "deadline": "2027-01-17",
@@ -7618,8 +7621,8 @@
       "cost": "Free",
       "team": "1–4",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹60,000 in cash prizes (total listed)",
-      "summary": "From Artificial Intelligence and Agentic AI to Vibe Coding, Web Development, and Open Innovation, participants have the freedom to explore ideas, experiment with emerging technologies, and transform their vision into functional products.",
+      "prizes": "₹30,000, ₹20,000 and ₹10,000",
+      "summary": "Online hackathon despite the name, with tracks from agentic AI to vibe coding and web apps. Register by 17 Jan; building runs until 28 Feb.",
       "url": "https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199",
       "sources": [
         {
@@ -7627,12 +7630,13 @@
           "url": "https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199"
         }
       ],
-      "fit": 65,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, decent cash prizes, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "28 Dec 2026",
+      "fit": 62,
+      "fitReason": "Online, free, solo allowed, tracks that match what you build, and a long window. Run by a small company, modest prizes.",
+      "auto": false,
+      "verifiedAt": "29 Dec 2026",
       "isNew": true,
-      "added": "2026-12-28"
+      "added": "2026-12-28",
+      "theme": "AI and ML, generative and agentic AI, vibe coding, web and mobile, open innovation"
     },
     {
       "id": "auto-unstop-1883353",
@@ -7847,7 +7851,7 @@
     },
     {
       "id": "auto-unstop-1811349",
-      "title": "OpenCode 2026",
+      "title": "OpenCode '26: month-long open-source hackathon (GeekHaven, IIIT Allahabad)",
       "kind": "hackathon",
       "end": "2027-01-16",
       "deadline": "2027-01-16",
@@ -7855,12 +7859,12 @@
       "region": "online",
       "mode": "Online",
       "venue": "Online",
-      "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "organizer": "GeekHaven, IIIT Allahabad",
       "cost": "Free",
-      "team": "1",
+      "team": "Individual",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹80,000 in cash prizes (total listed)",
-      "summary": "OpenCode '26 – Events & Prize Details. Get ready for a month filled with technology, creativity, gaming, competition, and exciting opportunities!",
+      "prizes": "₹30,000 and ₹20,000 listed, plus other awards",
+      "summary": "Online, month-long open-source contest: you make contributions to real projects and earn points. Runs until 16 Jan 2027; you can still join.",
       "url": "https://unstop.com/hackathons/opencode-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1811349",
       "sources": [
         {
@@ -7868,13 +7872,14 @@
           "url": "https://unstop.com/hackathons/opencode-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1811349"
         }
       ],
-      "fit": 71,
+      "fit": 70,
       "big": "an IIIT",
-      "fitReason": "Auto-scored. Good: online, no travel, free, beginner-friendly, big name: an IIIT, worth having on your CV, decent cash prizes, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "28 Dec 2026",
+      "fitReason": "Free, online, solo, and the best warm-up for Google Summer of Code (real open-source contributions on your GitHub). But it started on 15 Nov, so joining now leaves about 2.5 weeks.",
+      "auto": false,
+      "verifiedAt": "29 Dec 2026",
       "isNew": true,
-      "added": "2026-12-28"
+      "added": "2026-12-28",
+      "theme": "Open source: contribute to real projects"
     },
     {
       "id": "auto-unstop-1873998",
