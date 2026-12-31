@@ -1,6 +1,6 @@
 {
-  "lastRun": "30 Dec 2026",
-  "added": 12,
+  "lastRun": "31 Dec 2026",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -2460,37 +2460,6 @@
       "verifiedAt": "14 Dec 2026",
       "isNew": false,
       "added": "2026-12-07"
-    },
-    {
-      "id": "auto-unstop-1836034",
-      "title": "Essential Skills for Career Success in the AI Era - Get Hired for How You Think",
-      "kind": "workshop",
-      "end": "2027-01-03",
-      "deadline": "2027-01-03",
-      "city": "Chennai",
-      "region": "tamilnadu",
-      "mode": "In person",
-      "venue": "IIT Madras",
-      "address": "Chennai, Tamil Nadu",
-      "organizer": "Indian Institute of Technology (IIT), Madras",
-      "cost": "Paid (amount on the listing)",
-      "team": "1",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "Shaastra, IIT Madras: Essential Skills for Career Success in the AI Era - Get Hired for How You Think Workshop. Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back with a stellar lineup of topics.",
-      "url": "https://unstop.com/workshops-webinars/essential-skills-for-career-success-in-the-ai-era-get-hired-for-how-you-think-shaastra-2027-iit-madra-1836034",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/workshops-webinars/essential-skills-for-career-success-in-the-ai-era-get-hired-for-how-you-think-shaastra-2027-iit-madra-1836034"
-        }
-      ],
-      "fit": 69,
-      "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "30 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-07",
-      "big": "an IIT"
     },
     {
       "id": "auto-unstop-1836493",
@@ -6868,7 +6837,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Mumbai. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "30 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-27"
     },
     {
@@ -6897,7 +6866,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Against: registration closes very soon. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "30 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-27"
     },
     {
@@ -6924,7 +6893,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "30 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-27"
     },
     {
@@ -6951,7 +6920,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "30 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-27"
     },
     {
@@ -6977,7 +6946,7 @@
       "fitReason": "Auto-scored. Good: matches your AI/web/startup interests. Against: needs a Bengaluru trip, paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "30 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-27"
     },
     {
@@ -8261,7 +8230,7 @@
     },
     {
       "id": "auto-unstop-1901533",
-      "title": "Build with AI Hackahton",
+      "title": "Build with AI Hackathon: build and launch an agentic AI product in a day (Product Space, online)",
       "kind": "hackathon",
       "end": "2027-01-03",
       "deadline": "2027-01-03",
@@ -8273,8 +8242,8 @@
       "cost": "Free",
       "team": "1–2",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹1,00,000 in cash prizes (total listed)",
-      "summary": "Kickoff Session: 1st January (Friday), 2026. This is a hands-on, build-first hackathon created for individuals who want to launch a real AI product, not just present ideas or mockups. During this one day, participants will:.",
+      "prizes": "₹25,000, ₹15,000 and ₹10,000 listed",
+      "summary": "Online, build-first hackathon: kickoff session on 1 Jan, then build and launch a working agentic AI product. Register by 3 Jan.",
       "url": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533",
       "sources": [
         {
@@ -8282,16 +8251,18 @@
           "url": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533"
         }
       ],
-      "fit": 66,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, ₹1 lakh+ in prizes, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "30 Dec 2026",
+      "fit": 58,
+      "fitReason": "Free, online, solo allowed, real cash prizes, and it's about shipping a working AI product. But Product Space sells product-management courses, so expect a pitch, and the timing is very short.",
+      "auto": false,
+      "verifiedAt": "31 Dec 2026",
       "isNew": true,
-      "added": "2026-12-30"
+      "added": "2026-12-30",
+      "theme": "Agentic AI products, from problem to launch",
+      "warning": "The listing's kickoff line says '1st January (Friday), 2026'; 1 Jan 2027 is a Friday, so it's almost certainly 2027."
     },
     {
       "id": "auto-unstop-1901539",
-      "title": "Prompt to Prototype Hackathon",
+      "title": "Prompt to Prototype Hackathon: 3-day no-code AI build (Product Space, online)",
       "kind": "hackathon",
       "end": "2027-01-03",
       "deadline": "2027-01-03",
@@ -8303,7 +8274,7 @@
       "cost": "Free",
       "team": "1–2",
       "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "summary": "Why Join Agentic AI Hackathon? You will build Al Project in 3 Days - from Idea to Working Prototype! Learn & use Al tools end-to-end: ChatGPT, Figma Al, Notion Al, Framer, v0.dev, bolt.new & more.",
+      "summary": "Online, 3-day hackathon to go from an idea to a working AI prototype using no-code tools, with daily LinkedIn posting. Register by 3 Jan.",
       "url": "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539",
       "sources": [
         {
@@ -8311,12 +8282,13 @@
           "url": "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539"
         }
       ],
-      "fit": 64,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "30 Dec 2026",
+      "fit": 45,
+      "fitReason": "Free and online, but it's built around no-code tools and LinkedIn posting rather than real coding, and no prize amounts are listed.",
+      "auto": false,
+      "verifiedAt": "31 Dec 2026",
       "isNew": true,
-      "added": "2026-12-30"
+      "added": "2026-12-30",
+      "theme": "Building AI prototypes with no-code tools (ChatGPT, Figma AI, v0, bolt.new and others)"
     },
     {
       "id": "auto-unstop-1831394",
@@ -8561,6 +8533,7 @@
     "auto-unstop-1891302",
     "auto-unstop-1892461",
     "auto-unstop-1801661",
-    "auto-luma-evt-0ILpoQT4F3eXXW7"
+    "auto-luma-evt-0ILpoQT4F3eXXW7",
+    "auto-unstop-1836034"
   ]
 }
