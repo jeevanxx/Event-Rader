@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sources": {
     "Unstop": {
       "ok": true,
-      "found": 371
+      "found": 347
     },
     "Devfolio": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Luma": {
       "ok": true,
-      "found": 34
+      "found": 39
     },
     "Eventopia": {
       "ok": true,
@@ -27,14 +27,14 @@
     },
     "India Hackathons": {
       "ok": true,
-      "found": 43
+      "found": 44
     },
     "Joy University": {
       "ok": true,
       "found": 440
     }
   },
-  "added": 0,
-  "refreshed": 131,
-  "removed": 0
+  "added": 6,
+  "refreshed": 123,
+  "removed": 9
 }
