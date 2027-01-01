@@ -1,6 +1,6 @@
 {
   "lastRun": "1 Jan 2027",
-  "added": 0,
+  "added": 13,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -352,10 +352,10 @@
           "url": "https://unstop.com/workshops-webinars/iot-demonstration-using-raspberry-pi-iit-madras-1764985"
         }
       ],
-      "fit": 61,
-      "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "fit": 53,
+      "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid, registration closes very soon. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-05",
       "summary": "Welcome to Shaastra, the annual technical festival of IIT Madras! Shaastra workshops are back on the ground with its stellar lineup of topics. Our trainers are experts in their domains and are specially selected to guide both absolute beginners and experienced participants.",
@@ -446,7 +446,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: in your state or next door. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-05"
     },
@@ -684,38 +684,7 @@
       "fit": 66,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, ₹1 lakh+ in prizes, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
-      "isNew": false,
-      "added": "2026-11-08"
-    },
-    {
-      "id": "auto-unstop-1794479",
-      "title": "Inceptrix 3.0",
-      "kind": "hackathon",
-      "end": "2027-02-20",
-      "deadline": "2026-12-31",
-      "city": "Bangalore",
-      "region": "bangalore",
-      "mode": "In person",
-      "venue": "5th km, NH - 209,Jakkasandra Post, Bengaluru - Kanakapura Rd, Bengaluru, Karnataka, 562112",
-      "address": "Bangalore, Karnataka",
-      "organizer": "Faculty of Engineering and Technology, Jain Deemed to be University",
-      "cost": "Paid (amount on the listing)",
-      "team": "4–5",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "prizes": "₹2,50,000 in cash prizes (total listed)",
-      "summary": "INCEPTRIX 3.0 – Innovations Begin for a Better Nation. 19th–20th February 2027 | JAIN (Deemed-to-be-University), Bengaluru. INCEPTRIX 3.0 is the flagship innovation and technology hackathon organised by the Tech Council, Faculty of Engineering & Technology, JAIN…",
-      "url": "https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479"
-        }
-      ],
-      "fit": 29,
-      "fitReason": "Auto-scored. Good: ₹1 lakh+ in prizes. Against: needs a Bengaluru trip, ₹1,000 fee in the details, needs a team of at least 4, registration closes very soon. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-08"
     },
@@ -745,7 +714,7 @@
       "fit": 65,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, decent cash prizes, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-08"
     },
@@ -1134,7 +1103,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, ₹1 lakh+ in prizes. Against: a long trip to Mumbai, needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -1164,7 +1133,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Mumbai. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -1195,7 +1164,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes. Against: a long trip to Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -1226,7 +1195,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, ₹1 lakh+ in prizes. Against: a long trip to Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -1343,7 +1312,7 @@
       "fit": 52,
       "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -1451,7 +1420,7 @@
       "fit": 52,
       "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-22"
     },
@@ -1484,33 +1453,6 @@
       "added": "2026-11-22"
     },
     {
-      "id": "auto-india-hackathons-the-dawn-of-superintelligence-kaya-ai-grand-challenge-2026-11-30",
-      "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge",
-      "kind": "competition",
-      "start": "2026-11-30",
-      "end": "2026-12-17",
-      "city": "Mumbai",
-      "region": "india",
-      "mode": "In person",
-      "address": "Mumbai, Maharashtra, India, Mumbai, Maharashtra",
-      "organizer": "Kaya AI",
-      "cost": "Free",
-      "summary": "The Dawn of Superintelligence is the second edition of Kaya AI's India hackathon, open to students from IITs and colleges across India and to working professionals in separate Students and Professionals divisions, with teams of 2 to 4.",
-      "url": "https://indiahackathons.com/events/the-dawn-of-superintelligence-kaya-ai-grand-challenge",
-      "sources": [
-        {
-          "title": "India Hackathons",
-          "url": "https://indiahackathons.com/events/the-dawn-of-superintelligence-kaya-ai-grand-challenge"
-        }
-      ],
-      "fit": 48,
-      "fitReason": "Auto-scored: a long trip to Mumbai, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "28 Nov 2026",
-      "isNew": false,
-      "added": "2026-11-22"
-    },
-    {
       "id": "auto-unstop-1823379",
       "title": "Hack 2027",
       "kind": "hackathon",
@@ -1536,7 +1478,7 @@
       "fit": 61,
       "fitReason": "Auto-scored. Good: in your state or next door, free. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-23"
     },
@@ -1774,39 +1716,9 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to Mathura. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-11-29"
-    },
-    {
-      "id": "auto-unstop-1828645",
-      "title": "InteractUp Nexus National Hackathon",
-      "kind": "hackathon",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "InteractUp",
-      "cost": "Free",
-      "team": "1–3",
-      "eligibility": "All",
-      "prizes": "₹50,000 in cash prizes (total listed)",
-      "summary": "What if you could redesign the digital identity of a national-level youth organization? Welcome to the InteractUp National Hackathon, a multi-round competition where creativity meets technology and ideas transform into real digital experiences.",
-      "url": "https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645"
-        }
-      ],
-      "fit": 65,
-      "fitReason": "Auto-scored: online, no travel, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "10 Dec 2026",
-      "isNew": false,
-      "added": "2026-11-30"
     },
     {
       "id": "auto-unstop-1832179",
@@ -1834,7 +1746,7 @@
       "fit": 42,
       "fitReason": "Auto-scored. Good: in your state or next door. Against: ₹400 fee in the details, needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-01"
     },
@@ -1861,7 +1773,7 @@
       "fit": 60,
       "fitReason": "Auto-scored. Good: in your state or next door, free. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-01"
     },
@@ -1889,7 +1801,7 @@
       "fit": 53,
       "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-01"
     },
@@ -2191,7 +2103,7 @@
       "fit": 53,
       "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests. Against: ₹599 fee in the details. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-04",
       "warning": "Internshala lists it as 5–6 Feb 2027 at KPR Institute, Coimbatore, with a ₹599 per person fee and a 20 Jan deadline; Unstop shows 27 Jan."
@@ -2222,7 +2134,7 @@
       "fit": 38,
       "fitReason": "Auto-scored. Good: in your state or next door. Against: paid, needs a team of 3+, registration closes very soon. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-04"
     },
@@ -2312,7 +2224,7 @@
       "fit": 61,
       "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, big name: an IIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-05",
       "big": "an IIT"
@@ -2469,7 +2381,7 @@
       "fit": 49,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, ₹1 lakh+ in prizes, solo allowed. Against: a long trip to Mohali. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-08"
     },
@@ -2779,10 +2691,10 @@
           "url": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166"
         }
       ],
-      "fit": 59,
+      "fit": 58,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-10",
       "prizes": "₹15,000 in cash prizes (total listed)",
@@ -2814,7 +2726,7 @@
       "fit": 58,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-11",
       "prizes": "₹10,000 in cash prizes (total listed)",
@@ -3054,7 +2966,7 @@
       "fit": 58,
       "fitReason": "Auto-scored. Good: free, big name: an NIT, worth having on your CV, ₹1 lakh+ in prizes, solo allowed. Against: a long trip to Rourkela. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-13",
       "prizes": "₹6,00,000 in cash prizes (total listed)",
@@ -3092,32 +3004,6 @@
       "added": "2026-12-13",
       "start": "2027-02-13",
       "theme": "AI video storytelling: tell one community problem twice, as an emotional video and as a humorous one"
-    },
-    {
-      "id": "auto-luma-evt-fEdSIIgQNy6fqWB",
-      "title": "[Postponed] ByteBound | AI & the Mystery Coding Challenge",
-      "kind": "meetup",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "University Campus, Bengaluru, India",
-      "organizer": "Ansh Raj",
-      "cost": "Free",
-      "url": "https://luma.com/gcawftnm",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/gcawftnm"
-        }
-      ],
-      "fit": 58,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "17 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-13"
     },
     {
       "id": "auto-luma-evt-wEBHo4595kP49Wg",
@@ -3250,32 +3136,6 @@
       "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
       "auto": true,
       "verifiedAt": "19 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-14"
-    },
-    {
-      "id": "auto-luma-evt-DmHNoB257GXDAxE",
-      "title": "The Robotic Colloquium 2",
-      "kind": "meetup",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "NGR Layout, Bengaluru, India",
-      "organizer": "Jyoti Prabha",
-      "cost": "Free",
-      "url": "https://luma.com/5yg8s6bx",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/5yg8s6bx"
-        }
-      ],
-      "fit": 50,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "17 Dec 2026",
       "isNew": false,
       "added": "2026-12-14"
     },
@@ -3455,7 +3315,7 @@
       "fit": 53,
       "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-15"
     },
@@ -3491,7 +3351,7 @@
       "title": "Cloudathon",
       "kind": "hackathon",
       "end": "2027-01-28",
-      "deadline": "2027-01-08",
+      "deadline": "2027-01-17",
       "city": "Coimbatore",
       "region": "tamilnadu",
       "mode": "In person",
@@ -3513,7 +3373,7 @@
       "fit": 54,
       "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, decent cash prizes. Against: paid, needs a team of at least 5. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-16"
     },
@@ -3544,7 +3404,7 @@
       "fit": 50,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, beginner-friendly, ₹1 lakh+ in prizes. Against: a long trip to Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-16"
     },
@@ -3581,33 +3441,6 @@
       "start": "2027-01-03",
       "theme": "Pick one division: Web Development, Embedded Electronics, or 3D Product Design",
       "warning": "The organiser is a CAD training centre, not a college. The finale date isn't in the listing, and Unstop's registration close (3 Jan) differs from the description (4 Jan)."
-    },
-    {
-      "id": "auto-luma-evt-8hRNOLtv3XqKsp3",
-      "title": "Sarvam Guild : Document AI",
-      "kind": "meetup",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "Doopanahalli, Bengaluru, India",
-      "organizer": "Arnav Singla",
-      "cost": "Free",
-      "eligibility": "Registration needs the host's approval",
-      "url": "https://luma.com/ae5uvcxa",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/ae5uvcxa"
-        }
-      ],
-      "fit": 58,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "17 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-16"
     },
     {
       "id": "auto-luma-evt-CKonAHLCMp6UoZp",
@@ -3685,7 +3518,7 @@
       "fit": 57,
       "fitReason": "Auto-scored. Good: in your state or next door, free. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-16"
     },
@@ -3759,33 +3592,6 @@
       "warning": "Very selective: only 15 external teams get in."
     },
     {
-      "id": "auto-luma-evt-3XOv6u9m2B2ONq6",
-      "title": "Voice Agent Hackathon",
-      "kind": "hackathon",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "city": "Bengaluru",
-      "region": "bangalore",
-      "mode": "In person",
-      "address": "4th Block, Bengaluru, India",
-      "organizer": "Daksh",
-      "cost": "Free",
-      "eligibility": "Registration needs the host's approval",
-      "url": "https://luma.com/4kdbd79k",
-      "sources": [
-        {
-          "title": "Luma",
-          "url": "https://luma.com/4kdbd79k"
-        }
-      ],
-      "fit": 61,
-      "fitReason": "Auto-scored: needs a Bengaluru trip, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been reviewed.",
-      "auto": true,
-      "verifiedAt": "17 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-17"
-    },
-    {
       "id": "auto-knowafest-red-zone-ctf-2026-2026-12-28",
       "title": "RED ZONE CTF 2026",
       "kind": "hackathon",
@@ -3836,7 +3642,7 @@
       "fit": 53,
       "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-17"
     },
@@ -3864,7 +3670,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: in your state or next door. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-17"
     },
@@ -3954,7 +3760,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes. Against: a long trip to Mathura. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-18"
     },
@@ -3985,36 +3791,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, beginner-friendly, solo allowed. Against: a long trip to Bhopal. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-18"
-    },
-    {
-      "id": "auto-unstop-1870817",
-      "title": "Win a Google Pixel Phone! Ai Challenge",
-      "kind": "workshop",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "S. D. College of Engineering & Technology, Muzaffarnagar",
-      "cost": "Free",
-      "team": "1",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Fresher",
-      "summary": "Join us for an interactive learning experience with Google Gemini, where you'll explore AI-powered creativity and discover how tools like Nano Banana can help transform your imagination into something visual and meaningful.",
-      "url": "https://unstop.com/workshops-webinars/win-a-google-pixel-phone-ai-challenge-s-d-college-of-engineering-technology-muzaffarnagar-1870817",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/workshops-webinars/win-a-google-pixel-phone-ai-challenge-s-d-college-of-engineering-technology-muzaffarnagar-1870817"
-        }
-      ],
-      "fit": 62,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: registration closes very soon. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "30 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-18"
     },
@@ -4331,37 +4108,6 @@
       "added": "2026-12-20"
     },
     {
-      "id": "auto-unstop-1873445",
-      "title": "Startup Conclave 2027",
-      "kind": "conference",
-      "end": "2027-02-07",
-      "deadline": "2026-12-31",
-      "city": "Nagpur",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Visvesvaraya National Institute of Technology (VNIT), Nagpur",
-      "address": "Nagpur, Maharashtra",
-      "organizer": "Visvesvaraya National Institute of Technology (VNIT), Nagpur",
-      "cost": "Free",
-      "team": "1–5",
-      "eligibility": "All",
-      "summary": "Startup Conclave is the flagship startup pitching competition of Entrepreneurship Cell, VNIT Nagpur. Conducted as part of the annual E-Summit, Consortium'27. Central India's largest business plan and pitching platform.",
-      "url": "https://unstop.com/competitions/startup-conclave-2027-vnit-nagpur-1873445",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/competitions/startup-conclave-2027-vnit-nagpur-1873445"
-        }
-      ],
-      "fit": 52,
-      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an NIT, worth having on your CV, solo allowed. Against: a long trip to Nagpur, registration closes very soon. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "31 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-20",
-      "big": "an NIT"
-    },
-    {
       "id": "auto-luma-evt-LHiI4IzKlx3qVYy",
       "title": "Build Your First iPhone or Mac App with an AI Agent",
       "kind": "meetup",
@@ -4411,7 +4157,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Mumbai. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-20"
     },
@@ -4441,7 +4187,7 @@
       "fit": 60,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIIT, worth having on your CV, decent cash prizes, solo allowed. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-21",
       "prizes": "₹55,000 in cash prizes (total listed)",
@@ -4469,10 +4215,10 @@
           "url": "https://unstop.com/workshops-webinars/live-hands-on-tech-sprint-build-industry-grade-aiml-data-science-web-projects-get-certified-preplinc-1875580"
         }
       ],
-      "fit": 64,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Details come straight from the listing and haven't been checked.",
+      "fit": 62,
+      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: registration closes very soon. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-21"
     },
@@ -4498,7 +4244,7 @@
       "fit": 50,
       "fitReason": "Auto-scored. Good: free. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-21"
     },
@@ -4638,7 +4384,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Pune. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-21"
     },
@@ -4700,7 +4446,7 @@
       "fit": 71,
       "fitReason": "Auto-scored. Good: in your state or next door, free, big name: an IIIT, worth having on your CV. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-22",
       "big": "an IIIT"
@@ -4731,7 +4477,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to Patna. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-22"
     },
@@ -4784,7 +4530,7 @@
       "fit": 41,
       "fitReason": "Auto-scored. Against: needs a Bengaluru trip, paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-22"
     },
@@ -4845,10 +4591,10 @@
           "url": "https://unstop.com/workshops-webinars/code-kaizen-ai-driven-software-development-workshop-cum-competition-kpr-institute-of-engineering-and--1882387"
         }
       ],
-      "fit": 51,
+      "fit": 52,
       "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, solo allowed. Against: ₹100 fee in the details. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-23"
     },
@@ -4876,7 +4622,7 @@
       "fit": 53,
       "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-23"
     },
@@ -4903,7 +4649,7 @@
       "fit": 53,
       "fitReason": "Auto-scored. Good: free. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-23"
     },
@@ -4930,7 +4676,7 @@
       "fit": 58,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-23"
     },
@@ -5049,7 +4795,7 @@
       "fit": 60,
       "fitReason": "Auto-scored. Good: in your state or next door, free. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-24"
     },
@@ -5103,7 +4849,7 @@
       "fit": 49,
       "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-24"
     },
@@ -5228,7 +4974,7 @@
       "fit": 59,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIIT, worth having on your CV, decent cash prizes. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-25",
       "big": "an IIIT"
@@ -5260,7 +5006,7 @@
       "fit": 47,
       "fitReason": "Auto-scored. Good: in your state or next door, decent cash prizes. Against: ₹150 fee in the details. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-25"
     },
@@ -5322,7 +5068,7 @@
       "fit": 52,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: a talk or webinar, not hands-on. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-25"
     },
@@ -5351,7 +5097,7 @@
       "fit": 65,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-25"
     },
@@ -5471,7 +5217,7 @@
       "fit": 71,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26",
       "big": "an IIT"
@@ -5501,7 +5247,7 @@
       "fit": 52,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: a talk or webinar, not hands-on. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5528,7 +5274,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Mumbai. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5559,7 +5305,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes, solo allowed. Against: a long trip to Guntur. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5590,7 +5336,7 @@
       "fit": 58,
       "fitReason": "Auto-scored. Good: free, beginner-friendly, big name: an IIIT, worth having on your CV, decent cash prizes, solo allowed. Against: a long trip to Bhagalpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26",
       "big": "an IIIT"
@@ -5617,10 +5363,10 @@
           "url": "https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452"
         }
       ],
-      "fit": 66,
+      "fit": 65,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5650,7 +5396,7 @@
       "fit": 66,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, ₹1 lakh+ in prizes, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5712,7 +5458,7 @@
       "fit": 47,
       "fitReason": "Auto-scored. Good: free, beginner-friendly, decent cash prizes, solo allowed. Against: a long trip to Pune Division. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5743,7 +5489,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes. Against: a long trip to Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5774,7 +5520,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes. Against: a long trip to Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5805,7 +5551,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes, solo allowed. Against: a long trip to Gurgaon. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5834,7 +5580,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Against: a talk or webinar, not hands-on. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "28 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5863,7 +5609,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Against: a talk or webinar, not hands-on. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "28 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5890,7 +5636,7 @@
       "fit": 58,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5944,7 +5690,7 @@
       "fit": 49,
       "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5971,7 +5717,7 @@
       "fit": 49,
       "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -5999,7 +5745,7 @@
       "fit": 53,
       "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6027,7 +5773,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: in your state or next door. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6196,39 +5942,7 @@
       "big": "an NIT",
       "fitReason": "Auto-scored. Good: free, big name: an NIT, worth having on your CV. Against: a long trip to Durgapur. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1845922",
-      "title": "Blockchain Hackathon",
-      "kind": "hackathon",
-      "end": "2027-01-09",
-      "deadline": "2027-01-03",
-      "city": "Hyderabad",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Indian Institute Of Technology, Hyderabad",
-      "address": "Hyderabad, Telangana",
-      "organizer": "Indian Institute of Technology (IIT), Hyderabad",
-      "cost": "Paid (amount on the listing)",
-      "team": "1–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
-      "prizes": "₹20,000 in cash prizes (total listed)",
-      "summary": "Blockchain hackathon is designed for developers, innovators, and creators to explore the decentralized landscape. Participants will build functional decentralized applications (dApps) on specified blockchain protocols, contributing to the evolution of Web3 technologies.",
-      "url": "https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922"
-        }
-      ],
-      "fit": 51,
-      "big": "an IIT",
-      "fitReason": "Auto-scored. Good: matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Hyderabad, paid. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6323,38 +6037,7 @@
       "big": "an IIIT",
       "fitReason": "Auto-scored. Good: online, no travel, free, big name: an IIIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "auto-unstop-1764472",
-      "title": "Capture The Flag | TECHKRITI | IIT KANPUR",
-      "kind": "hackathon",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "city": "Kalyanpur",
-      "region": "india",
-      "mode": "In person",
-      "venue": "IIT Kanpur",
-      "address": "Kalyanpur, Uttar Pradesh",
-      "organizer": "Techkriti",
-      "cost": "Free",
-      "team": "1–2",
-      "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Fresher, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "Techkriti'27, IIT Kanpur, presents Capture the Flag (CTF) — a cybersecurity competition where participants solve practical security challenges in a simulated real-world environment.",
-      "url": "https://unstop.com/hackathons/capture-the-flag-techkriti27-techkriti-1764472",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/capture-the-flag-techkriti27-techkriti-1764472"
-        }
-      ],
-      "fit": 47,
-      "big": "IIT Kanpur's Techkriti",
-      "fitReason": "Auto-scored. Good: free, big name: IIT Kanpur's Techkriti, worth having on your CV, solo allowed. Against: a long trip to Kalyanpur, registration closes very soon. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6382,7 +6065,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Noida. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6410,7 +6093,7 @@
       "fit": 65,
       "fitReason": "Auto-scored. Good: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6438,7 +6121,7 @@
       "fit": 61,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6466,7 +6149,7 @@
       "fit": 61,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6494,7 +6177,7 @@
       "fit": 61,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6521,7 +6204,7 @@
       "fit": 52,
       "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-26"
     },
@@ -6555,7 +6238,7 @@
     },
     {
       "id": "auto-unstop-1892683",
-      "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cel,",
+      "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cell",
       "kind": "hackathon",
       "end": "2027-01-10",
       "deadline": "2027-01-10",
@@ -6580,36 +6263,7 @@
       "big": "an IIT",
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Mumbai. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-27"
-    },
-    {
-      "id": "auto-unstop-1892749",
-      "title": "Start your 2027 by building with AI",
-      "kind": "workshop",
-      "end": "2026-12-31",
-      "deadline": "2026-12-31",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "GoCrackIt",
-      "cost": "Free",
-      "team": "1",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
-      "summary": "Start Your 2027 by Building with AI. Make \"Building with AI\" your first resolution of 2027! AI is no longer just a tool to explore. It's an opportunity to rethink how we work, solve problems and create value.",
-      "url": "https://unstop.com/workshops-webinars/start-your-2027-by-building-with-ai-gocrackit-1892749",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/workshops-webinars/start-your-2027-by-building-with-ai-gocrackit-1892749"
-        }
-      ],
-      "fit": 60,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Against: registration closes very soon. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-27"
     },
@@ -6636,7 +6290,7 @@
       "fit": 58,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-27"
     },
@@ -6663,7 +6317,7 @@
       "fit": 58,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-27"
     },
@@ -6689,7 +6343,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: matches your AI/web/startup interests. Against: needs a Bengaluru trip, paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-27"
     },
@@ -6719,7 +6373,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to New Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -6750,7 +6404,7 @@
       "big": "an IIT",
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Dharwad. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -6781,7 +6435,7 @@
       "big": "an IIT",
       "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Dharwad. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -6812,7 +6466,7 @@
       "big": "an IIT",
       "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV. Against: a long trip to Dharwad, needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -6844,7 +6498,7 @@
       "big": "an IIT",
       "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV, decent cash prizes. Against: a long trip to Dharwad, needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -6875,38 +6529,7 @@
       "fit": 54,
       "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, ₹1 lakh+ in prizes. Against: ₹1,000 fee in the details. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
-      "isNew": false,
-      "added": "2026-12-28"
-    },
-    {
-      "id": "auto-unstop-1889920",
-      "title": "Craft N Code Gujarat",
-      "kind": "hackathon",
-      "end": "2027-02-06",
-      "deadline": "2026-12-31",
-      "city": "Online",
-      "region": "online",
-      "mode": "Online",
-      "venue": "Online",
-      "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "cost": "Paid (amount on the listing)",
-      "team": "2–4",
-      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
-      "prizes": "₹50,000 in cash prizes (total listed)",
-      "summary": "This State Round is exclusively for students studying in colleges across Gujarat. Please register only if your institution is located in Gujarat.",
-      "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920",
-      "sources": [
-        {
-          "title": "Unstop",
-          "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920"
-        }
-      ],
-      "fit": 64,
-      "big": "an IIIT",
-      "fitReason": "Auto-scored. Good: online, no travel, big name: an IIIT, worth having on your CV, decent cash prizes. Against: paid. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "28 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -6996,7 +6619,7 @@
       "fit": 64,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -7086,7 +6709,7 @@
       "big": "an IIIT",
       "fitReason": "Auto-scored. Good: online, no travel, big name: an IIIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -7117,7 +6740,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, ₹1 lakh+ in prizes. Against: a long trip to Pune, needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -7148,7 +6771,7 @@
       "big": "an IIT",
       "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -7209,7 +6832,7 @@
       "fit": 51,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: a talk or webinar, not hands-on. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -7240,7 +6863,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to New Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -7271,7 +6894,7 @@
       "fit": 57,
       "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, decent cash prizes, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -7352,7 +6975,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Hyderabad. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": false,
       "added": "2026-12-28"
     },
@@ -7413,7 +7036,7 @@
       "fit": 49,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: a long trip to Gurgaon. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7564,7 +7187,7 @@
       "fit": 64,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7622,7 +7245,7 @@
       "fit": 51,
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: a talk or webinar, not hands-on. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7683,7 +7306,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to New Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7710,7 +7333,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Mumbai. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7738,7 +7361,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: in your state or next door. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7766,7 +7389,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: in your state or next door. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7821,7 +7444,7 @@
       "fit": 53,
       "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7849,7 +7472,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Delhi Division. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7877,7 +7500,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Gurugram. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-29"
     },
@@ -7908,7 +7531,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, decent cash prizes, solo allowed. Against: a long trip to Indore. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-30"
     },
@@ -7938,7 +7561,7 @@
       "fit": 49,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: a long trip to South West Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-30"
     },
@@ -8057,7 +7680,7 @@
       "fit": 58,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-30"
     },
@@ -8083,7 +7706,7 @@
       "fit": 50,
       "fitReason": "Auto-scored. Good: free. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-30"
     },
@@ -8110,7 +7733,7 @@
       "fit": 57,
       "fitReason": "Auto-scored. Good: in your state or next door, free. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-30"
     },
@@ -8137,7 +7760,7 @@
       "fit": 65,
       "fitReason": "Auto-scored. Good: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-30"
     },
@@ -8164,7 +7787,7 @@
       "fit": 45,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Mumbai. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-30"
     },
@@ -8192,35 +7815,7 @@
       "fit": 46,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Gurugram. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
-      "isNew": true,
-      "added": "2026-12-30"
-    },
-    {
-      "id": "auto-india-hackathons-fishpossible-the-tinyfish-hackathon-2027-02-27",
-      "title": "FISHPOSSIBLE - The TinyFish Hackathon",
-      "kind": "hackathon",
-      "start": "2027-02-27",
-      "end": "2027-02-27",
-      "city": "Gurugram",
-      "region": "india",
-      "mode": "In person",
-      "venue": "Gurugram, India",
-      "address": "Gurugram, Haryana",
-      "organizer": "Krish Gaur",
-      "cost": "Free",
-      "summary": "A one-day in-person hackathon in Gurugram hosted by Krish Gaur and Vagisha Garg, where participants build with TinyFish. The event focuses on AI-powered web automation, intelligent agents and creative problem-solving, ending with teams showcasing their solutions.",
-      "url": "https://indiahackathons.com/events/fishpossible-the-tinyfish-hackathon",
-      "sources": [
-        {
-          "title": "India Hackathons",
-          "url": "https://indiahackathons.com/events/fishpossible-the-tinyfish-hackathon"
-        }
-      ],
-      "fit": 46,
-      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Gurugram. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-30"
     },
@@ -8282,7 +7877,7 @@
       "fit": 48,
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, decent cash prizes, solo allowed. Against: a long trip to Gurgaon. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-31"
     },
@@ -8370,7 +7965,7 @@
       "fit": 65,
       "fitReason": "Auto-scored. Good: in your state or next door, free, matches your AI/web/startup interests. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-31"
     },
@@ -8396,12 +7991,403 @@
       "fit": 57,
       "fitReason": "Auto-scored. Good: in your state or next door, free. Details come straight from the listing and haven't been checked.",
       "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
       "added": "2026-12-31"
+    },
+    {
+      "id": "auto-unstop-1880576",
+      "title": "ASTRAVA v2",
+      "kind": "hackathon",
+      "end": "2027-03-25",
+      "deadline": "2027-02-20",
+      "city": "Bangalore Urban",
+      "region": "bangalore",
+      "mode": "In person",
+      "venue": "Dr. Ambedkar Institute of Technology, Outer Ring Road, Near Gnana Bharathi, Naagarabhaavi, 560056",
+      "address": "Bangalore Urban, Karnataka",
+      "organizer": "Dr. Ambedkar Institute of Technology (Dr. AIT), Bangalore",
+      "cost": "Free",
+      "team": "2–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "prizes": "₹1,00,000 in cash prizes (total listed)",
+      "summary": "ASTRAVA v2 is a 24-hour national-level hackathon organized by the School of Computer Science and Engineering, Dr. Ambedkar Institute of Technology (Dr.",
+      "url": "https://unstop.com/hackathons/astrava-v2-dr-ambedkar-institute-of-technology-dr-ait-bangalore-1880576",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/astrava-v2-dr-ambedkar-institute-of-technology-dr-ait-bangalore-1880576"
+        }
+      ],
+      "fit": 58,
+      "fitReason": "Auto-scored. Good: free, ₹1 lakh+ in prizes. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1888883",
+      "title": "Hackathon-AI for Business Reinvention",
+      "kind": "hackathon",
+      "end": "2027-01-20",
+      "deadline": "2027-01-20",
+      "city": "Madurai",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "Thiagarajar School of Management",
+      "address": "Madurai, Tamil Nadu",
+      "organizer": "Thiagarajar School of Management (TSM), Tamil Nadu",
+      "cost": "Free",
+      "team": "2–3",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+      "prizes": "₹50,000 in cash prizes (total listed)",
+      "summary": "Registration Fees Per Member : Rs 500. The future of business belongs to those who dare to think differently. This event brings creative minds, business enthusiasts and technology-driven thinkers together to examine how Artificial Intelligence is reshaping industries.",
+      "url": "https://unstop.com/hackathons/hackathon-ai-for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hackathon-ai-for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883"
+        }
+      ],
+      "fit": 55,
+      "fitReason": "Auto-scored. Good: in your state or next door, matches your AI/web/startup interests, decent cash prizes. Against: ₹500 fee in the details. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1906840",
+      "title": "HACKATHON- BEYOND AI VERSE",
+      "kind": "hackathon",
+      "end": "2027-01-05",
+      "deadline": "2027-01-05",
+      "city": "Pune",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Dnyanvilas College of Engineering (DVCOE),Gat No. 76, Dudulgaon, Pimpri-Chinchwad, Pune, Maharashtra 412105",
+      "address": "Pune, Maharashtra",
+      "organizer": "Dnyanvilas College of Engineering, Pune",
+      "cost": "Free",
+      "team": "1–5",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "summary": "Register on time with accurate details, carry your college ID and nominate a team leader. Build the project during the hackathon on the selected theme, using your own work. Acknowledge external libraries, datasets and resources.",
+      "url": "https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840"
+        }
+      ],
+      "fit": 47,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to Pune. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1905339",
+      "title": "HackXelerate ’27 – National Level 24-Hour Hackathon",
+      "kind": "hackathon",
+      "end": "2027-02-03",
+      "deadline": "2027-01-20",
+      "city": "Coimbatore",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "  KPR Institute of Engineering and Technology",
+      "address": "Coimbatore, Tamil Nadu",
+      "organizer": "KPR Institution of Engineering and Technology",
+      "cost": "Free",
+      "team": "2–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "prizes": "₹40,000 in cash prizes (total listed)",
+      "summary": "HackXelerate '27 is the flagship annual hackathon organized by the Department of Computer Science and Business Systems at KPR Institute of Engineering and Technology, Coimbatore.",
+      "url": "https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339"
+        }
+      ],
+      "fit": 47,
+      "fitReason": "Auto-scored. Good: in your state or next door, decent cash prizes. Against: ₹600 fee in the details. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1862324",
+      "title": "Turbo Horizon 1.0",
+      "kind": "hackathon",
+      "end": "2027-01-02",
+      "deadline": "2027-01-02",
+      "city": "Coimbatore",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "KPR Institution of Engineering and Technology",
+      "address": "Coimbatore, Tamil Nadu",
+      "organizer": "KPR Institute of Engineering and Technology Coimbatore",
+      "cost": "Paid (amount on the listing)",
+      "team": "2–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "summary": "Ready to innovate, code, collaborate, and compete? Get your team together and turn your ideas into impactful solutions! Online Development: 18 hours - Work from anywhere, starting from your registration date.",
+      "url": "https://unstop.com/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324"
+        }
+      ],
+      "fit": 36,
+      "fitReason": "Auto-scored. Good: in your state or next door. Against: ₹300 fee in the details, registration closes very soon. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1905076",
+      "title": "Zenith",
+      "kind": "hackathon",
+      "end": "2027-01-13",
+      "deadline": "2027-01-13",
+      "city": "Khadki",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Army institute of technology Pune",
+      "address": "Khadki, Maharashtra",
+      "organizer": "Army Institute of Technology (AIT), Pune",
+      "cost": "Free",
+      "team": "2–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "summary": "Push your limits, transform ideas into innovation, and build solutions that make a difference. Vibe Coding Challenge | Build Real Software with AI.",
+      "url": "https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076"
+        }
+      ],
+      "fit": 47,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Khadki. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1907549",
+      "title": "Vibe Coding Hackathon 2027",
+      "kind": "hackathon",
+      "end": "2027-01-10",
+      "deadline": "2027-01-09",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "BuilderUnionLabs",
+      "cost": "Free",
+      "team": "1–2",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+      "prizes": "₹1,00,000 in cash prizes (total listed)",
+      "summary": "Vibe Coding Hackathon 2027 is a build challenge where you create a working app by prompting AI tools. Kickoff Call: Saturday, 9 January 2027, 11:00 AM IST (online). We will explain the problem statements, rules, submission process and judging, and answer questions.",
+      "url": "https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549"
+        }
+      ],
+      "fit": 67,
+      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, ₹1 lakh+ in prizes, solo allowed. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1903973",
+      "title": "Bharat Edge Builders 2027",
+      "kind": "hackathon",
+      "end": "2027-01-04",
+      "deadline": "2027-01-04",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "IITI Drishti CPS Foundation (IIT Indore)",
+      "cost": "Free",
+      "team": "1–4",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+      "summary": "An initiative by Armore in collaboration with IITI DRISHTI CPS Foundation at IIT Indore. Bharat Edge Builders 2027 is a nationwide AI challenge for UG, PG and PhD students across India aged 18 or over.",
+      "url": "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973"
+        }
+      ],
+      "fit": 71,
+      "big": "an IIT",
+      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1892403",
+      "title": "Flat Hack 605",
+      "kind": "hackathon",
+      "end": "2027-01-31",
+      "deadline": "2027-01-25",
+      "city": "Noida",
+      "region": "india",
+      "mode": "In person",
+      "venue": "Noida",
+      "address": "Noida, Uttar Pradesh",
+      "organizer": "Ceptra Labs",
+      "cost": "Free",
+      "team": "2",
+      "eligibility": "Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others",
+      "prizes": "₹80,000 in cash prizes (total listed)",
+      "summary": "Here are the updated dates for Flat Hack: January 30 to 31, 2027. It will run for 36 hours in Noida from 10:00 AM IST on January 30, 2027 to 10:00 PM IST on January 31, 2027. Applications close at 11:59 PM IST on January 25, 2027.",
+      "url": "https://unstop.com/hackathons/flat-hack-605-ceptra-labs-1892403",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/flat-hack-605-ceptra-labs-1892403"
+        }
+      ],
+      "fit": 48,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, decent cash prizes. Against: a long trip to Noida. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1868505",
+      "title": "Craft N Code IIT-M BS",
+      "kind": "hackathon",
+      "end": "2027-02-06",
+      "deadline": "2027-01-12",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "cost": "Paid (amount on the listing)",
+      "team": "1",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate",
+      "prizes": "₹50,000 in cash prizes (total listed)",
+      "summary": "Craft N Code – IIT Madras BS Qualifier. This Qualifier Round is exclusively for students enrolled in the IIT Madras BS Degree. Please register only if you are an active student of the IIT Madras BS Degree.",
+      "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505"
+        }
+      ],
+      "fit": 65,
+      "big": "an IIIT",
+      "fitReason": "Auto-scored. Good: online, no travel, big name: an IIIT, worth having on your CV, decent cash prizes, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-unstop-1845929",
+      "title": "Pulse Quest",
+      "kind": "hackathon",
+      "end": "2027-01-06",
+      "deadline": "2027-01-06",
+      "city": "Online",
+      "region": "online",
+      "mode": "Online",
+      "venue": "Online",
+      "organizer": "Indian Institute of Technology (IIT), Hyderabad",
+      "cost": "Paid (amount on the listing)",
+      "team": "1–3",
+      "eligibility": "Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others",
+      "prizes": "₹30,000 in cash prizes (total listed)",
+      "summary": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges, demonstrating their proficiency in data analysis, model building, and deployment.",
+      "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
+      "sources": [
+        {
+          "title": "Unstop",
+          "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929"
+        }
+      ],
+      "fit": 68,
+      "big": "an IIT",
+      "fitReason": "Auto-scored. Good: online, no travel, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, decent cash prizes, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-india-hackathons-gemini-audio-hack-2027-01-10",
+      "title": "Gemini Audio Hack",
+      "kind": "hackathon",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Bengaluru",
+      "region": "bangalore",
+      "mode": "In person",
+      "venue": "Bengaluru",
+      "address": "Bengaluru, Karnataka",
+      "organizer": "Nilay",
+      "cost": "Free",
+      "summary": "A one-day in-person hackathon in Bengaluru hosted with the Google Gemini team, focused on building AI applications with the latest Gemini audio models for India. Teams of up to four must apply and be approved to attend; space is limited.",
+      "url": "https://indiahackathons.com/events/gemini-audio-hack",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/gemini-audio-hack"
+        }
+      ],
+      "fit": 61,
+      "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auto-india-hackathons-hack-2027-2027-02-18",
+      "title": "HACK.2027",
+      "kind": "hackathon",
+      "start": "2027-02-18",
+      "end": "2027-02-19",
+      "city": "Chennai",
+      "region": "tamilnadu",
+      "mode": "In person",
+      "venue": "Saveetha University, Kanchipuram - Chennai Road, Chennai, Tamil Nadu, India",
+      "address": "Saveetha University, Kanchipuram - Chennai Road, Chennai, Tamil Nadu",
+      "organizer": "SIMATS Engineering (Saveetha School of Engineering)",
+      "summary": "HACK.2027 is a national-level 24-hour hackathon hosted by SIMATS Engineering (Saveetha School of Engineering), Chennai. An online idea and PPT screening shortlists 75 teams for the offline finale on February 18–19, 2027.",
+      "url": "https://indiahackathons.com/events/hack2027",
+      "sources": [
+        {
+          "title": "India Hackathons",
+          "url": "https://indiahackathons.com/events/hack2027"
+        }
+      ],
+      "fit": 52,
+      "fitReason": "Auto-scored. Good: in your state or next door. Details come straight from the listing and haven't been checked.",
+      "auto": true,
+      "verifiedAt": "1 Jan 2027",
+      "isNew": true,
+      "added": "2027-01-01"
     }
   ],
-  "lastAutoRun": "31 Dec 2026",
+  "lastAutoRun": "1 Jan 2027",
   "removed": [
     "auto-devfolio-startup-sengal-2026",
     "auto-eventopia-hacknsky-27-2027-01-21",
