@@ -1,6 +1,6 @@
 {
-  "lastRun": "31 Dec 2026",
-  "added": 6,
+  "lastRun": "1 Jan 2027",
+  "added": 0,
   "events": [
     {
       "id": "great-indian-hackathon-2026",
@@ -6720,7 +6720,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to New Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -6751,7 +6751,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Dharwad. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -6782,7 +6782,7 @@
       "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Dharwad. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -6813,7 +6813,7 @@
       "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV. Against: a long trip to Dharwad, needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -6845,7 +6845,7 @@
       "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV, decent cash prizes. Against: a long trip to Dharwad, needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -6876,7 +6876,7 @@
       "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, ₹1 lakh+ in prizes. Against: ₹1,000 fee in the details. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -6907,7 +6907,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, big name: an IIIT, worth having on your CV, decent cash prizes. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "28 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -6937,7 +6937,7 @@
       "fitReason": "Online, free, solo allowed, tracks that match what you build, and a long window. Run by a small company, modest prizes.",
       "auto": false,
       "verifiedAt": "29 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28",
       "theme": "AI and ML, generative and agentic AI, vibe coding, web and mobile, open innovation"
     },
@@ -6968,7 +6968,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, ₹1 lakh+ in prizes. Against: needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "30 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -6997,7 +6997,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7027,7 +7027,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, free, beginner-friendly, ₹1 lakh+ in prizes, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "30 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7056,7 +7056,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7087,7 +7087,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, big name: an IIIT, worth having on your CV, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7118,7 +7118,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, ₹1 lakh+ in prizes. Against: a long trip to Pune, needs a team of 3+. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7149,7 +7149,7 @@
       "fitReason": "Auto-scored. Good: free, big name: an IIT, worth having on your CV, solo allowed. Against: a long trip to Jodhpur. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7180,7 +7180,7 @@
       "fitReason": "Free, online, solo, and the best warm-up for Google Summer of Code (real open-source contributions on your GitHub). But it started on 15 Nov, so joining now leaves about 2.5 weeks.",
       "auto": false,
       "verifiedAt": "29 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28",
       "theme": "Open source: contribute to real projects"
     },
@@ -7210,7 +7210,7 @@
       "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, beginner-friendly, solo allowed. Against: a talk or webinar, not hands-on. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7241,7 +7241,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests, solo allowed. Against: a long trip to New Delhi. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7272,7 +7272,7 @@
       "fitReason": "Auto-scored. Good: in your state or next door, beginner-friendly, decent cash prizes, solo allowed. Against: paid. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7299,7 +7299,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "29 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7326,7 +7326,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: needs a Bengaluru trip. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "29 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -7353,7 +7353,7 @@
       "fitReason": "Auto-scored. Good: free, matches your AI/web/startup interests. Against: a long trip to Hyderabad. Details come straight from the listing and haven't been checked.",
       "auto": true,
       "verifiedAt": "31 Dec 2026",
-      "isNew": true,
+      "isNew": false,
       "added": "2026-12-28"
     },
     {
@@ -8226,7 +8226,7 @@
     },
     {
       "id": "auto-unstop-1870719",
-      "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
+      "title": "Project Zero 2027: 36-hour online hackathon (Code-A-Nova)",
       "kind": "hackathon",
       "end": "2027-02-15",
       "deadline": "2027-01-10",
@@ -8238,7 +8238,7 @@
       "cost": "Free",
       "team": "1–4",
       "eligibility": "All",
-      "summary": "From Zero to Startup — Imagine It. Welcome to Project Zero, an international 36-hour online hackathon designed for developers, designers, innovators, and problem-solvers. This is not just another traditional hackathon.",
+      "summary": "International 36-hour online hackathon with a game-like online space where teams take on missions and build a product. Register by 10 Jan; it finishes by 15 Feb.",
       "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719",
       "sources": [
         {
@@ -8246,12 +8246,14 @@
           "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719"
         }
       ],
-      "fit": 64,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "fit": 50,
+      "fitReason": "Free, online and solo allowed, but run by a small group with no prizes listed.",
+      "auto": false,
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "theme": "From idea to startup; a game-style online environment with missions",
+      "warning": "No prizes are listed on Unstop."
     },
     {
       "id": "auto-unstop-1865683",
@@ -8317,7 +8319,7 @@
     },
     {
       "id": "auto-unstop-1856898",
-      "title": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
+      "title": "Moss Inference Hackathon: build sub-200 ms AI agents (HiDevs)",
       "kind": "hackathon",
       "end": "2027-01-19",
       "deadline": "2027-01-19",
@@ -8329,7 +8331,7 @@
       "cost": "Free",
       "team": "1–2",
       "eligibility": "All",
-      "summary": "Phase 1: Registration & Kickoff. 05 Dec 2026 | Registration Opens. Register on multiple platforms and RSVP on the HiDevs platform. 19 Dec 2026 | Moss Learning Module Starts.",
+      "summary": "HiDevs hackathon on building very fast AI agents, with city editions (Bengaluru, Pune, Indore). Registration and submission happen on HiDevs' own site. Until 19 Jan.",
       "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
       "sources": [
         {
@@ -8337,12 +8339,14 @@
           "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898"
         }
       ],
-      "fit": 64,
-      "fitReason": "Auto-scored. Good: online, no travel, free, matches your AI/web/startup interests, solo allowed. Details come straight from the listing and haven't been checked.",
-      "auto": true,
-      "verifiedAt": "31 Dec 2026",
+      "fit": 50,
+      "fitReason": "Free and on AI agents, which you build. But it's unclear whether it's online or in person in Bengaluru, and no prizes are listed.",
+      "auto": false,
+      "verifiedAt": "1 Jan 2027",
       "isNew": true,
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "theme": "Fast AI agents (responses under 200 milliseconds)",
+      "warning": "Unstop says online, but the listing is a 'Bengaluru Edition' with city WhatsApp groups. Check the HiDevs page before planning."
     },
     {
       "id": "auto-luma-evt-lofflOb6ocmdyqL",
