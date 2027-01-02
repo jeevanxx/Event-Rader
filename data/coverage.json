@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "sections": {
   "A": {
    "checked": true,
@@ -10,7 +10,7 @@
    "checked": true,
    "partial": true,
    "found": 0,
-   "reviewed": 2
+   "reviewed": 4
   },
   "C": {
    "checked": true,
@@ -38,5 +38,5 @@
    "found": 0
   }
  },
- "notes": "Light day: reviewed 2 auto-found events (Project Zero, Moss Inference Hackathon). The automatic check added 6 events overnight. No wide searches."
+ "notes": "Light day: reviewed 4 auto-found events (Vibe Coding Hackathon, Bharat Edge Builders, Pulse Quest, HackXelerate) and removed a duplicate HACK.2027 card. No wide searches."
 }
